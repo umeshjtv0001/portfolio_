@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,7 +11,7 @@
       --bg:#04161a;
       --bg-soft:#082228;
       --panel:rgba(10, 38, 44, 0.78);
-      --panel2:rgba(14, 48, 56, 0.9);
+      --panel2:rgba(14, 48, 56, 0.92);
       --text:#f4fbfc;
       --muted:#a6ccd2;
       --mint:#34d399;
@@ -67,6 +66,7 @@
     .rose{color:var(--rose)}
     a{color:inherit;text-decoration:none}
     .container{width:min(1220px,92%);margin:auto}
+
     /* Header */
     header{position:sticky;top:0;z-index:30;background:rgba(4,22,26,0.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
     nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -76,6 +76,7 @@
     .nav-links a{font-size:.9rem;color:var(--muted);transition:.2s;font-weight:600}
     .nav-links a:hover{color:var(--gold)}
     .menu-btn{display:none;background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:9px;cursor:pointer;font-size:.92rem}
+
     /* Hero */
     .hero{padding:90px 0 78px;min-height:620px;display:flex;align-items:center;position:relative}
     .hero-grid{display:grid;grid-template-columns:1.3fr .85fr;gap:48px;align-items:center}
@@ -89,6 +90,7 @@
     .btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(252,211,77,.38)}
     .btn.secondary{background:rgba(255,255,255,.05);color:var(--text);border:1px solid var(--line);box-shadow:none}
     .btn.secondary:hover{border-color:var(--mint);color:var(--mint)}
+
     /* Visual Frame */
     .hero-visual{display:flex;flex-direction:column;align-items:center;gap:12px}
     .photo-stage{position:relative;padding:18px 24px;display:flex;flex-direction:column;align-items:center}
@@ -110,12 +112,14 @@
     .stat:hover{border-color:rgba(252,211,77,.5);transform:translateY(-3px)}
     .stat strong{display:block;font-size:1.5rem;color:var(--gold);line-height:1.3}
     .stat span{font-size:.78rem;color:var(--muted)}
+
     /* Sections */
     section{padding:78px 0}
     .section-head{text-align:center;margin-bottom:40px}
     .section-head h2{font-size:clamp(1.9rem,3.4vw,2.35rem);margin:6px 0;font-weight:850;letter-spacing:-.5px}
     .section-head p{color:var(--muted);max-width:670px;margin:auto}
     .soft{background:rgba(8,34,40,0.62);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
     /* About */
     .about-grid{display:grid;grid-template-columns:1.45fr .95fr;gap:24px;align-items:stretch}
     .about-main{padding:34px;background:var(--panel);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:20px;box-shadow:var(--glow);position:relative;overflow:hidden}
@@ -134,6 +138,7 @@
     .snapshot-item small{display:block;font-size:.73rem;text-transform:uppercase;letter-spacing:1px;color:var(--gold);font-weight:800}
     .snapshot-item span{font-size:.91rem;color:var(--text);font-weight:600}
     .about-quote{padding:14px 16px;border-left:3px solid var(--mint);background:rgba(45,212,191,.08);border-radius:0 12px 12px 0;font-size:.88rem;color:var(--muted);font-style:italic}
+
     /* Grids & Cards */
     .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
     .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -146,8 +151,8 @@
     .feature:hover{border-color:rgba(45,212,191,.48);transform:translateY(-4px)}
     .feature b{display:block;margin:8px 0 4px;font-size:1.02rem;color:var(--gold)}
     .feature p{color:var(--muted);font-size:.88rem}
+
     /* Charts */
-    .charts-split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
     .chart-card{background:var(--panel);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:19px;padding:24px;box-shadow:0 12px 32px rgba(0,0,0,.24)}
     .chart-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
     .chart-header h3{font-size:1.14rem;display:flex;align-items:center;gap:8px}
@@ -160,6 +165,140 @@
     .mini-kpi{padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
     .mini-kpi span{display:block;font-size:.75rem;color:var(--muted)}
     .mini-kpi strong{font-size:1.25rem;color:var(--mint)}
+
+    /* Gol-Gol Ghumne Wala Technical Skill Orbital Widget */
+    .skill-orbit-stage {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 34px;
+      padding: 26px;
+      border-radius: 22px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: var(--glow);
+    }
+    .orbit-wheel-wrap {
+      position: relative;
+      width: 310px;
+      height: 310px;
+      margin: auto;
+      display: grid;
+      place-items: center;
+    }
+    .orbit-ring-spin {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px dashed rgba(56, 189, 248, 0.42);
+      animation: spinWheel 22s linear infinite;
+    }
+    .orbit-ring-spin.inner {
+      inset: 44px;
+      border: 2px dotted rgba(251, 191, 36, 0.45);
+      animation: spinWheelReverse 14s linear infinite;
+    }
+    .orbit-core {
+      position: relative;
+      z-index: 3;
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(52, 211, 153, 0.25), rgba(4, 22, 26, 0.96));
+      border: 2px solid var(--mint);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8px;
+      box-shadow: 0 0 32px rgba(52, 211, 153, 0.28);
+    }
+    .orbit-core strong {
+      font-size: 0.95rem;
+      color: var(--gold);
+      line-height: 1.2;
+    }
+    .orbit-core span {
+      font-size: 0.72rem;
+      color: var(--mint);
+      font-weight: 700;
+      margin-top: 3px;
+    }
+    .orbit-node {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      z-index: 4;
+      transform: translate(-50%, -50%) rotate(var(--angle)) translateY(-136px) rotate(calc(-1 * var(--angle)));
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--panel2);
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      color: var(--text);
+      font-size: 0.76rem;
+      font-weight: 800;
+      white-space: nowrap;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+    .orbit-node:hover, .orbit-node.active {
+      background: var(--gold);
+      color: #140c24;
+      border-color: transparent;
+    }
+    @keyframes spinWheel {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinWheelReverse {
+      to { transform: rotate(-360deg); }
+    }
+    .orbit-inspector {
+      padding: 20px 22px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line);
+    }
+    body.light-theme .orbit-inspector {
+      background: #f8fafc;
+    }
+    .orbit-inspector .kicker {
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+    .orbit-inspector h3 {
+      font-size: 1.3rem;
+      margin: 6px 0;
+      color: var(--mint);
+    }
+    .orbit-inspector p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+    }
+    .meter-bar {
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    body.light-theme .meter-bar {
+      background: rgba(15, 23, 42, 0.12);
+    }
+    .meter-fill {
+      height: 100%;
+      width: 85%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--mint), var(--gold));
+      transition: width 0.35s ease;
+    }
+
     /* Tech Grid */
     .tech-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
     .tech-col{background:var(--panel);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px;transition:.25s;box-shadow:0 12px 32px rgba(0,0,0,.22)}
@@ -178,12 +317,14 @@
     body.light-theme .tech-item{background:#f1f5f9;border-color:rgba(15,23,42,.08)}
     body.light-theme .tech-item:hover{background:#e2e8f0}
     .tech-ico{font-size:1.05rem;width:22px;text-align:center;flex-shrink:0}
+
     /* Tags */
     .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
     .tag{font-size:.81rem;padding:6px 12px;border-radius:20px;color:var(--mint);background:rgba(45,212,191,.11);border:1px solid rgba(45,212,191,.24);font-weight:600}
-    .tag.gold{color:var(--gold);background:rgba(252,211,77,.11);border-color:rgba(252,211,77,.26)}
-    .tag.rose{color:var(--rose);background:rgba(251,113,133,.12);border-color:rgba(251,113,133,.28)}
-    .tag.sky{color:var(--sky);background:rgba(56,189,248,.11);border-color:rgba(56,189,248,.26)}
+    .tag.gold{color:var(--gold);background:rgba(252,211,77,.11);border:1px solid rgba(252,211,77,.26)}
+    .tag.rose{color:var(--rose);background:rgba(251,113,133,.12);border:1px solid rgba(251,113,133,.28)}
+    .tag.sky{color:var(--sky);background:rgba(56,189,248,.11);border:1px solid rgba(56,189,248,.26)}
+
     /* Education & Journey */
     .education-list{max-width:880px;margin:auto;display:grid;gap:16px}
     .education-card{padding:22px 26px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:15px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -197,7 +338,7 @@
     .journey-item p{color:var(--muted)}
     .achievement-card{display:flex;gap:17px;align-items:flex-start}
     .achievement-icon{font-size:2.2rem;line-height:1.2}
-    
+
     /* Projects & Filtering */
     .filter-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:28px}
     .filter-btn{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--muted);padding:8px 16px;border-radius:24px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s}
@@ -208,7 +349,7 @@
     .project-card:after{content:"";position:absolute;width:110px;height:110px;right:-55px;top:-55px;border-radius:50%;background:rgba(252,211,77,.06);pointer-events:none}
     .project-number{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:1px}
     .project-card p{min-height:54px;font-size:.91rem}
-    
+
     /* PROJECT SCREENSHOT STYLES */
     .project-thumb {
       position: relative;
@@ -220,16 +361,6 @@
       border: 1px solid var(--line);
       background: #082228;
       display: block;
-    }
-    .project-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform .35s ease;
-    }
-    .project-card:hover .project-thumb img {
-      transform: scale(1.06);
     }
     .thumb-badge {
       position: absolute;
@@ -250,7 +381,7 @@
       color: var(--mint);
     }
 
-    /* PROJECT BOTTOM ACTION BAR & GITHUB BUTTON */
+    /* PROJECT BOTTOM ACTION BAR: VIEW DETAILS + GITHUB */
     .project-meta-row{
       display:flex;
       align-items:center;
@@ -259,10 +390,13 @@
       margin-top:14px;
       flex-wrap:wrap;
     }
-    .project-status{display:inline-block;color:var(--mint);background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);padding:4px 10px;border-radius:20px;font-size:.76rem;font-weight:700}
+    .project-status{display:inline-block;color:var(--mint);background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);padding:4px 10px;border-radius:20px;font-size:.75rem;font-weight:700;max-width:100%;word-break:break-word}
     .project-status.featured{color:#140c24;background:linear-gradient(135deg,var(--gold),#f59e0b);border-color:transparent}
 
     .project-git-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
       margin-top: 12px;
       padding-top: 12px;
       border-top: 1px solid rgba(255,255,255,.09);
@@ -270,46 +404,107 @@
     body.light-theme .project-git-row {
       border-top-color: rgba(15,23,42,.09);
     }
+    .detail-card-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: none;
+      background: linear-gradient(135deg, var(--gold), #f59e0b);
+      color: #04161a;
+      font-size: .83rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all .22s ease;
+    }
+    .detail-card-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(251,191,36,.32);
+    }
     .git-card-btn {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 7px;
       width: 100%;
-      padding: 9px 14px;
+      padding: 9px 12px;
       border-radius: 10px;
       background: rgba(255,255,255,.06);
       border: 1px solid var(--line);
-      color: var(--gold);
-      font-size: .84rem;
+      color: var(--mint);
+      font-size: .83rem;
       font-weight: 750;
       transition: all .25s ease;
       text-decoration: none;
     }
     .git-card-btn svg {
-      width: 17px;
-      height: 17px;
+      width: 16px;
+      height: 16px;
       fill: currentColor;
       transition: transform .25s ease;
+      flex-shrink: 0;
     }
     .git-card-btn:hover {
-      background: linear-gradient(135deg, var(--gold), #f59e0b);
+      background: var(--mint);
       color: #04161a;
       border-color: transparent;
       transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(251,191,36,.32);
     }
     .git-card-btn:hover svg {
       transform: rotate(6deg) scale(1.1);
     }
-    body.light-theme .git-card-btn {
-      background: #f1f5f9;
-      color: #b45309;
-      border-color: rgba(15,23,42,.12);
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 95;
     }
-    body.light-theme .git-card-btn:hover {
-      background: #d97706;
-      color: #ffffff;
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-card {
+      width: min(600px, 100%);
+      background: var(--panel2);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--glow);
+      max-height: 86vh;
+      overflow-y: auto;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .modal-card ul {
+      margin: 10px 0 18px 18px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .modal-card li {
+      margin-bottom: 6px;
     }
 
     /* Contact */
@@ -335,15 +530,16 @@
     .form-status{margin-top:12px;padding:10px 14px;border-radius:10px;font-size:.86rem;display:none}
     .form-status.ok{display:block;background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.35);color:var(--mint)}
     .form-status.err{display:block;background:rgba(251,113,133,.12);border:1px solid rgba(251,113,133,.35);color:var(--rose)}
-    .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--panel2);color:var(--gold);border:1px solid rgba(252,211,77,.45);padding:10px 18px;border-radius:12px;font-size:.88rem;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+    .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--panel2);color:var(--gold);border:1px solid rgba(252,211,77,.45);padding:10px 18px;border-radius:12px;font-size:.88rem;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:110;box-shadow:0 12px 30px rgba(0,0,0,.45)}
     .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
     footer{padding:28px 0;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
     .back-top{position:fixed;right:22px;bottom:22px;width:43px;height:43px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--gold);font-size:1.2rem;cursor:pointer;display:none;z-index:15}
     .back-top.show{display:block}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
     .reveal.visible{opacity:1;transform:translateY(0)}
+
     @media(max-width:980px){
-      .about-grid,.charts-split,.contact-grid{grid-template-columns:1fr}
+      .about-grid,.charts-split,.contact-grid,.skill-orbit-stage{grid-template-columns:1fr}
       .grid4,.tech-grid{grid-template-columns:repeat(2,1fr)}
     }
     @media(max-width:820px){
@@ -358,13 +554,15 @@
       .menu-btn{display:block}
       .nav-links{display:none;width:100%;flex-direction:column;gap:9px;padding:8px 0 12px}
       .nav-links.open{display:flex}
-      .grid3,.grid4,.tech-grid,.form-row,.chart-kpis{grid-template-columns:1fr}
+      .grid3,.grid4,.tech-grid,.form-row,.chart-kpis,.project-git-row{grid-template-columns:1fr}
       section{padding:56px 0}
       .about-main,.about-side,.contact-form-card,.chart-card{padding:20px}
       .hero{padding:70px 0}
       .float-badge{display:none}
+      .orbit-wheel-wrap{width:270px;height:270px}
+      .orbit-node{transform:translate(-50%,-50%) rotate(var(--angle)) translateY(-116px) rotate(calc(-1 * var(--angle)));font-size:.7rem;padding:5px 9px}
     }
-    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
@@ -396,16 +594,16 @@
         <h1>Hi, I'm <span class="grad-text">Umesh</span> 👋</h1>
         <h2>Data Analyst | Excel • SQL • Power BI • Tableau • Python</h2>
         <p>I turn raw, unstructured datasets into clean dashboards, actionable KPIs, and reliable software tools. Based in <strong>Rewari, Haryana, India</strong> 📍 — combining analytical precision with the focus of a <strong>Taekwondo State Gold Medalist</strong> 🥇.</p>
-        <div class="availability">🟢 Open to Data Analyst Internships, Junior Analyst Roles & Projects</div>
+        <div class="availability">🟢 Open to Data Analyst Internships, Junior Analyst Roles &amp; Projects</div>
         <div class="actions">
-          <a class="btn" href="#analytics">Explore Charts & Insights 📈</a>
+          <a class="btn" href="#analytics">Explore Charts &amp; Insights 📈</a>
           <a class="btn secondary" href="#skills">My Data Stack 🧰</a>
           <a class="btn secondary" href="#contact">Contact Me 📬</a>
         </div>
         <div class="stats">
-          <div class="stat"><strong>📊 12</strong><span>Analytics & Code Projects</span></div>
+          <div class="stat"><strong>📊 12</strong><span>Analytics &amp; Code Projects</span></div>
           <div class="stat"><strong>🥇 01</strong><span>State Gold Medal</span></div>
-          <div class="stat"><strong>🛠️ 22+</strong><span>Data & BI Skills</span></div>
+          <div class="stat"><strong>🛠️ 22+</strong><span>Data &amp; BI Skills</span></div>
           <div class="stat"><strong>🎓 2026</strong><span>Data Analytics Track</span></div>
         </div>
       </div>
@@ -445,9 +643,9 @@
           <p>I also completed a <strong>four-level education program in the Automotive Industry</strong> 🚗 — giving me hands-on exposure to structured workflows, operational discipline, and real-world problem solving.</p>
           <p>Beyond analytics, I am a dedicated <strong>Taekwondo athlete and State Gold Medalist</strong> 🥋🥇. Martial arts taught me how to stay calm under pressure, practice consistently, and keep improving every single day.</p>
           <div class="about-highlights">
-            <span class="pill">📊 Data Cleaning & EDA</span>
-            <span class="pill rose">🗄️ SQL & Databases</span>
-            <span class="pill">📈 Power BI & Tableau</span>
+            <span class="pill">📊 Data Cleaning &amp; EDA</span>
+            <span class="pill rose">🗄️ SQL &amp; Databases</span>
+            <span class="pill">📈 Power BI &amp; Tableau</span>
             <span class="pill gold">🥇 State Gold Medalist</span>
             <span class="pill rose">🚗 4-Level Automotive Ed.</span>
           </div>
@@ -458,7 +656,7 @@
             <div class="snapshot-list">
               <div class="snapshot-item">
                 <div class="snapshot-icon">🎯</div>
-                <div><small>Primary Role</small><span>Data Analyst & BI Dashboard Builder</span></div>
+                <div><small>Primary Role</small><span>Data Analyst &amp; BI Dashboard Builder</span></div>
               </div>
               <div class="snapshot-item">
                 <div class="snapshot-icon">🧰</div>
@@ -470,7 +668,7 @@
               </div>
               <div class="snapshot-item">
                 <div class="snapshot-icon">📍</div>
-                <div><small>Location & Availability</small><span>Rewari, Haryana, India • Open to Work</span></div>
+                <div><small>Location &amp; Availability</small><span>Rewari, Haryana, India • Open to Work</span></div>
               </div>
             </div>
           </div>
@@ -490,7 +688,7 @@
       </div>
       <div class="grid4">
         <article class="feature"><div class="card-icon">🎯</div><b>Goal Focus</b><p>Breaking complex business questions into clear, measurable KPI steps.</p></article>
-        <article class="feature"><div class="card-icon">🧠</div><b>Structured Logic</b><p>Applying Non-Medical & SQL logic to clean, validate, and model data.</p></article>
+        <article class="feature"><div class="card-icon">🧠</div><b>Structured Logic</b><p>Applying Non-Medical &amp; SQL logic to clean, validate, and model data.</p></article>
         <article class="feature"><div class="card-icon">🥋</div><b>Gold-Medal Discipline</b><p>Consistency, patience, and focus built through competitive Taekwondo.</p></article>
         <article class="feature"><div class="card-icon">📈</div><b>Continuous Growth</b><p>Iterating on dashboards, SQL queries, and Python notebooks every week.</p></article>
       </div>
@@ -508,953 +706,942 @@
       <div class="chart-card">
         <div class="chart-header">
           <div>
-            <h3>🛠️ Data Analyst Stack & Proficiency</h3>
+            <h3>🛠️ Data Analyst Stack &amp; Proficiency</h3>
             <p>Switch between Bar and Radar view to inspect my analytics, BI, and coding tools</p>
           </div>
-          <div class="toggle-group" role="group" aria-label="Skill chart view toggle">
-            <button class="toggle-btn active" id="btnSkillBar" type="button">📊 Bar</button>
-            <button class="toggle-btn" id="btnSkillRadar" type="button">🕸️ Radar</button>
-          </div>
-        </div>
-        <div class="chart-box" style="height:330px">
-          <canvas id="skillsChart"></canvas>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DOMAIN BREAKDOWN -->
-  <section id="domain-analytics">
-    <div class="container">
-      <div class="section-head">
-        <div class="eyebrow">03B / PORTFOLIO ANALYTICS</div>
-        <h2>Project Domain <span class="accent">Breakdown</span> 🧩</h2>
-        <p>How my 12 portfolio builds split across Data Analytics, SQL Databases, and Python Apps</p>
-      </div>
-      <div class="charts-split">
-        <div class="chart-card">
-          <div class="chart-header">
-            <div>
-              <h3>🍩 Domain Distribution (12 Projects)</h3>
-              <p>Balanced focus across analytics, database schemas, and Python tooling</p>
-            </div>
-          </div>
-          <div class="chart-box">
-            <canvas id="domainChart"></canvas>
-          </div>
-        </div>
-        <div class="chart-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px">
-          <div>
-            <h3>📌 Key Focus Areas</h3>
-            <p style="color:var(--muted);font-size:.9rem;margin-top:4px">Every build sharpens a practical skill — from querying relational schemas to statistical modeling and executive BI dashboards.</p>
-          </div>
-          <div class="snapshot-list">
-            <div class="snapshot-item">
-              <div class="snapshot-icon">📊</div>
-              <div><small>Data Analytics &amp; BI (6 Projects • 50%)</small><span>Sales, Study Tracker, RFM Pipeline, Pricing, Loan Risk, Supply Chain</span></div>
-            </div>
-            <div class="snapshot-item">
-              <div class="snapshot-icon">🗄️</div>
-              <div><small>SQL &amp; Relational Databases (4 Projects • 33%)</small><span>Gym, Student, Library, Hospital Healthcare Systems</span></div>
-            </div>
-            <div class="snapshot-item">
-              <div class="snapshot-icon">🐍</div>
-              <div><small>Python Core &amp; GUI (2 Projects • 17%)</small><span>ATM Simulation &amp; Employee Directory Desktop Systems</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SALES CASE STUDY PREVIEW -->
-  <section class="soft" id="sales-analytics">
-    <div class="container">
-      <div class="section-head">
-        <div class="eyebrow">03C / DASHBOARD PREVIEW</div>
-        <h2>Sales Analysis <span class="rose">Case Study</span> 📈</h2>
-        <p>Interactive KPI preview demonstrating how I turn raw sales numbers into clear business insights</p>
-      </div>
-      <div class="chart-card">
-        <div class="chart-header">
-          <div>
-            <h3>📈 Sample Sales Performance (Project 01 Demo)</h3>
-            <p>Toggle between Monthly Revenue Trend and Category Performance</p>
-          </div>
-          <div class="toggle-group" role="group" aria-label="Sales chart dataset toggle">
-            <button class="toggle-btn active" id="btnSalesTrend" type="button">📅 Monthly Revenue</button>
-            <button class="toggle-btn" id="btnSalesCategory" type="button">🏷️ Category Performance</button>
+          <div class="toggle-group" role="group" aria-label="Skill chart type">
+            <button class="toggle-btn active" id="barChartBtn" type="button">📊 Bar View</button>
+            <button class="toggle-btn" id="radarChartBtn" type="button">🕸️ Radar View</button>
           </div>
         </div>
         <div class="chart-kpis">
-          <div class="mini-kpi"><span>Sample Total Revenue</span><strong id="kpiRev">₹4,82,000</strong></div>
-          <div class="mini-kpi"><span>Top Performing Segment</span><strong id="kpiTop">Dec (+24%)</strong></div>
-          <div class="mini-kpi"><span>Data Tools Used</span><strong>Excel + Power BI + Python</strong></div>
+          <div class="mini-kpi"><span>Core BI &amp; Excel</span><strong>85% Avg</strong></div>
+          <div class="mini-kpi"><span>SQL &amp; Python EDA</span><strong>82% Avg</strong></div>
+          <div class="mini-kpi"><span>Tracked Skills</span><strong>12+ Tools</strong></div>
         </div>
         <div class="chart-box">
-          <canvas id="salesChart"></canvas>
+          <canvas id="skillProficiencyChart"></canvas>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TECHNICAL SKILLS (4-COLUMNS) -->
+  <!-- TECHNICAL SKILLS + GOL-GOL ORBIT ANIMATION -->
   <section id="skills">
     <div class="container">
       <div class="section-head">
-        <div class="eyebrow">TOOLKIT &amp; STACK</div>
+        <div class="eyebrow">03B / TECHNICAL STACK</div>
         <h2>Technical <span class="gold">Skills</span> 🛠️</h2>
-        <p>Core Data Analytics, Programming, BI &amp; Development tools organized by category</p>
+        <p>Spinning interactive skill wheel + complete Data Analytics, BI, Python &amp; Web stack</p>
       </div>
+
+      <!-- Gol-Gol Ghumne Wala Skill Wheel -->
+      <div class="skill-orbit-stage reveal">
+        <div class="orbit-wheel-wrap">
+          <div class="orbit-ring-spin"></div>
+          <div class="orbit-ring-spin inner"></div>
+          <div class="orbit-core">
+            <strong>SKILL WHEEL</strong>
+            <span id="orbitCoreTag">88% • Excel</span>
+          </div>
+          <button class="orbit-node active" style="--angle:0deg" data-skill="excel" type="button">Excel</button>
+          <button class="orbit-node" style="--angle:60deg" data-skill="sql" type="button">SQL</button>
+          <button class="orbit-node" style="--angle:120deg" data-skill="powerbi" type="button">Power BI</button>
+          <button class="orbit-node" style="--angle:180deg" data-skill="tableau" type="button">Tableau</button>
+          <button class="orbit-node" style="--angle:240deg" data-skill="python" type="button">Python</button>
+          <button class="orbit-node" style="--angle:300deg" data-skill="eda" type="button">EDA</button>
+        </div>
+
+        <div class="orbit-inspector">
+          <div class="kicker">CLICK ANY ORBITING SKILL NODE</div>
+          <h3 id="orbitTitle">Microsoft Excel &amp; Pivot Tables</h3>
+          <p id="orbitDesc">Pivot tables, XLOOKUP/index formulas, budget variance trackers, and structured reporting sheets.</p>
+          <div class="meter-bar">
+            <div class="meter-fill" id="orbitFill" style="width:88%"></div>
+          </div>
+          <small id="orbitScoreText" style="color:var(--gold);font-weight:800">Proficiency Level: 88%</small>
+        </div>
+      </div>
+
       <div class="tech-grid">
-        <article class="tech-col">
+        <div class="tech-col reveal">
           <div class="tech-col-head">
-            <div class="tech-badge c1">🐍</div>
-            <h3>Programming</h3>
-          </div>
-          <div class="tech-list">
-            <div class="tech-item"><span class="tech-ico">🐍</span><span>Python</span></div>
-            <div class="tech-item"><span class="tech-ico">🐼</span><span>Pandas</span></div>
-            <div class="tech-item"><span class="tech-ico">🔢</span><span>NumPy</span></div>
-            <div class="tech-item"><span class="tech-ico">📉</span><span>Matplotlib &amp; Seaborn</span></div>
-            <div class="tech-item"><span class="tech-ico">🖥️</span><span>Tkinter</span></div>
-            <div class="tech-item"><span class="tech-ico">🗄️</span><span>SQLite</span></div>
-          </div>
-        </article>
-        <article class="tech-col">
-          <div class="tech-col-head">
-            <div class="tech-badge c2">📊</div>
+            <div class="tech-badge c1">📊</div>
             <h3>Data Analytics</h3>
           </div>
           <div class="tech-list">
-            <div class="tech-item"><span class="tech-ico">📗</span><span>MS Excel</span></div>
-            <div class="tech-item"><span class="tech-ico">🐬</span><span>SQL (MySQL / PostgreSQL)</span></div>
-            <div class="tech-item"><span class="tech-ico">📊</span><span>Power BI</span></div>
-            <div class="tech-item"><span class="tech-ico">🎨</span><span>Tableau</span></div>
-            <div class="tech-item"><span class="tech-ico">🧮</span><span>DAX &amp; Power Query</span></div>
+            <div class="tech-item"><span class="tech-ico">📗</span><span>Microsoft Excel &amp; Pivots</span></div>
+            <div class="tech-item"><span class="tech-ico">🗄️</span><span>SQL Joins &amp; Aggregations</span></div>
             <div class="tech-item"><span class="tech-ico">🧹</span><span>Data Cleaning &amp; EDA</span></div>
+            <div class="tech-item"><span class="tech-ico">📌</span><span>KPI &amp; Trend Reporting</span></div>
           </div>
-        </article>
-        <article class="tech-col">
+        </div>
+
+        <div class="tech-col reveal">
           <div class="tech-col-head">
-            <div class="tech-badge c3">🛠️</div>
-            <h3>Development Tools</h3>
+            <div class="tech-badge c2">📈</div>
+            <h3>BI &amp; Visualization</h3>
           </div>
           <div class="tech-list">
-            <div class="tech-item"><span class="tech-ico">💻</span><span>VS Code</span></div>
-            <div class="tech-item"><span class="tech-ico">📓</span><span>Jupyter Notebook</span></div>
-            <div class="tech-item"><span class="tech-ico">☁️</span><span>Google Colab</span></div>
-            <div class="tech-item"><span class="tech-ico">🟢</span><span>Anaconda</span></div>
+            <div class="tech-item"><span class="tech-ico">⚡</span><span>Power BI</span></div>
+            <div class="tech-item"><span class="tech-ico">📉</span><span>Tableau</span></div>
+            <div class="tech-item"><span class="tech-ico">🧮</span><span>DAX Measures</span></div>
+            <div class="tech-item"><span class="tech-ico">🎛️</span><span>Interactive Dashboards</span></div>
+          </div>
+        </div>
+
+        <div class="tech-col reveal">
+          <div class="tech-col-head">
+            <div class="tech-badge c3">🐍</div>
+            <h3>Python &amp; Data</h3>
+          </div>
+          <div class="tech-list">
+            <div class="tech-item"><span class="tech-ico">🐍</span><span>Python</span></div>
+            <div class="tech-item"><span class="tech-ico">🐼</span><span>Pandas &amp; NumPy</span></div>
+            <div class="tech-item"><span class="tech-ico">📊</span><span>Matplotlib &amp; Seaborn</span></div>
+            <div class="tech-item"><span class="tech-ico">🖥️</span><span>Tkinter &amp; SQLite</span></div>
+          </div>
+        </div>
+
+        <div class="tech-col reveal">
+          <div class="tech-col-head">
+            <div class="tech-badge c4">🌐</div>
+            <h3>Web &amp; Workflow</h3>
+          </div>
+          <div class="tech-list">
+            <div class="tech-item"><span class="tech-ico">💻</span><span>HTML5, CSS3 &amp; JavaScript</span></div>
             <div class="tech-item"><span class="tech-ico">🐙</span><span>Git &amp; GitHub</span></div>
-            <div class="tech-item"><span class="tech-ico">📈</span><span>Looker Studio</span></div>
+            <div class="tech-item"><span class="tech-ico">📓</span><span>Jupyter &amp; VS Code</span></div>
+            <div class="tech-item"><span class="tech-ico">🚗</span><span>Automotive Ops Discipline</span></div>
           </div>
-        </article>
-        <article class="tech-col">
-          <div class="tech-col-head">
-            <div class="tech-badge c4">⚡</div>
-            <h3>Analytics &amp; Automation</h3>
-          </div>
-          <div class="tech-list">
-            <div class="tech-item"><span class="tech-ico">📐</span><span>Statistics &amp; A/B Testing</span></div>
-            <div class="tech-item"><span class="tech-ico">🎯</span><span>KPI Modeling</span></div>
-            <div class="tech-item"><span class="tech-ico">⚙️</span><span>ETL &amp; Data Processing</span></div>
-            <div class="tech-item"><span class="tech-ico">🕸️</span><span>Web Scraping &amp; RegEx</span></div>
-            <div class="tech-item"><span class="tech-ico">🌐</span><span>HTML, CSS &amp; JavaScript</span></div>
-            <div class="tech-item"><span class="tech-ico">🗣️</span><span>Data Storytelling</span></div>
-          </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- EDUCATION -->
-  <section id="education">
+  <!-- EDUCATION & JOURNEY -->
+  <section class="soft" id="education">
     <div class="container">
       <div class="section-head">
-        <div class="eyebrow">05 / EDUCATION</div>
-        <h2>Education & <span class="accent">Training</span> 🎓</h2>
-        <p>Academic background and specialized industry certifications</p>
+        <div class="eyebrow">04 / EDUCATION &amp; JOURNEY</div>
+        <h2>Academic &amp; <span class="gold">Life Path</span> 🎓</h2>
+        <p>From Non-Medical &amp; Automotive training to Data Analytics and Taekwondo Gold</p>
       </div>
-      <div class="education-list">
-        <article class="education-card">
+
+      <div class="education-list" style="margin-bottom:44px">
+        <article class="education-card reveal">
           <div>
-            <div class="year">2026 • IN PROGRESS</div>
-            <h3>📊 Data Analytics</h3>
-            <p>Zillionsoftech — Focused on Excel, SQL, Power BI, Tableau, Python, and Data Visualization</p>
+            <div class="year">2026 • CURRENT</div>
+            <h3>Data Analytics Program — Zillionsoftech</h3>
+            <p>Hands-on training in Excel, SQL, Power BI, Tableau, Python EDA, and business reporting.</p>
           </div>
           <span class="edu-badge">Analytics Track</span>
         </article>
-        <article class="education-card">
+
+        <article class="education-card reveal">
           <div>
-            <div class="year">COMPLETED</div>
-            <h3>📐 Senior Secondary – Non-Medical (Class 12th)</h3>
-            <p>Built a strong foundation in mathematics, logic, and analytical reasoning</p>
+            <div class="year">SENIOR SECONDARY</div>
+            <h3>Class 12th — Non-Medical (PCM)</h3>
+            <p>Built quantitative logic, structured reasoning, and analytical problem-solving skills.</p>
           </div>
           <span class="edu-badge">Non-Medical</span>
         </article>
-        <article class="education-card">
+
+        <article class="education-card reveal">
           <div>
-            <div class="year">COMPLETED</div>
-            <h3>🚗 Automotive Industry – Four-Level Education</h3>
-            <p>Completed four-level structured technical education in the automotive industry</p>
+            <div class="year">INDUSTRY PROGRAM</div>
+            <h3>Four-Level Education in the Automotive Industry</h3>
+            <p>Completed four progressive levels covering structured operations, diagnostics, and discipline.</p>
           </div>
-          <span class="edu-badge">4 Levels Done</span>
+          <span class="edu-badge">4 Levels</span>
         </article>
       </div>
-    </div>
-  </section>
 
-  <!-- LEARNING JOURNEY -->
-  <section class="soft" id="journey">
-    <div class="container">
-      <div class="section-head">
-        <div class="eyebrow">06 / MY PATH</div>
-        <h2>Learning <span class="gold">Journey</span> 🚀</h2>
-        <p>Milestones shaping my transition into Data Analytics</p>
-      </div>
       <div class="journey">
-        <div class="journey-item"><h3>📐 Class 12 – Non-Medical</h3><p>Completed senior secondary education with a strong focus on quantitative problem solving.</p></div>
-        <div class="journey-item"><h3>🚗 Automotive Industry Learning</h3><p>Completed a four-level education program, mastering structured processes and technical precision.</p></div>
-        <div class="journey-item"><h3>📊 Data Analytics – Zillionsoftech (2026)</h3><p>Developing practical skills in Excel, SQL, Power BI, Tableau, Python, and data storytelling.</p></div>
-        <div class="journey-item"><h3>💻 Analytics & Software Projects</h3><p>Building database-backed systems and sales analysis dashboards to solve real problems.</p></div>
+        <div class="journey-item reveal">
+          <div class="kicker">FOUNDATION</div>
+          <h3>Class 12th Non-Medical &amp; Analytical Thinking</h3>
+          <p>Developed numerical accuracy and structured problem solving across math and science.</p>
+        </div>
+        <div class="journey-item reveal">
+          <div class="kicker">INDUSTRY EXPOSURE</div>
+          <h3>4-Level Automotive Industry Education</h3>
+          <p>Learned process discipline, standard operating procedures, and practical troubleshooting.</p>
+        </div>
+        <div class="journey-item reveal">
+          <div class="kicker">2026 • DATA ANALYTICS</div>
+          <h3>Data Analytics at Zillionsoftech</h3>
+          <p>Building dashboards, SQL queries, and Python data workflows across real-world datasets.</p>
+        </div>
+      </div>
+
+      <div style="max-width:880px;margin:24px auto 0">
+        <article class="card reveal">
+          <div class="achievement-card">
+            <div class="achievement-icon">🥇</div>
+            <div>
+              <div class="kicker">SPORTS ACHIEVEMENT</div>
+              <h3>Taekwondo State Gold Medalist</h3>
+              <p>Won a State Gold Medal in Taekwondo — strengthening focus, resilience, and consistent daily practice.</p>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ACHIEVEMENTS -->
-  <section id="achievements">
+  <!-- ALL 12 PROJECTS + 5 GITHUB REPOS + VIEW DETAILS -->
+  <section id="projects">
     <div class="container">
       <div class="section-head">
-        <div class="eyebrow">07 / BEYOND TECHNOLOGY</div>
-        <h2>Achievements & <span class="accent">Interests</span> 🏆</h2>
-        <p>Discipline, dedication, and personal growth outside the screen</p>
+        <div class="eyebrow">05 / PORTFOLIO SHOWCASE</div>
+        <h2>12 Analytics &amp; <span class="gold">Software Projects</span> 💼</h2>
+        <p>Includes your 5 GitHub repositories, <strong>View Details</strong> modal, and category filters</p>
       </div>
-      <div class="grid3">
-        <article class="card achievement-card"><div class="achievement-icon">🥇</div><div><div class="kicker">SPORTS ACHIEVEMENT</div><h3>Taekwondo State Gold Medalist</h3><p>Awarded State Gold Medal in Taekwondo through years of focused training and competition.</p></div></article>
-        <article class="card achievement-card"><div class="achievement-icon">🥋</div><div><div class="kicker">MARTIAL ARTS</div><h3>Taekwondo Discipline</h3><p>Practising focus, resilience, respect, and daily consistency on and off the mat.</p></div></article>
-        <article class="card achievement-card"><div class="achievement-icon">🚗</div><div><div class="kicker">INDUSTRY LEARNING</div><h3>Automotive Industry</h3><p>Completed four-level specialized education related to the automotive sector.</p></div></article>
+
+      <div class="filter-bar" id="projectFilterBar">
+        <button class="filter-btn active" data-filter="all" type="button">All (12)</button>
+        <button class="filter-btn" data-filter="bi" type="button">Power BI &amp; Tableau</button>
+        <button class="filter-btn" data-filter="python" type="button">Python &amp; SQL</button>
+        <button class="filter-btn" data-filter="excel" type="button">Excel &amp; Reporting</button>
+        <button class="filter-btn" data-filter="web" type="button">Web &amp; Tools</button>
       </div>
-    </div>
-  </section>
 
-  <!-- PROJECTS (ALL 12 PROJECTS WITH SCREENSHOTS & GITHUB BUTTONS) -->
-  <section class="soft" id="projects">
-    <div class="container">
-      <div class="section-head">
-        <div class="eyebrow">08 / PORTFOLIO WORK</div>
-        <h2>My <span class="gold">Projects</span> 💼</h2>
-        <p>Filter by category to explore all 12 of my Data Analytics, SQL Database, and Python builds with preview screenshots &amp; code links</p>
-      </div>
-      <div class="filter-bar" role="group" aria-label="Filter projects">
-        <button class="filter-btn active" data-filter="all" type="button">✨ All (12)</button>
-        <button class="filter-btn" data-filter="data" type="button">📊 Data & Analytics</button>
-        <button class="filter-btn" data-filter="db" type="button">🗄️ Database / SQL</button>
-        <button class="filter-btn" data-filter="python" type="button">🐍 Python Apps</button>
-      </div>
-      <div class="grid3" id="projectGrid">
-        
-        <!-- PROJECT 01: Sales Analysis -->
-        <article class="card project-card" data-cat="data">
+      <div class="grid3" id="projectsGrid">
+        <!-- 01 -->
+        <article class="card project-card reveal" data-category="bi">
           <div>
-            <a href="https://github.com/umeshjtv0001/Sales-Data-Analysis-Dashboard" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">Analytics UI</span>
-              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Sales Data Analysis Dashboard Preview" loading="lazy">
-            </a>
-            <div class="project-number">📊 PROJECT 01 • FEATURED ANALYTICS</div>
-            <h3>Sales Data Analysis Dashboard</h3>
-            <p>Exploratory data analysis on sales records, tracking monthly revenue trends, top categories, and KPI summaries.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Excel</span><span class="tag">Python</span><span class="tag gold">KPI Charts</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">POWER BI</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e4350);font-size:2.4rem">📊</div>
+            </div>
+            <div class="project-number">PROJECT 01</div>
+            <h3>Sales &amp; Revenue KPI Dashboard</h3>
+            <p>Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.</p>
+            <div class="tags"><span class="tag">Power BI</span><span class="tag gold">DAX</span><span class="tag">KPIs</span></div>
             <div class="project-meta-row">
-              <span class="project-status featured">⭐ Featured Project</span>
+              <span class="project-status featured">⭐ Executive-Sales-Profit-Intelligence-Dashboard</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001/Sales-Data-Analysis-Dashboard" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m01" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 02: Gym Management -->
-        <article class="card project-card" data-cat="db">
+        <!-- 02 -->
+        <article class="card project-card reveal" data-category="bi">
           <div>
-            <a href="https://github.com/umeshjtv0001/gym_managment_system" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">Tkinter + MySQL</span>
-              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Gym Management System Preview" loading="lazy">
-            </a>
-            <div class="project-number">🏋️ PROJECT 02</div>
-            <h3>Gym Management System</h3>
-            <p>Database-driven system for tracking member subscriptions, payment history, plans, and attendance trends.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag rose">MySQL</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">TABLEAU</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#12354a);font-size:2.4rem">🎯</div>
+            </div>
+            <div class="project-number">PROJECT 02</div>
+            <h3>Customer Retention &amp; Cohort View</h3>
+            <p>Visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.</p>
+            <div class="tags"><span class="tag sky">Tableau</span><span class="tag">RFM &amp; Cohorts</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Database Build</span>
+              <span class="project-status featured">⭐ Customer-Segmentation-RFM-Analytics</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001/gym_managment_system" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m02" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 03: Study Time Tracker -->
-        <article class="card project-card" data-cat="data">
+        <!-- 03 -->
+        <article class="card project-card reveal" data-category="python">
           <div>
-            <a href="https://github.com/umeshjtv0001/Study-Time-Tracker-Analytics" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">Analytics + SQLite</span>
-              <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="Study Time Tracker Preview" loading="lazy">
-            </a>
-            <div class="project-number">⏱️ PROJECT 03</div>
-            <h3>Study Time Tracker & Analytics</h3>
-            <p>Tracks daily study sessions across subjects with SQLite logging and productivity summary reports.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag gold">Reports</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">PYTHON + SQL</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0b3b36);font-size:2.4rem">🧹</div>
+            </div>
+            <div class="project-number">PROJECT 03</div>
+            <h3>Retail Data Cleaning &amp; SQL Pipeline</h3>
+            <p>Cleaned messy CSV records with Pandas &amp; NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag sky">SQL</span><span class="tag gold">Pandas</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Analytics + App</span>
+              <span class="project-status">BI Analytics</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001/Study-Time-Tracker-Analytics" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m03" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 04: Student Management -->
-        <article class="card project-card" data-cat="db">
+        <!-- 04 -->
+        <article class="card project-card reveal" data-category="excel">
           <div>
-            <a href="https://github.com/umeshjtv0001/Student-Management-System" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">SQL System</span>
-              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Student Management System Preview" loading="lazy">
-            </a>
-            <div class="project-number">🎓 PROJECT 04</div>
-            <h3>Student Management System</h3>
-            <p>Structured record-management system for student profiles, attendance, and academic performance records.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Python</span><span class="tag rose">SQL</span><span class="tag">Database</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">EXCEL</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2b2612);font-size:2.4rem">📒</div>
+            </div>
+            <div class="project-number">PROJECT 04</div>
+            <h3>Dynamic Expense &amp; Budget Tracker</h3>
+            <p>Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.</p>
+            <div class="tags"><span class="tag gold">Excel</span><span class="tag">Pivot Tables</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Database Build</span>
+              <span class="project-status">Spreadsheet</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001/Student-Management-System" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m04" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 05: Library Management -->
-        <article class="card project-card" data-cat="db">
+        <!-- 05 -->
+        <article class="card project-card reveal" data-category="python">
           <div>
-            <a href="https://github.com/umeshjtv0001/Library-Management-System_" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">MySQL Catalog</span>
-              <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Library Management System Preview" loading="lazy">
-            </a>
-            <div class="project-number">📚 PROJECT 05</div>
-            <h3>Library Management System</h3>
-            <p>Organizes book inventory, member borrowing logs, and issue/return records using MySQL queries.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Python</span><span class="tag rose">MySQL</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">SQL &amp; RECORDS</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#103846);font-size:2.4rem">🏥</div>
+            </div>
+            <div class="project-number">PROJECT 05</div>
+            <h3>Desktop Inventory &amp; Record Manager</h3>
+            <p>Structured record and billing database workflow to store, search, filter, and manage operational entries cleanly.</p>
+            <div class="tags"><span class="tag">SQLite / SQL</span><span class="tag sky">Records &amp; Billing</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Database Build</span>
+              <span class="project-status featured">⭐ Hospital-Billing-Patient-Records-Database</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001/Library-Management-System_" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m05" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 06: ATM Machine System -->
-        <article class="card project-card" data-cat="python">
+        <!-- 06 -->
+        <article class="card project-card reveal" data-category="python">
           <div>
-            <a href="https://github.com/umeshjtv0001/ATM-Machine_System" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">Python Core</span>
-              <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="ATM Machine System Preview" loading="lazy">
-            </a>
-            <div class="project-number">💳 PROJECT 06</div>
-            <h3>ATM Machine System</h3>
-            <p>Simulates core banking workflows including PIN checks, balance inquiry, deposits, and transaction logs.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Python</span><span class="tag sky">Logic</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">PYTHON EDA</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2f1826);font-size:2.4rem">🔍</div>
+            </div>
+            <div class="project-number">PROJECT 06</div>
+            <h3>Exploratory Data Analysis Notebook</h3>
+            <p>Statistical distributions, outlier detection, and e-commerce trend exploration using Python data libraries.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag rose">Outlier Detection</span><span class="tag gold">EDA</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Python Core</span>
+              <span class="project-status featured">⭐ E-Commerce-EDA-Outlier-Detection</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001/ATM-Machine_System" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m06" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 07: Employee Management System -->
-        <article class="card project-card" data-cat="python">
+        <!-- 07 -->
+        <article class="card project-card reveal" data-category="bi">
           <div>
-            <a href="https://github.com/umeshjtv0001/Employee-Management-System" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">Desktop GUI</span>
-              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="Employee Management System Preview" loading="lazy">
-            </a>
-            <div class="project-number">👔 PROJECT 07</div>
-            <h3>Employee Management System</h3>
-            <p>Desktop application for managing employee directories, department data, and structured staff records.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Python</span><span class="tag sky">Tkinter</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">POWER BI</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e3d4a);font-size:2.4rem">⚙️</div>
+            </div>
+            <div class="project-number">PROJECT 07</div>
+            <h3>Service &amp; Operations Turnaround Tracker</h3>
+            <p>Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.</p>
+            <div class="tags"><span class="tag">Power BI</span><span class="tag sky">Operations</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Python GUI</span>
+              <span class="project-status">Ops BI</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001/Employee-Management-System" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m07" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 08: Customer Cohort & RFM -->
-        <article class="card project-card" data-cat="data">
+        <!-- 08 -->
+        <article class="card project-card reveal" data-category="excel">
           <div>
-            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">NumPy + Advanced SQL</span>
-              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" alt="Customer Cohort & RFM Analytics Pipeline Preview" loading="lazy">
-            </a>
-            <div class="project-number">🔥 PROJECT 08 • ADVANCED ANALYTICS</div>
-            <h3>Customer Cohort &amp; RFM Segmentation Pipeline</h3>
-            <p>Analyzes transaction logs using SQL CTEs &amp; window functions, computing retention cohorts and RFM scores via NumPy &amp; Pandas arrays.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">NumPy</span><span class="tag rose">PostgreSQL</span><span class="tag gold">Pandas</span><span class="tag sky">EDA</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">EXCEL</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#292412);font-size:2.4rem">📣</div>
+            </div>
+            <div class="project-number">PROJECT 08</div>
+            <h3>Sales Funnel &amp; Conversion Report</h3>
+            <p>Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.</p>
+            <div class="tags"><span class="tag gold">Excel</span><span class="tag">Funnel KPIs</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Data Pipeline &amp; Stats</span>
+              <span class="project-status">Reporting</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m08" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 09: E-Commerce Scraping & Pricing Analytics -->
-        <article class="card project-card" data-cat="data">
+        <!-- 09 -->
+        <article class="card project-card reveal" data-category="python">
           <div>
-            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">NumPy &amp; Web Scraping</span>
-              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="E-Commerce Pricing Analytics Preview" loading="lazy">
-            </a>
-            <div class="project-number">🛒 PROJECT 09 • MARKET INTELLIGENCE</div>
-            <h3>E-Commerce Web Scraping &amp; Pricing Analytics</h3>
-            <p>Automated scraper capturing competitor pricing datasets, calculating statistical variance and price-elasticity curve using NumPy vectors.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">NumPy</span><span class="tag">Python</span><span class="tag gold">Scraping</span><span class="tag sky">Matplotlib</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">SQL</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e3a42);font-size:2.4rem">🗄️</div>
+            </div>
+            <div class="project-number">PROJECT 09</div>
+            <h3>Relational Query &amp; Reporting Pack</h3>
+            <p>Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.</p>
+            <div class="tags"><span class="tag sky">SQL</span><span class="tag">Joins &amp; CTEs</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Data Analytics + Web</span>
+              <span class="project-status">Database</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m09" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 10: Financial Risk & Loan Default -->
-        <article class="card project-card" data-cat="data">
+        <!-- 10 -->
+        <article class="card project-card reveal" data-category="web">
           <div>
-            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">Risk &amp; Statistics</span>
-              <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80" alt="Financial Loan Default Risk Analytics Preview" loading="lazy">
-            </a>
-            <div class="project-number">📉 PROJECT 10 • QUANT ANALYTICS</div>
-            <h3>Financial Risk &amp; Loan Default Analysis</h3>
-            <p>Conducted exploratory credit risk analysis on lending records, uncovering default drivers with correlation matrix heatmaps and z-score outlier removal.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag rose">Seaborn</span><span class="tag gold">Stats</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">WEB UI</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#143844);font-size:2.4rem">🌐</div>
+            </div>
+            <div class="project-number">PROJECT 10</div>
+            <h3>Interactive KPI Summary Web View</h3>
+            <p>Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.</p>
+            <div class="tags"><span class="tag">HTML/CSS</span><span class="tag gold">JavaScript</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Statistical EDA</span>
+              <span class="project-status">Web</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m10" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 11: Hospital Healthcare Database -->
-        <article class="card project-card" data-cat="db">
+        <!-- 11 -->
+        <article class="card project-card reveal" data-category="bi">
           <div>
-            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">Advanced SQL Architecture</span>
-              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Hospital Management Database System Preview" loading="lazy">
-            </a>
-            <div class="project-number">🏥 PROJECT 11 • ENTERPRISE DB</div>
-            <h3>Hospital Healthcare &amp; Patient Flow Database</h3>
-            <p>Designed normalized multi-table schemas handling admissions, doctor scheduling, ward bed occupancy, and automated SQL billing audit triggers.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">PostgreSQL</span><span class="tag rose">Stored Procs</span><span class="tag">Triggers</span><span class="tag gold">Views</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">TRENDS &amp; VISUALS</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2c1624);font-size:2.4rem">🗺️</div>
+            </div>
+            <div class="project-number">PROJECT 11</div>
+            <h3>Regional Performance Comparison</h3>
+            <p>Comparative trend and regional analysis across timelines, waves, and territories.</p>
+            <div class="tags"><span class="tag sky">Trends</span><span class="tag rose">Time Series</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Relational Database</span>
+              <span class="project-status featured">⭐ Global-Healthcare-Pandemic-Trends-Visualizer</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m11" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
 
-        <!-- PROJECT 12: Supply Chain & Logistics Dashboard -->
-        <article class="card project-card" data-cat="data">
+        <!-- 12 -->
+        <article class="card project-card reveal" data-category="web">
           <div>
-            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
-              <span class="thumb-badge">Power BI &amp; DAX</span>
-              <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Supply Chain Logistics Dashboard Preview" loading="lazy">
-            </a>
-            <div class="project-number">🚚 PROJECT 12 • BI &amp; LOGISTICS</div>
-            <h3>Supply Chain &amp; Delivery Performance Dashboard</h3>
-            <p>Interactive Power BI dashboard monitoring On-Time-In-Full (OTIF) shipping rate, freight lead-time delays, and regional fulfillment bottlenecks.</p>
-          </div>
-          <div>
-            <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag gold">SQL</span><span class="tag sky">KPI Reports</span></div>
+            <div class="project-thumb">
+              <span class="thumb-badge">PORTFOLIO</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#10373c);font-size:2.4rem">💼</div>
+            </div>
+            <div class="project-number">PROJECT 12</div>
+            <h3>Personal Data Analyst Portfolio</h3>
+            <p>Custom portfolio featuring spinning skill wheel, Chart.js proficiency views, project filters, and modals.</p>
+            <div class="tags"><span class="tag">Chart.js</span><span class="tag gold">Responsive</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Executive BI Dashboard</span>
+              <span class="project-status">Live Site</span>
             </div>
-            <div class="project-git-row">
-              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>View Code on GitHub ↗</span>
-              </a>
-            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="m12" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
           </div>
         </article>
-
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact">
+  <section class="soft" id="contact">
     <div class="container">
       <div class="section-head">
-        <div class="eyebrow">09 / GET IN TOUCH</div>
-        <h2>Contact <span class="accent">Me</span> 📬</h2>
-        <p>Looking for a Data Analyst intern, junior analyst, or project collaborator? Let's connect!</p>
+        <div class="eyebrow">06 / GET IN TOUCH</div>
+        <h2>Contact <span class="gold">Me</span> 📬</h2>
+        <p>Open to Data Analyst internships, entry-level analyst roles, and collaborative projects</p>
       </div>
+
       <div class="contact-grid">
         <div class="contact-options">
           <div class="contact-item">
             <div class="contact-left">
-              <div class="contact-emoji">📧</div>
-              <div>
-                <small>Email Address</small>
-                <span id="emailText">umesh.analyst@example.com</span>
-              </div>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <button class="mini-btn" id="copyEmailBtn" type="button">Copy 📋</button>
-              <a class="mini-btn" href="mailto:umesh.analyst@example.com">Mail ↗</a>
-            </div>
-          </div>
-          <a class="contact-item" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
-            <div class="contact-left">
-              <div class="contact-emoji">💼</div>
-              <div>
-                <small>LinkedIn Profile</small>
-                <span>Connect on LinkedIn</span>
-              </div>
-            </div>
-            <span class="mini-btn">Open ↗</span>
-          </a>
-          <a class="contact-item" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer">
-            <div class="contact-left">
-              <div class="contact-emoji">💻</div>
-              <div>
-                <small>GitHub Repositories</small>
-                <span>github.com/umeshjtv0001</span>
-              </div>
-            </div>
-            <span class="mini-btn">Open ↗</span>
-          </a>
-          <div class="contact-item">
-            <div class="contact-left">
-              <div class="contact-emoji">💬</div>
-              <div>
-                <small>Phone / WhatsApp</small>
-                <span id="phoneText">+91 98XXX XXXXX</span>
-              </div>
-            </div>
-            <button class="mini-btn" id="copyPhoneBtn" type="button">Copy 📋</button>
-          </div>
-          <div class="contact-item">
-            <div class="contact-left">
               <div class="contact-emoji">📍</div>
-              <div>
-                <small>Location</small>
-                <span>Rewari, Haryana, India (Remote / On-site)</span>
-              </div>
+              <div><small>Location</small><span>Rewari, Haryana, India</span></div>
             </div>
-            <span class="pill" style="padding:4px 10px;font-size:.76rem">Available</span>
+            <button class="mini-btn" data-copy="Rewari, Haryana, India" type="button">Copy</button>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-left">
+              <div class="contact-emoji">✉️</div>
+              <div><small>Email</small><span>umesh.analyst@example.com</span></div>
+            </div>
+            <button class="mini-btn" data-copy="umesh.analyst@example.com" type="button">Copy</button>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-left">
+              <div class="contact-emoji">🐙</div>
+              <div><small>GitHub Profile</small><span>github.com/umeshjtv0001</span></div>
+            </div>
+            <button class="mini-btn" data-copy="https://github.com/umeshjtv0001" type="button">Copy</button>
           </div>
         </div>
+
         <form class="contact-form-card" id="contactForm" novalidate>
-          <h3>Send a Quick Message ✉️</h3>
-          <p>Feel free to reach out directly or submit your enquiry below.</p>
+          <h3>Send a Quick Message</h3>
+          <p>Share role details, internship openings, or analytics questions.</p>
           <div class="form-row">
             <div class="field">
               <label for="senderName">Your Name</label>
-              <input id="senderName" type="text" placeholder="e.g. Rahul Sharma" required>
+              <input id="senderName" type="text" placeholder="Enter your name" required>
             </div>
             <div class="field">
               <label for="senderEmail">Your Email</label>
-              <input id="senderEmail" type="email" placeholder="e.g. rahul@company.com" required>
+              <input id="senderEmail" type="email" placeholder="you@example.com" required>
             </div>
           </div>
           <div class="field">
-            <label for="inquiryType">Topic / Opportunity</label>
-            <select id="inquiryType">
-              <option value="Data Analyst Role / Internship">📊 Data Analyst Role / Internship</option>
-              <option value="Dashboard or Excel Project">📈 Dashboard or Excel Project</option>
-              <option value="Python / SQL Collaboration">🐍 Python / SQL Collaboration</option>
-              <option value="General Networking">👋 General Networking</option>
+            <label for="senderTopic">Topic</label>
+            <select id="senderTopic">
+              <option value="Data Analyst Internship / Role">Data Analyst Internship / Role</option>
+              <option value="Dashboard / SQL / Python Project">Dashboard / SQL / Python Project</option>
+              <option value="General Inquiry">General Inquiry</option>
             </select>
           </div>
           <div class="field">
-            <label for="senderMsg">Message</label>
-            <textarea id="senderMsg" placeholder="Share details about the role, dataset, or project..." required></textarea>
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" placeholder="Write your message here..." required></textarea>
           </div>
           <button class="btn" type="submit" style="width:100%">Send Message 🚀</button>
-          <div class="form-status" id="formStatus" role="status"></div>
+          <div class="form-status" id="formStatus"></div>
         </form>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="container">© <span id="year"></span> Umesh • Data Analyst Portfolio 📊 Rewari, Haryana, India • Built with data & Taekwondo discipline 🥋</div>
-</footer>
+<!-- PROJECT DETAILS MODAL -->
+<div class="modal-backdrop" id="detailModal" aria-hidden="true">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <div class="project-number" id="modalBadge"></div>
+        <h3 id="modalTitle" style="font-size:1.3rem;margin-top:4px"></h3>
+      </div>
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close modal">✕</button>
+    </div>
+    <p id="modalDesc" style="color:var(--muted);margin:12px 0"></p>
+    <ul id="modalHighlights"></ul>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn" id="modalRepoLink" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">Open Repository ↗</a>
+      <button class="btn secondary" id="modalCloseBtn2" type="button">Close</button>
+    </div>
+  </div>
+</div>
 
-<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="toast" id="toast"></div>
+<button class="back-top" id="backToTop" type="button" title="Back to top">↑</button>
+<footer>Umesh • Data Analyst Portfolio • Rewari, Haryana, India</footer>
 
 <script>
-  // Theme Switcher (Aurora Dark / Executive Light)
-  const themeToggle = document.getElementById('themeToggle');
-  themeToggle.addEventListener('click', () => {
-    const isLight = document.body.classList.toggle('light-theme');
-    themeToggle.textContent = isLight ? '🌙 Dark' : '☀️ Light';
-    showToast(isLight ? '☀️ Executive Light Theme' : '🌙 Emerald Aurora Theme');
-  });
-
-  // Mobile menu
   const menuBtn = document.getElementById('menuBtn');
   const navLinks = document.getElementById('navLinks');
   menuBtn.addEventListener('click', () => {
-    const open = navLinks.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', String(open));
+    const isOpen = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
   });
-  document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
-  }));
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
 
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Scroll progress & back-to-top
   const progressBar = document.getElementById('progressBar');
-  const backTop = document.getElementById('backTop');
+  const backToTop = document.getElementById('backToTop');
   window.addEventListener('scroll', () => {
-    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-    const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
-    progressBar.style.width = progress + '%';
-    backTop.classList.toggle('show', window.scrollY > 450);
-  });
-  backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    progressBar.style.width = docH > 0 ? `${(window.scrollY / docH) * 100}%` : '0%';
+    backToTop.classList.toggle('show', window.scrollY > 360);
+  }, { passive: true });
+  backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-  // Scroll reveal
-  const revealItems = document.querySelectorAll('.card, .feature, .tech-col, .education-card, .journey-item, .about-main, .about-side, .chart-card, .contact-item, .contact-form-card');
-  revealItems.forEach(item => item.classList.add('reveal'));
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08 });
-    revealItems.forEach(item => observer.observe(item));
-  } else {
-    revealItems.forEach(item => item.classList.add('visible'));
-  }
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => observer.observe(el));
 
-  // Toast helper
-  const toastEl = document.getElementById('toast');
-  let toastTimer = null;
+  const toast = document.getElementById('toast');
+  let toastTimer;
   function showToast(msg) {
-    toastEl.textContent = msg;
-    toastEl.classList.add('show');
+    toast.textContent = msg;
+    toast.classList.add('show');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2100);
   }
+  document.querySelectorAll('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(btn.dataset.copy); } catch {}
+      showToast(`Copied: ${btn.dataset.copy}`);
+    });
+  });
 
-  // Copy helpers
-  function copyText(text, label) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(() => showToast(label + ' copied: ' + text)).catch(() => fallbackCopy(text, label));
-    } else {
-      fallbackCopy(text, label);
+  // Spinning Skill Wheel Inspector
+  const orbitInfo = {
+    excel: {
+      tag: '88% • Excel',
+      title: 'Microsoft Excel & Pivot Tables',
+      desc: 'Pivot tables, dynamic formulas, variance checks, and automated expense/funnel spreadsheets.',
+      score: 88
+    },
+    sql: {
+      tag: '82% • SQL',
+      title: 'SQL Joins, Aggregations & Reporting',
+      desc: 'Multi-table relational queries, grouping, filtering, and billing/inventory record structuring.',
+      score: 82
+    },
+    powerbi: {
+      tag: '85% • Power BI',
+      title: 'Power BI & DAX KPI Dashboards',
+      desc: 'Executive sales, revenue, margin, and operational turnaround dashboards with interactive KPIs.',
+      score: 85
+    },
+    tableau: {
+      tag: '78% • Tableau',
+      title: 'Tableau Visual Analytics & Cohorts',
+      desc: 'Customer segmentation, cohort retention views, and regional performance comparisons.',
+      score: 78
+    },
+    python: {
+      tag: '80% • Python',
+      title: 'Python, Pandas, NumPy & SQLite',
+      desc: 'Data wrangling, CSV cleaning pipelines, numerical analysis, and desktop record tools.',
+      score: 80
+    },
+    eda: {
+      tag: '86% • EDA',
+      title: 'Exploratory Data Analysis & Outlier Detection',
+      desc: 'Distribution checks, anomaly/outlier detection, trend discovery, and visual storytelling.',
+      score: 86
     }
-  }
-  function fallbackCopy(text, label) {
-    const ta = document.createElement('textarea');
-    ta.value = text;
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand('copy'); showToast(label + ' copied: ' + text); }
-    catch (e) { showToast('Copy failed — please copy manually'); }
-    document.body.removeChild(ta);
-  }
-  document.getElementById('copyEmailBtn').addEventListener('click', () => {
-    copyText(document.getElementById('emailText').textContent.trim(), '📧 Email');
-  });
-  document.getElementById('copyPhoneBtn').addEventListener('click', () => {
-    copyText(document.getElementById('phoneText').textContent.trim(), '📞 Phone');
+  };
+
+  const orbitNodes = document.querySelectorAll('.orbit-node');
+  orbitNodes.forEach(node => {
+    node.addEventListener('click', () => {
+      orbitNodes.forEach(n => n.classList.remove('active'));
+      node.classList.add('active');
+      const info = orbitInfo[node.dataset.skill];
+      if (!info) return;
+      document.getElementById('orbitCoreTag').textContent = info.tag;
+      document.getElementById('orbitTitle').textContent = info.title;
+      document.getElementById('orbitDesc').textContent = info.desc;
+      document.getElementById('orbitFill').style.width = `${info.score}%`;
+      document.getElementById('orbitScoreText').textContent = `Proficiency Level: ${info.score}%`;
+    });
   });
 
-  // Project filtering
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('#projectGrid .project-card');
+  // Project Filter
+  const filterBtns = document.querySelectorAll('#projectFilterBar .filter-btn');
+  const projectCards = document.querySelectorAll('#projectsGrid .project-card');
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      const filter = btn.dataset.filter;
+      const f = btn.dataset.filter;
       projectCards.forEach(card => {
-        const show = filter === 'all' || card.dataset.cat === filter;
-        card.classList.toggle('hidden', !show);
+        card.classList.toggle('hidden', f !== 'all' && card.dataset.category !== f);
       });
     });
   });
 
-  // Contact form handler
+  // View Details Modal Data
+  const projectDetails = {
+    m01: {
+      badge: 'PROJECT 01 • POWER BI & DAX',
+      title: 'Sales & Revenue KPI Dashboard',
+      desc: 'Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.',
+      points: [
+        'Linked Repository: Executive-Sales-Profit-Intelligence-Dashboard',
+        'Tracks net profit, revenue growth, and regional target variance',
+        'Designed for quick executive KPI review'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard'
+    },
+    m02: {
+      badge: 'PROJECT 02 • TABLEAU & RFM',
+      title: 'Customer Retention & Cohort View',
+      desc: 'Visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.',
+      points: [
+        'Linked Repository: Customer-Segmentation-RFM-Analytics',
+        'Segments customers using Recency, Frequency & Monetary metrics',
+        'Highlights retention patterns and seasonal demand shifts'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics'
+    },
+    m03: {
+      badge: 'PROJECT 03 • PYTHON & SQL',
+      title: 'Retail Data Cleaning & SQL Pipeline',
+      desc: 'Cleaned messy CSV records with Pandas & NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.',
+      points: [
+        'Standardizes raw retail records and handles missing/inconsistent values',
+        'Uses SQL aggregations to identify top-performing SKUs and stock gaps'
+      ],
+      repo: 'https://github.com/umeshjtv0001'
+    },
+    m04: {
+      badge: 'PROJECT 04 • EXCEL',
+      title: 'Dynamic Expense & Budget Tracker',
+      desc: 'Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.',
+      points: [
+        'Pivot Tables for category-wise budget vs. actual tracking',
+        'Visual highlights for overspending and variance monitoring'
+      ],
+      repo: 'https://github.com/umeshjtv0001'
+    },
+    m05: {
+      badge: 'PROJECT 05 • SQL & RECORDS',
+      title: 'Desktop Inventory & Record Manager',
+      desc: 'Structured record and billing database workflow to store, search, filter, and manage operational entries cleanly.',
+      points: [
+        'Linked Repository: Hospital-Billing-Patient-Records-Database',
+        'Organizes patient records, billing items, and query lookups',
+        'Supports clean record retrieval and status tracking'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database'
+    },
+    m06: {
+      badge: 'PROJECT 06 • PYTHON EDA',
+      title: 'Exploratory Data Analysis Notebook',
+      desc: 'Statistical distributions, outlier detection, and e-commerce trend exploration using Python data libraries.',
+      points: [
+        'Linked Repository: E-Commerce-EDA-Outlier-Detection',
+        'Detects anomalies and extreme outliers in transaction data',
+        'Summarizes category and price distributions clearly'
+      ],
+      repo: 'https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection'
+    },
+    m07: {
+      badge: 'PROJECT 07 • POWER BI',
+      title: 'Service & Operations Turnaround Tracker',
+      desc: 'Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.',
+      points: [
+        'Tracks turnaround speed across operational stages',
+        'Helps spot delays and improve completion efficiency'
+      ],
+      repo: 'https://github.com/umeshjtv0001'
+    },
+    m08: {
+      badge: 'PROJECT 08 • EXCEL',
+      title: 'Sales Funnel & Conversion Report',
+      desc: 'Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.',
+      points: [
+        'Measures stage-by-stage lead conversion and drop-offs',
+        'Presents clear pipeline KPIs for sales review'
+      ],
+      repo: 'https://github.com/umeshjtv0001'
+    },
+    m09: {
+      badge: 'PROJECT 09 • SQL',
+      title: 'Relational Query & Reporting Pack',
+      desc: 'Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.',
+      points: [
+        'Combines related tables via SQL joins and aggregations',
+        'Produces clean query outputs ready for reporting'
+      ],
+      repo: 'https://github.com/umeshjtv0001'
+    },
+    m10: {
+      badge: 'PROJECT 10 • WEB UI',
+      title: 'Interactive KPI Summary Web View',
+      desc: 'Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.',
+      points: [
+        'Mobile-friendly KPI card grid and clean layout hierarchy',
+        'Interactive UI controls built with vanilla HTML, CSS & JS'
+      ],
+      repo: 'https://github.com/umeshjtv0001'
+    },
+    m11: {
+      badge: 'PROJECT 11 • TRENDS & VISUALS',
+      title: 'Regional Performance Comparison',
+      desc: 'Comparative trend and regional analysis across timelines, waves, and territories.',
+      points: [
+        'Linked Repository: Global-Healthcare-Pandemic-Trends-Visualizer',
+        'Compares multi-region trajectories and time-series waves',
+        'Highlights regional differences clearly over time'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer'
+    },
+    m12: {
+      badge: 'PROJECT 12 • PORTFOLIO',
+      title: 'Personal Data Analyst Portfolio',
+      desc: 'Custom portfolio featuring spinning skill wheel, Chart.js proficiency views, project filters, and modals.',
+      points: [
+        'Includes spinning skill wheel, Chart.js bar/radar toggle & theme switcher',
+        'Showcases all 12 projects and linked GitHub repositories'
+      ],
+      repo: 'https://github.com/umeshjtv0001'
+    }
+  };
+
+  const detailModal = document.getElementById('detailModal');
+  function closeDetailModal() {
+    detailModal.classList.remove('open');
+    detailModal.setAttribute('aria-hidden', 'true');
+  }
+
+  document.querySelectorAll('[data-modal]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = projectDetails[btn.dataset.modal];
+      if (!item) return;
+      document.getElementById('modalBadge').textContent = item.badge;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalDesc').textContent = item.desc;
+      document.getElementById('modalHighlights').innerHTML = item.points.map(p => `<li>${p}</li>`).join('');
+      document.getElementById('modalRepoLink').href = item.repo;
+      detailModal.classList.add('open');
+      detailModal.setAttribute('aria-hidden', 'false');
+    });
+  });
+
+  document.getElementById('modalCloseBtn').addEventListener('click', closeDetailModal);
+  document.getElementById('modalCloseBtn2').addEventListener('click', closeDetailModal);
+  detailModal.addEventListener('click', e => {
+    if (e.target === detailModal) closeDetailModal();
+  });
+
+  // Contact Form
   const contactForm = document.getElementById('contactForm');
   const formStatus = document.getElementById('formStatus');
   contactForm.addEventListener('submit', e => {
     e.preventDefault();
     const name = document.getElementById('senderName').value.trim();
     const email = document.getElementById('senderEmail').value.trim();
-    const topic = document.getElementById('inquiryType').value;
-    const msg = document.getElementById('senderMsg').value.trim();
-    if (!name || !email || !email.includes('@') || !msg) {
+    const msg = document.getElementById('senderMessage').value.trim();
+    if (!name || !email || !msg) {
       formStatus.className = 'form-status err';
-      formStatus.textContent = '⚠️ Please enter your name, a valid email address, and a short message.';
+      formStatus.textContent = 'Please fill in your name, email, and message.';
       return;
     }
     formStatus.className = 'form-status ok';
-    formStatus.textContent = `✅ Thanks, ${name}! Your "${topic}" message has been received.`;
-    showToast('✉️ Message sent successfully!');
+    formStatus.textContent = `Thanks, ${name}! Your message has been recorded for Umesh.`;
     contactForm.reset();
   });
 
-  // Chart.js Setup
-  if (typeof Chart !== 'undefined') {
-    Chart.defaults.color = '#c2badb';
-    Chart.defaults.font.family = 'Inter, "Segoe UI", system-ui, sans-serif';
-    const skillLabels = [
-      'MS Excel & Power Query',
-      'SQL (MySQL / PostgreSQL)',
-      'Python (Pandas / NumPy)',
-      'Data Cleaning & EDA',
-      'Power BI / Looker Studio',
-      'Tableau & Storytelling',
-      'Matplotlib / Seaborn',
-      'Statistics & A/B Testing',
-      'Git & Web Reporting'
-    ];
-    const skillScores = [92, 86, 84, 88, 84, 80, 81, 79, 78];
-    let skillsChart = null;
+  // Chart.js Bar / Radar
+  const skillLabels = ['Excel', 'SQL', 'Power BI', 'Tableau', 'Python', 'EDA'];
+  const skillScores = [88, 82, 85, 78, 80, 86];
+  let currentChartType = 'bar';
+  let skillChartInstance;
 
-    function renderSkillsChart(type) {
-      const ctx = document.getElementById('skillsChart').getContext('2d');
-      if (skillsChart) skillsChart.destroy();
-      const isRadar = type === 'radar';
-      skillsChart = new Chart(ctx, {
-        type: isRadar ? 'radar' : 'bar',
-        data: {
-          labels: skillLabels,
-          datasets: [{
-            label: 'Proficiency (%)',
-            data: skillScores,
-            backgroundColor: isRadar ? 'rgba(252, 211, 77, 0.22)' : [
-              'rgba(45, 212, 191, 0.88)',
-              'rgba(252, 211, 77, 0.88)',
-              'rgba(251, 113, 133, 0.85)',
-              'rgba(45, 212, 191, 0.8)',
-              'rgba(56, 189, 248, 0.85)',
-              'rgba(252, 211, 77, 0.8)',
-              'rgba(251, 113, 133, 0.78)',
-              'rgba(56, 189, 248, 0.78)',
-              'rgba(192, 132, 252, 0.82)'
-            ],
-            borderColor: '#fcd34d',
-            borderWidth: isRadar ? 2 : 0,
-            borderRadius: isRadar ? 0 : 8,
-            pointBackgroundColor: '#2dd4bf'
-          }]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          indexAxis: isRadar ? 'x' : 'y',
-          plugins: { legend: { display: false } },
-          scales: isRadar ? {
-            r: {
-              min: 0, max: 100,
-              ticks: { stepSize: 25, backdropColor: 'transparent', color: '#c2badb' },
-              grid: { color: 'rgba(255,255,255,0.12)' },
-              angleLines: { color: 'rgba(255,255,255,0.12)' },
-              pointLabels: { color: '#faf8ff', font: { size: 11 } }
-            }
-          } : {
-            x: { min: 0, max: 100, grid: { color: 'rgba(255,255,255,0.08)' } },
-            y: { grid: { display: false }, ticks: { color: '#faf8ff' } }
-          }
-        }
-      });
-    }
-
-    renderSkillsChart('bar');
-
-    const btnSkillBar = document.getElementById('btnSkillBar');
-    const btnSkillRadar = document.getElementById('btnSkillRadar');
-    btnSkillBar.addEventListener('click', () => {
-      btnSkillBar.classList.add('active');
-      btnSkillRadar.classList.remove('active');
-      renderSkillsChart('bar');
-    });
-    btnSkillRadar.addEventListener('click', () => {
-      btnSkillRadar.classList.add('active');
-      btnSkillBar.classList.remove('active');
-      renderSkillsChart('radar');
-    });
-
-    // Doughnut Chart: Project Domains (Updated for 12 Projects)
-    new Chart(document.getElementById('domainChart').getContext('2d'), {
-      type: 'doughnut',
+  function renderSkillChart() {
+    if (skillChartInstance) skillChartInstance.destroy();
+    const isLight = document.body.classList.contains('light-theme');
+    const textColor = isLight ? '#0f172a' : '#f4fbfc';
+    const gridColor = isLight ? 'rgba(15,23,42,0.1)' : 'rgba(255,255,255,0.12)';
+    skillChartInstance = new Chart(document.getElementById('skillProficiencyChart'), {
+      type: currentChartType,
       data: {
-        labels: ['Data & Dashboards (6)', 'SQL & Databases (4)', 'Python Desktop Apps (2)'],
+        labels: skillLabels,
         datasets: [{
-          data: [6, 4, 2],
-          backgroundColor: ['#2dd4bf', '#fcd34d', '#fb7185'],
-          borderColor: '#150f2b',
-          borderWidth: 3
+          label: 'Proficiency %',
+          data: skillScores,
+          backgroundColor: currentChartType === 'radar'
+            ? 'rgba(52, 211, 153, 0.24)'
+            : ['#fbbf24', '#34d399', '#38bdf8', '#fb7185', '#a78bfa', '#34d399'],
+          borderColor: currentChartType === 'radar' ? '#34d399' : textColor,
+          borderWidth: currentChartType === 'radar' ? 2 : 0,
+          borderRadius: currentChartType === 'radar' ? 0 : 8
         }]
       },
       options: {
         responsive: true,
         maintainAspectRatio: false,
-        cutout: '62%',
-        plugins: {
-          legend: {
-            position: 'bottom',
-            labels: { padding: 14, usePointStyle: true, color: '#faf8ff' }
-          }
-        }
+        plugins: { legend: { display: false } },
+        scales: currentChartType === 'radar'
+          ? { r: { min: 0, max: 100, ticks: { color: textColor, backdropColor: 'transparent' }, grid: { color: gridColor }, pointLabels: { color: textColor } } }
+          : { x: { ticks: { color: textColor }, grid: { display: false } }, y: { min: 0, max: 100, ticks: { color: textColor }, grid: { color: gridColor } } }
       }
     });
-
-    // Interactive Sales Preview Chart
-    let salesChart = null;
-    function renderSalesChart(mode) {
-      const ctx = document.getElementById('salesChart').getContext('2d');
-      if (salesChart) salesChart.destroy();
-      const isTrend = mode === 'trend';
-      document.getElementById('kpiRev').textContent = isTrend ? '₹4,82,000' : '₹1,75,000 Top';
-      document.getElementById('kpiTop').textContent = isTrend ? 'Dec (+24%)' : 'Electronics (36%)';
-      salesChart = new Chart(ctx, {
-        type: isTrend ? 'line' : 'bar',
-        data: {
-          labels: isTrend
-            ? ['Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-            : ['Electronics', 'Fitness', 'Accessories', 'Books', 'Home'],
-          datasets: [{
-            label: isTrend ? 'Monthly Revenue (₹)' : 'Category Sales (₹)',
-            data: isTrend
-              ? [62000, 71000, 68000, 84000, 92000, 105000]
-              : [175000, 118000, 86000, 58000, 45000],
-            borderColor: '#fcd34d',
-            backgroundColor: isTrend ? 'rgba(45, 212, 191, 0.18)' : [
-              'rgba(45, 212, 191, 0.88)',
-              'rgba(252, 211, 77, 0.88)',
-              'rgba(251, 113, 133, 0.85)',
-              'rgba(56, 189, 248, 0.85)',
-              'rgba(192, 132, 252, 0.82)'
-            ],
-            fill: isTrend,
-            tension: 0.35,
-            borderRadius: isTrend ? 0 : 8,
-            pointRadius: 5,
-            pointBackgroundColor: '#2dd4bf'
-          }]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: { legend: { display: false } },
-          scales: {
-            y: {
-              grid: { color: 'rgba(255,255,255,0.08)' },
-              ticks: { callback: v => '₹' + (v / 1000) + 'k' }
-            },
-            x: { grid: { display: false } }
-          }
-        }
-      });
-    }
-
-    renderSalesChart('trend');
-    const btnSalesTrend = document.getElementById('btnSalesTrend');
-    const btnSalesCategory = document.getElementById('btnSalesCategory');
-    btnSalesTrend.addEventListener('click', () => {
-      btnSalesTrend.classList.add('active');
-      btnSalesCategory.classList.remove('active');
-      renderSalesChart('trend');
-    });
-    btnSalesCategory.addEventListener('click', () => {
-      btnSalesCategory.classList.add('active');
-      btnSalesTrend.classList.remove('active');
-      renderSalesChart('category');
-    });
   }
+
+  const themeToggle = document.getElementById('themeToggle');
+  themeToggle.addEventListener('click', () => {
+    const isLight = document.body.classList.toggle('light-theme');
+    themeToggle.textContent = isLight ? '🌙 Dark' : '☀️ Light';
+    renderSkillChart();
+  });
+
+  const barChartBtn = document.getElementById('barChartBtn');
+  const radarChartBtn = document.getElementById('radarChartBtn');
+  barChartBtn.addEventListener('click', () => {
+    currentChartType = 'bar';
+    barChartBtn.classList.add('active');
+    radarChartBtn.classList.remove('active');
+    renderSkillChart();
+  });
+  radarChartBtn.addEventListener('click', () => {
+    currentChartType = 'radar';
+    radarChartBtn.classList.add('active');
+    barChartBtn.classList.remove('active');
+    renderSkillChart();
+  });
+
+  renderSkillChart();
 </script>
 </body>
 </html>
-```
