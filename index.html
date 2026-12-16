@@ -18,7 +18,6 @@
       --gold: #fbbf24;
       --rose: #fb7185;
       --sky: #38bdf8;
-      --violet: #a78bfa;
       --line: rgba(255, 255, 255, 0.14);
       --glow: 0 22px 60px rgba(0, 0, 0, 0.45);
     }
@@ -34,7 +33,6 @@
       --gold: #d97706;
       --rose: #e11d48;
       --sky: #0284c7;
-      --violet: #7c3aed;
       --line: rgba(15, 23, 42, 0.12);
       --glow: 0 14px 36px rgba(15, 23, 42, 0.08);
     }
@@ -76,8 +74,6 @@
 
     .gold { color: var(--gold); }
     .accent { color: var(--mint); }
-    .sky { color: var(--sky); }
-    .rose { color: var(--rose); }
 
     .grad-text {
       background: linear-gradient(95deg, var(--gold), var(--mint), var(--sky));
@@ -232,7 +228,7 @@
       font-size: 0.95rem;
     }
 
-    /* Hero + 3D Sphere + Orbital Animations */
+    /* Hero + Live Skill Sphere */
     .hero {
       padding: 76px 0 66px;
     }
@@ -366,21 +362,11 @@
       animation: spinCCW 19s linear infinite;
     }
 
-    .orbit-ring.r3 {
-      inset: 74px;
-      border: 1px solid rgba(52, 211, 153, 0.12);
-      animation: pulseRing 4.5s ease-in-out infinite;
-    }
-
     @keyframes spinCW {
       to { transform: rotate(360deg); }
     }
     @keyframes spinCCW {
       to { transform: rotate(-360deg); }
-    }
-    @keyframes pulseRing {
-      0%, 100% { transform: scale(0.98); opacity: 0.45; }
-      50% { transform: scale(1.02); opacity: 0.9; }
     }
 
     #globeCanvas {
@@ -635,7 +621,7 @@
       border: 1px solid rgba(52, 211, 153, 0.28);
     }
 
-    /* Projects + Realistic SS Mockups */
+    /* Projects */
     .filters {
       display: flex;
       flex-wrap: wrap;
@@ -671,7 +657,7 @@
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: 16px;
-      padding: 16px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -687,139 +673,21 @@
       display: none;
     }
 
-    .ss-frame {
-      height: 142px;
-      border-radius: 12px;
-      background: #071b20;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      margin-bottom: 12px;
-      padding: 10px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .ss-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .ss-dots {
-      display: flex;
-      gap: 5px;
-    }
-
-    .ss-dots span {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      display: inline-block;
-    }
-
-    .ss-dots span:nth-child(1) { background: #fb7185; }
-    .ss-dots span:nth-child(2) { background: #fbbf24; }
-    .ss-dots span:nth-child(3) { background: #34d399; }
-
-    .ss-pill {
-      font-size: 0.65rem;
-      padding: 2px 7px;
-      border-radius: 5px;
-      background: rgba(56, 189, 248, 0.16);
-      color: #7dd3fc;
-      font-weight: 700;
-    }
-
-    .ss-kpis {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 6px;
-    }
-
-    .ss-kpi {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 6px;
-      padding: 4px 6px;
-    }
-
-    .ss-kpi b {
-      display: block;
-      font-size: 0.74rem;
-      color: #34d399;
-    }
-
-    .ss-kpi span {
-      display: block;
-      font-size: 0.58rem;
-      color: #94a3b8;
-    }
-
-    .ss-bars {
-      display: flex;
-      align-items: flex-end;
-      gap: 6px;
-      height: 44px;
-      padding: 0 4px;
-    }
-
-    .ss-bars i {
-      flex: 1;
-      display: block;
-      border-radius: 3px 3px 0 0;
-      background: linear-gradient(180deg, #38bdf8, #34d399);
-    }
-
-    .ss-table {
-      display: grid;
-      gap: 5px;
-      font-size: 0.64rem;
-      color: #cbd5e1;
-    }
-
-    .ss-row {
-      display: grid;
-      grid-template-columns: 1.2fr 1fr 0.8fr;
-      gap: 6px;
-      background: rgba(255, 255, 255, 0.04);
-      padding: 4px 7px;
-      border-radius: 5px;
-    }
-
-    .ss-row .ok { color: #34d399; font-weight: 700; }
-    .ss-row .warn { color: #fbbf24; font-weight: 700; }
-
-    .ss-scatter {
-      position: relative;
-      height: 70px;
-      background: rgba(255, 255, 255, 0.03);
-      border-radius: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      overflow: hidden;
-    }
-
-    .dot {
-      position: absolute;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-    }
-
     .p-num {
       font-size: 0.72rem;
       color: var(--gold);
       font-weight: 800;
       letter-spacing: 0.6px;
+      margin-bottom: 4px;
     }
 
     .card h3 {
-      font-size: 1.05rem;
-      margin: 3px 0 6px;
+      font-size: 1.08rem;
+      margin-bottom: 6px;
     }
 
     .card p {
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       color: var(--muted);
     }
 
@@ -827,7 +695,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin: 10px 0;
+      margin: 12px 0 6px;
     }
 
     .tag {
@@ -840,6 +708,24 @@
       font-weight: 600;
     }
 
+    .status-badge {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--sky);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+    }
+
+    .status-badge.repo {
+      background: rgba(251, 191, 36, 0.14);
+      color: var(--gold);
+      border-color: rgba(251, 191, 36, 0.34);
+    }
+
     .btn-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -848,7 +734,7 @@
     }
 
     .d-btn {
-      padding: 8px 10px;
+      padding: 9px 10px;
       border-radius: 9px;
       border: none;
       background: var(--gold);
@@ -859,7 +745,7 @@
     }
 
     .g-btn {
-      padding: 8px 10px;
+      padding: 9px 10px;
       border-radius: 9px;
       border: 1px solid rgba(52, 211, 153, 0.4);
       background: rgba(52, 211, 153, 0.1);
@@ -933,7 +819,7 @@
       font-weight: 600;
     }
 
-    .field input, .field select, .field textarea {
+    .field input, .field textarea {
       width: 100%;
       padding: 10px 12px;
       border-radius: 9px;
@@ -1133,9 +1019,8 @@
         <div class="globe-box">
           <div class="orbit-ring"></div>
           <div class="orbit-ring r2"></div>
-          <div class="orbit-ring r3"></div>
-          <canvas id="globeCanvas" width="400" height="350" aria-label="3D Skill Sphere"></canvas>
-          <div class="globe-note">Interactive 3D Skill Sphere + Orbital Rings — Drag to rotate</div>
+          <canvas id="globeCanvas" width="400" height="350" aria-label="Live Skill Tool Sphere"></canvas>
+          <div class="globe-note">Live Skill Tool Sphere — Drag to rotate (Python • SQL • Power BI • Excel • Pandas)</div>
         </div>
       </div>
     </section>
@@ -1304,233 +1189,167 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
+    <!-- ORIGINAL 12 PROJECTS + 5 GITHUB REPOS -->
     <section id="projects">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">06 / PROJECTS &amp; REPOS</div>
-          <h2>Analytics &amp; <span class="gold">Software Projects</span> 💼</h2>
-          <p>Includes your 5 GitHub repositories with dashboard/database previews and <strong>View Details</strong> modals</p>
+          <div class="eyebrow">06 / PORTFOLIO SHOWCASE</div>
+          <h2>12 Analytics &amp; <span class="gold">Software Projects</span> 💼</h2>
+          <p>Original 12 projects restored with your 5 GitHub repositories and <strong>View Details</strong> modal</p>
         </div>
 
         <div class="filters" id="filterBar">
           <button class="f-btn active" data-f="all" type="button">All (12)</button>
-          <button class="f-btn" data-f="bi" type="button">BI &amp; Visualization</button>
-          <button class="f-btn" data-f="python-sql" type="button">Python &amp; SQL</button>
-          <button class="f-btn" data-f="excel-web" type="button">Excel &amp; Tools</button>
+          <button class="f-btn" data-f="bi" type="button">Power BI &amp; Tableau</button>
+          <button class="f-btn" data-f="python" type="button">Python &amp; SQL</button>
+          <button class="f-btn" data-f="excel" type="button">Excel &amp; Reporting</button>
+          <button class="f-btn" data-f="web" type="button">Web &amp; Tools</button>
         </div>
 
         <div class="grid3" id="projGrid">
-          <!-- 1 -->
+          <!-- 01 -->
           <article class="card" data-cat="bi">
             <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">POWER BI • KPI</span></div>
-                <div class="ss-kpis">
-                  <div class="ss-kpi"><b>+24.8%</b><span>Revenue</span></div>
-                  <div class="ss-kpi"><b>31.4%</b><span>Margin</span></div>
-                  <div class="ss-kpi"><b>96.2%</b><span>Target</span></div>
-                </div>
-                <div class="ss-bars"><i style="height:48%"></i><i style="height:72%"></i><i style="height:60%"></i><i style="height:88%"></i><i style="height:95%"></i></div>
-              </div>
               <div class="p-num">PROJECT 01</div>
-              <h3>Executive Sales &amp; Profit Intelligence Dashboard</h3>
-              <p>Tracks revenue, profit margins, regional performance, and variance using Power BI and DAX measures.</p>
-              <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Profit KPIs</span></div>
+              <h3>Sales &amp; Revenue KPI Dashboard</h3>
+              <p>Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.</p>
+              <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">KPIs</span></div>
+              <span class="status-badge repo">🔗 Executive-Sales-Profit-Intelligence-Dashboard</span>
             </div>
             <div class="btn-row">
-              <button class="d-btn" data-m="p1" type="button">View Details →</button>
+              <button class="d-btn" data-m="p01" type="button">View Details →</button>
               <a class="g-btn" href="https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </article>
 
-          <!-- 2 -->
-          <article class="card" data-cat="python-sql">
+          <!-- 02 -->
+          <article class="card" data-cat="bi">
             <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">RFM CLUSTERS</span></div>
-                <div class="ss-scatter">
-                  <span class="dot" style="top:18%;left:22%;background:#34d399"></span>
-                  <span class="dot" style="top:28%;left:30%;background:#34d399"></span>
-                  <span class="dot" style="top:14%;left:36%;background:#34d399"></span>
-                  <span class="dot" style="top:54%;left:60%;background:#fbbf24"></span>
-                  <span class="dot" style="top:64%;left:68%;background:#fbbf24"></span>
-                  <span class="dot" style="top:42%;left:76%;background:#fb7185"></span>
-                  <span class="dot" style="top:70%;left:28%;background:#38bdf8"></span>
-                </div>
-              </div>
               <div class="p-num">PROJECT 02</div>
-              <h3>Customer Segmentation &amp; RFM Analytics</h3>
-              <p>Segments customers by Recency, Frequency, and Monetary value to identify high-value and at-risk buyers.</p>
-              <div class="tags"><span class="tag">Python</span><span class="tag">RFM</span><span class="tag">Pandas</span></div>
+              <h3>Customer Retention &amp; Cohort View</h3>
+              <p>Tableau visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.</p>
+              <div class="tags"><span class="tag">Tableau</span><span class="tag">EDA</span></div>
+              <span class="status-badge repo">🔗 Customer-Segmentation-RFM-Analytics</span>
             </div>
             <div class="btn-row">
-              <button class="d-btn" data-m="p2" type="button">View Details →</button>
+              <button class="d-btn" data-m="p02" type="button">View Details →</button>
               <a class="g-btn" href="https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </article>
 
-          <!-- 3 -->
-          <article class="card" data-cat="python-sql">
+          <!-- 03 -->
+          <article class="card" data-cat="python">
             <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">SQL BILLING DB</span></div>
-                <div class="ss-table">
-                  <div class="ss-row"><span>#PAT-104</span><span>Ward &amp; Lab</span><span class="ok">Settled</span></div>
-                  <div class="ss-row"><span>#PAT-109</span><span>Pharmacy</span><span class="warn">Pending</span></div>
-                  <div class="ss-row"><span>#PAT-112</span><span>OPD &amp; Scan</span><span class="ok">Settled</span></div>
-                </div>
-              </div>
               <div class="p-num">PROJECT 03</div>
-              <h3>Hospital Billing &amp; Patient Records Database</h3>
-              <p>Relational SQL database structure for patient records, treatments, billing invoices, and payment tracking.</p>
-              <div class="tags"><span class="tag">SQL</span><span class="tag">Database</span><span class="tag">Billing</span></div>
+              <h3>Retail Data Cleaning &amp; SQL Pipeline</h3>
+              <p>Cleaned messy CSV records with Pandas &amp; NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Pandas</span></div>
+              <span class="status-badge">BI Analytics</span>
             </div>
             <div class="btn-row">
-              <button class="d-btn" data-m="p3" type="button">View Details →</button>
+              <button class="d-btn" data-m="p03" type="button">View Details →</button>
+              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="card" data-cat="excel">
+            <div>
+              <div class="p-num">PROJECT 04</div>
+              <h3>Dynamic Expense &amp; Budget Tracker</h3>
+              <p>Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.</p>
+              <div class="tags"><span class="tag">Excel</span><span class="tag">Pivot Tables</span></div>
+              <span class="status-badge">Spreadsheet</span>
+            </div>
+            <div class="btn-row">
+              <button class="d-btn" data-m="p04" type="button">View Details →</button>
+              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="card" data-cat="python">
+            <div>
+              <div class="p-num">PROJECT 05</div>
+              <h3>Desktop Inventory &amp; Record Manager</h3>
+              <p>GUI application built with Python Tkinter and SQLite to add, search, filter, and export operational records.</p>
+              <div class="tags"><span class="tag">Tkinter</span><span class="tag">SQLite</span></div>
+              <span class="status-badge repo">🔗 Hospital-Billing-Patient-Records-Database</span>
+            </div>
+            <div class="btn-row">
+              <button class="d-btn" data-m="p05" type="button">View Details →</button>
               <a class="g-btn" href="https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </article>
 
-          <!-- 4 -->
-          <article class="card" data-cat="python-sql">
+          <!-- 06 -->
+          <article class="card" data-cat="python">
             <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">EDA &amp; OUTLIERS</span></div>
-                <div class="ss-scatter">
-                  <span class="dot" style="top:58%;left:18%;background:#38bdf8"></span>
-                  <span class="dot" style="top:62%;left:26%;background:#38bdf8"></span>
-                  <span class="dot" style="top:55%;left:35%;background:#38bdf8"></span>
-                  <span class="dot" style="top:60%;left:44%;background:#38bdf8"></span>
-                  <span class="dot" style="top:16%;left:78%;background:#fb7185"></span>
-                  <span class="dot" style="top:22%;left:84%;background:#fb7185"></span>
-                </div>
-              </div>
-              <div class="p-num">PROJECT 04</div>
-              <h3>E-Commerce EDA &amp; Outlier Detection</h3>
-              <p>Cleans e-commerce order data, detects anomalies/outliers, and uncovers category and pricing trends.</p>
-              <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Outliers</span></div>
+              <div class="p-num">PROJECT 06</div>
+              <h3>Exploratory Data Analysis Notebook</h3>
+              <p>Statistical distributions, outlier checks, and correlation heatmaps using Matplotlib and Seaborn.</p>
+              <div class="tags"><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">NumPy</span></div>
+              <span class="status-badge repo">🔗 E-Commerce-EDA-Outlier-Detection</span>
             </div>
             <div class="btn-row">
-              <button class="d-btn" data-m="p4" type="button">View Details →</button>
+              <button class="d-btn" data-m="p06" type="button">View Details →</button>
               <a class="g-btn" href="https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </article>
 
-          <!-- 5 -->
+          <!-- 07 -->
           <article class="card" data-cat="bi">
             <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">GLOBAL WAVE</span></div>
-                <div class="ss-bars"><i style="height:30%;background:#38bdf8"></i><i style="height:82%;background:#fb7185"></i><i style="height:45%;background:#38bdf8"></i><i style="height:68%;background:#fbbf24"></i><i style="height:35%;background:#34d399"></i></div>
-              </div>
-              <div class="p-num">PROJECT 05</div>
-              <h3>Global Healthcare Pandemic Trends Visualizer</h3>
-              <p>Visualizes multi-country pandemic waves, growth trajectories, and comparative healthcare timelines.</p>
-              <div class="tags"><span class="tag">Visualization</span><span class="tag">Time Series</span><span class="tag">Trends</span></div>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p5" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 6 -->
-          <article class="card" data-cat="bi">
-            <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">COHORT MATRIX</span></div>
-                <div class="ss-table">
-                  <div class="ss-row"><span>Jan Cohort</span><span>M1: 74%</span><span class="ok">M3: 52%</span></div>
-                  <div class="ss-row"><span>Feb Cohort</span><span>M1: 79%</span><span class="ok">M3: 58%</span></div>
-                  <div class="ss-row"><span>Mar Cohort</span><span>M1: 81%</span><span class="warn">M3: 47%</span></div>
-                </div>
-              </div>
-              <div class="p-num">PROJECT 06</div>
-              <h3>Customer Retention &amp; Cohort View</h3>
-              <p>Analyzes repeat orders, seasonal demand spikes, and customer retention across cohorts.</p>
-              <div class="tags"><span class="tag">Tableau</span><span class="tag">Cohort</span></div>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p6" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 7 -->
-          <article class="card" data-cat="excel-web">
-            <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">EXCEL PIVOT</span></div>
-                <div class="ss-kpis">
-                  <div class="ss-kpi"><b>₹42.5k</b><span>Budget</span></div>
-                  <div class="ss-kpi"><b>₹38.1k</b><span>Actual</span></div>
-                  <div class="ss-kpi"><b>-10.3%</b><span>Saved</span></div>
-                </div>
-                <div class="ss-bars"><i style="height:64%;background:#fbbf24"></i><i style="height:52%;background:#34d399"></i><i style="height:75%;background:#fbbf24"></i><i style="height:48%;background:#34d399"></i></div>
-              </div>
               <div class="p-num">PROJECT 07</div>
-              <h3>Dynamic Expense &amp; Budget Tracker</h3>
-              <p>Automated Excel tracker with Pivot Tables, variance checks, and budget summary charts.</p>
-              <div class="tags"><span class="tag">Excel</span><span class="tag">Pivot Tables</span></div>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p7" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 8 -->
-          <article class="card" data-cat="python-sql">
-            <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">TKINTER APP</span></div>
-                <div class="ss-table">
-                  <div class="ss-row"><span>SKU-201</span><span>Stock: 148</span><span class="ok">In Stock</span></div>
-                  <div class="ss-row"><span>SKU-208</span><span>Stock: 09</span><span class="warn">Low Alert</span></div>
-                  <div class="ss-row"><span>SKU-215</span><span>Stock: 84</span><span class="ok">In Stock</span></div>
-                </div>
-              </div>
-              <div class="p-num">PROJECT 08</div>
-              <h3>Desktop Inventory &amp; Record Manager</h3>
-              <p>Python Tkinter + SQLite desktop app to add, search, update, and export records.</p>
-              <div class="tags"><span class="tag">Tkinter</span><span class="tag">SQLite</span></div>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p8" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 9 -->
-          <article class="card" data-cat="bi">
-            <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">OPS TURNAROUND</span></div>
-                <div class="ss-bars"><i style="height:78%;background:#38bdf8"></i><i style="height:62%;background:#38bdf8"></i><i style="height:40%;background:#34d399"></i><i style="height:55%;background:#fbbf24"></i></div>
-              </div>
-              <div class="p-num">PROJECT 09</div>
               <h3>Service &amp; Operations Turnaround Tracker</h3>
-              <p>Monitors turnaround times, workflow stages, and completion efficiency.</p>
+              <p>Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.</p>
               <div class="tags"><span class="tag">Power BI</span><span class="tag">Operations</span></div>
+              <span class="status-badge">Ops BI</span>
             </div>
             <div class="btn-row">
-              <button class="d-btn" data-m="p9" type="button">View Details →</button>
+              <button class="d-btn" data-m="p07" type="button">View Details →</button>
+              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- 08 -->
+          <article class="card" data-cat="excel">
+            <div>
+              <div class="p-num">PROJECT 08</div>
+              <h3>Sales Funnel &amp; Conversion Report</h3>
+              <p>Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.</p>
+              <div class="tags"><span class="tag">Excel</span><span class="tag">Funnel KPIs</span></div>
+              <span class="status-badge">Reporting</span>
+            </div>
+            <div class="btn-row">
+              <button class="d-btn" data-m="p08" type="button">View Details →</button>
+              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- 09 -->
+          <article class="card" data-cat="python">
+            <div>
+              <div class="p-num">PROJECT 09</div>
+              <h3>Relational Query &amp; Reporting Pack</h3>
+              <p>Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.</p>
+              <div class="tags"><span class="tag">SQL</span><span class="tag">Joins &amp; CTEs</span></div>
+              <span class="status-badge">Database</span>
+            </div>
+            <div class="btn-row">
+              <button class="d-btn" data-m="p09" type="button">View Details →</button>
               <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </article>
 
           <!-- 10 -->
-          <article class="card" data-cat="excel-web">
+          <article class="card" data-cat="web">
             <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">SALES FUNNEL</span></div>
-                <div class="ss-bars"><i style="height:95%;background:#38bdf8"></i><i style="height:70%;background:#34d399"></i><i style="height:46%;background:#fbbf24"></i><i style="height:28%;background:#fb7185"></i></div>
-              </div>
               <div class="p-num">PROJECT 10</div>
-              <h3>Sales Funnel &amp; Conversion Report</h3>
-              <p>Tracks lead-to-close conversion rates and stage drop-offs in structured Excel views.</p>
-              <div class="tags"><span class="tag">Excel</span><span class="tag">Funnel</span></div>
+              <h3>Interactive KPI Summary Web View</h3>
+              <p>Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.</p>
+              <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span></div>
+              <span class="status-badge">Web</span>
             </div>
             <div class="btn-row">
               <button class="d-btn" data-m="p10" type="button">View Details →</button>
@@ -1541,42 +1360,26 @@
           <!-- 11 -->
           <article class="card" data-cat="bi">
             <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">REGION BENCHMARK</span></div>
-                <div class="ss-kpis">
-                  <div class="ss-kpi"><b>North</b><span>+19%</span></div>
-                  <div class="ss-kpi"><b>West</b><span>+14%</span></div>
-                  <div class="ss-kpi"><b>South</b><span>+22%</span></div>
-                </div>
-                <div class="ss-bars"><i style="height:68%"></i><i style="height:56%"></i><i style="height:84%"></i><i style="height:74%"></i></div>
-              </div>
               <div class="p-num">PROJECT 11</div>
               <h3>Regional Performance Comparison</h3>
-              <p>Compares regional sales, growth, and target variance across territories.</p>
-              <div class="tags"><span class="tag">Tableau</span><span class="tag">KPIs</span></div>
+              <p>Side-by-side comparison of regional growth, category mix, and variance against baseline goals.</p>
+              <div class="tags"><span class="tag">Tableau</span><span class="tag">Variance</span></div>
+              <span class="status-badge repo">🔗 Global-Healthcare-Pandemic-Trends-Visualizer</span>
             </div>
             <div class="btn-row">
               <button class="d-btn" data-m="p11" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="g-btn" href="https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </article>
 
           <!-- 12 -->
-          <article class="card" data-cat="excel-web">
+          <article class="card" data-cat="web">
             <div>
-              <div class="ss-frame">
-                <div class="ss-top"><span class="ss-dots"><span></span><span></span><span></span></span><span class="ss-pill">PORTFOLIO UI</span></div>
-                <div class="ss-kpis">
-                  <div class="ss-kpi"><b>12</b><span>Projects</span></div>
-                  <div class="ss-kpi"><b>5</b><span>GitHub</span></div>
-                  <div class="ss-kpi"><b>PDF</b><span>Ready</span></div>
-                </div>
-                <div class="ss-bars"><i style="height:60%;background:#34d399"></i><i style="height:80%;background:#fbbf24"></i><i style="height:72%;background:#38bdf8"></i></div>
-              </div>
               <div class="p-num">PROJECT 12</div>
               <h3>Personal Data Analyst Portfolio</h3>
-              <p>Interactive portfolio with 3D skill globe, Chart.js graph, project modals, and PDF print.</p>
-              <div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Chart.js</span></div>
+              <p>Custom portfolio featuring interactive Chart.js proficiency views, light/dark themes, and project filtering.</p>
+              <div class="tags"><span class="tag">Chart.js</span><span class="tag">Responsive</span></div>
+              <span class="status-badge">Live Site</span>
             </div>
             <div class="btn-row">
               <button class="d-btn" data-m="p12" type="button">View Details →</button>
@@ -1634,7 +1437,7 @@
     </section>
   </main>
 
-  <!-- MODAL -->
+  <!-- DETAILS MODAL -->
   <div class="modal-bg" id="modalBg">
     <div class="modal-box">
       <div class="modal-top">
@@ -1647,7 +1450,7 @@
       <p id="mDesc" style="color:var(--muted);margin:10px 0"></p>
       <ul id="mList"></ul>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn" id="mGit" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">Open GitHub Repo ↗</a>
+        <a class="btn" id="mGit" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">Open on GitHub ↗</a>
         <button class="btn sec" id="mClose2" type="button">Close</button>
       </div>
     </div>
@@ -1702,18 +1505,18 @@
     });
 
     const modalData = {
-      p1: { sub: 'POWER BI • DAX', title: 'Executive Sales & Profit Intelligence Dashboard', desc: 'Tracks revenue, profit margins, regional performance, and target variance.', list: ['DAX measures for net profit & margin %', 'Regional & product category drill-downs', 'Executive KPI summary view'], git: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard' },
-      p2: { sub: 'PYTHON • RFM', title: 'Customer Segmentation & RFM Analytics', desc: 'Segments customers by Recency, Frequency, and Monetary scores.', list: ['Identifies VIP & repeat buyers', 'Flags at-risk & churn segments', 'Supports targeted retention actions'], git: 'https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics' },
-      p3: { sub: 'SQL • DATABASE', title: 'Hospital Billing & Patient Records Database', desc: 'Relational SQL schema & queries for patient records, treatments, and billing.', list: ['Normalized relational tables', 'Billing & balance SQL queries', 'Clean patient record lookup'], git: 'https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database' },
-      p4: { sub: 'PYTHON • EDA', title: 'E-Commerce EDA & Outlier Detection', desc: 'Cleans e-commerce order data and detects pricing/order anomalies.', list: ['Handles missing & noisy entries', 'Flags statistical outliers', 'Highlights key category trends'], git: 'https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection' },
-      p5: { sub: 'VISUALIZATION • TRENDS', title: 'Global Healthcare Pandemic Trends Visualizer', desc: 'Visualizes multi-country pandemic waves and healthcare trends over time.', list: ['Time-series trend comparison', 'Multi-country tracking', 'Clear wave & recovery view'], git: 'https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer' },
-      p6: { sub: 'TABLEAU', title: 'Customer Retention & Cohort View', desc: 'Tracks repeat buyers and cohort behavior.', list: ['Cohort retention matrix', 'Seasonal demand check'], git: 'https://github.com/umeshjtv0001' },
-      p7: { sub: 'EXCEL', title: 'Dynamic Expense & Budget Tracker', desc: 'Budget vs actual expense tracking in Excel.', list: ['Pivot Tables & formulas', 'Variance highlights'], git: 'https://github.com/umeshjtv0001' },
-      p8: { sub: 'TKINTER + SQLITE', title: 'Desktop Inventory & Record Manager', desc: 'Local database desktop app built with Python.', list: ['Add, search & filter records', 'SQLite persistence'], git: 'https://github.com/umeshjtv0001' },
-      p9: { sub: 'POWER BI', title: 'Service & Operations Turnaround Tracker', desc: 'Tracks turnaround speed and workflow efficiency.', list: ['Stage turnaround tracking', 'Bottleneck visibility'], git: 'https://github.com/umeshjtv0001' },
-      p10: { sub: 'EXCEL', title: 'Sales Funnel & Conversion Report', desc: 'Analyzes lead conversion across funnel stages.', list: ['Stage conversion metrics', 'Drop-off summary'], git: 'https://github.com/umeshjtv0001' },
-      p11: { sub: 'TABLEAU', title: 'Regional Performance Comparison', desc: 'Compares regions on revenue and targets.', list: ['Territory comparison', 'Target variance view'], git: 'https://github.com/umeshjtv0001' },
-      p12: { sub: 'PORTFOLIO', title: 'Personal Data Analyst Portfolio', desc: 'Showcases projects, 3D skill sphere, charts, and PDF print.', list: ['Interactive filters & modals', 'Print-to-PDF layout'], git: 'https://github.com/umeshjtv0001' }
+      p01: { sub: 'PROJECT 01 • POWER BI & DAX', title: 'Sales & Revenue KPI Dashboard', desc: 'Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.', list: ['Repo: Executive-Sales-Profit-Intelligence-Dashboard', 'DAX measures for profit, revenue & variance', 'Regional & category KPI drill-downs'], git: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard' },
+      p02: { sub: 'PROJECT 02 • TABLEAU & RFM', title: 'Customer Retention & Cohort View', desc: 'Visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.', list: ['Repo: Customer-Segmentation-RFM-Analytics', 'Recency, Frequency & Monetary customer segmentation', 'Retention & repeat-buyer insights'], git: 'https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics' },
+      p03: { sub: 'PROJECT 03 • PYTHON & SQL', title: 'Retail Data Cleaning & SQL Pipeline', desc: 'Cleaned messy CSV records with Pandas & NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.', list: ['Data cleaning & standardization pipeline', 'SQL aggregations for top SKUs & stock gaps'], git: 'https://github.com/umeshjtv0001' },
+      p04: { sub: 'PROJECT 04 • EXCEL', title: 'Dynamic Expense & Budget Tracker', desc: 'Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.', list: ['Pivot Tables & automated expense summaries', 'Budget variance & category charts'], git: 'https://github.com/umeshjtv0001' },
+      p05: { sub: 'PROJECT 05 • RECORDS & SQL', title: 'Desktop Inventory & Record Manager', desc: 'Record management workflow covering entries, search, filtering, billing, and structured database storage.', list: ['Repo: Hospital-Billing-Patient-Records-Database', 'Structured patient & billing record queries', 'Clean search, filter & tracking workflow'], git: 'https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database' },
+      p06: { sub: 'PROJECT 06 • EDA & OUTLIERS', title: 'Exploratory Data Analysis Notebook', desc: 'Statistical distributions, outlier checks, and correlation exploration on transaction & e-commerce data.', list: ['Repo: E-Commerce-EDA-Outlier-Detection', 'Outlier detection & anomaly checks', 'Distribution & trend visual summaries'], git: 'https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection' },
+      p07: { sub: 'PROJECT 07 • POWER BI', title: 'Service & Operations Turnaround Tracker', desc: 'Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.', list: ['Turnaround time & completion tracking', 'Workflow bottleneck visibility'], git: 'https://github.com/umeshjtv0001' },
+      p08: { sub: 'PROJECT 08 • EXCEL', title: 'Sales Funnel & Conversion Report', desc: 'Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.', list: ['Stage-to-stage conversion metrics', 'Drop-off & summary KPI cards'], git: 'https://github.com/umeshjtv0001' },
+      p09: { sub: 'PROJECT 09 • SQL', title: 'Relational Query & Reporting Pack', desc: 'Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.', list: ['Multi-table joins & CTEs', 'Clean reporting outputs'], git: 'https://github.com/umeshjtv0001' },
+      p10: { sub: 'PROJECT 10 • WEB', title: 'Interactive KPI Summary Web View', desc: 'Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.', list: ['Responsive KPI grid layout', 'Interactive UI states'], git: 'https://github.com/umeshjtv0001' },
+      p11: { sub: 'PROJECT 11 • TRENDS & VISUALS', title: 'Regional Performance Comparison', desc: 'Comparative trend & regional analysis across time periods and territories.', list: ['Repo: Global-Healthcare-Pandemic-Trends-Visualizer', 'Multi-region time-series trend visualization', 'Comparative wave & regional insights'], git: 'https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer' },
+      p12: { sub: 'PROJECT 12 • PORTFOLIO', title: 'Personal Data Analyst Portfolio', desc: 'Custom portfolio featuring live skill sphere, Chart.js proficiency views, project filtering, and PDF print.', list: ['Interactive skill chart & 3D sphere', 'Dark/Light theme & Print to PDF'], git: 'https://github.com/umeshjtv0001' }
     };
 
     const modalBg = document.getElementById('modalBg');
@@ -1750,13 +1553,13 @@
       e.target.reset();
     };
 
-    // 3D Globe with pulses
+    // Live Skill Tool Sphere
     (function() {
       const c = document.getElementById('globeCanvas');
       const ctx = c.getContext('2d');
       const labels = ['Python', 'SQL', 'Power BI', 'Excel', 'Pandas', 'EDA', 'NumPy', 'Tableau'];
       const pts = [];
-      const n = 76, ga = Math.PI * (3 - Math.sqrt(5));
+      const n = 72, ga = Math.PI * (3 - Math.sqrt(5));
       for (let i = 0; i < n; i++) {
         const y = 1 - (i / (n - 1)) * 2;
         const r = Math.sqrt(Math.max(0, 1 - y * y));
@@ -1764,7 +1567,7 @@
         pts.push({ x: Math.cos(t) * r, y, z: Math.sin(t) * r });
       }
       const tags = labels.map((l, idx) => ({ l, p: pts[Math.floor((idx / labels.length) * n)] }));
-      let ry = 0.35, rx = 0.22, drag = false, lx = 0, ly = 0, tick = 0;
+      let ry = 0.35, rx = 0.22, drag = false, lx = 0, ly = 0;
 
       c.onpointerdown = e => { drag = true; lx = e.clientX; ly = e.clientY; };
       window.onpointerup = () => { drag = false; };
@@ -1787,7 +1590,6 @@
       }
 
       function loop() {
-        tick += 0.04;
         if (!drag) ry += 0.005;
         ctx.clearRect(0, 0, c.width, c.height);
         const p2d = pts.map(proj);
@@ -1802,11 +1604,10 @@
             }
           }
         }
-        p2d.forEach((p, idx) => {
-          const pulse = idx % 8 === 0 ? 1 + 0.45 * Math.sin(tick + idx) : 1;
-          ctx.fillStyle = idx % 8 === 0 ? '#fbbf24' : '#34d399';
+        ctx.fillStyle = '#34d399';
+        p2d.forEach(p => {
           ctx.beginPath();
-          ctx.arc(p.x, p.y, 2.4 * pulse, 0, Math.PI * 2);
+          ctx.arc(p.x, p.y, 2.4, 0, Math.PI * 2);
           ctx.fill();
         });
         tags.forEach(t => {
