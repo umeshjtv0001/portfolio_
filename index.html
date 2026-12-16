@@ -1770,4 +1770,112 @@
       window.onpointerup = () => { drag = false; };
       window.onpointermove = e => {
         if (!drag) return;
-        ry += (e.clientX - lx) *
+        ry += (e.clientX - lx) * 0.008;
+        rx += (e.clientY - ly) * 0.008;
+        lx = e.clientX;
+        ly = e.clientY;
+      };
+
+      function proj(v) {
+        const x1 = v.x * Math.cos(ry) - v.z * Math.sin(ry);
+        const z1 = v.z * Math.cos(ry) + v.x * Math.sin(ry);
+        const y2 = v.y * Math.cos(rx) - z1 * Math.sin(rx);
+        const z2 = z1 * Math.cos(rx) + v.y * Math.sin(rx);
+        const s = 2.6 / (2.6 - z2);
+        const rad = Math.min(c.width, c.height) * 0.34;
+        return { x: c.width / 2 + x1 * rad * s, y: c.height / 2 + y2 * rad * s, z: z2 };
+      }
+
+      function loop() {
+        tick += 0.04;
+        if (!drag) ry += 0.005;
+        ctx.clearRect(0, 0, c.width, c.height);
+        const p2d = pts.map(proj);
+        for (let i = 0; i < p2d.length; i++) {
+          for (let j = i + 1; j < p2d.length; j++) {
+            if (Math.hypot(p2d[i].x - p2d[j].x, p2d[i].y - p2d[j].y) < 56) {
+              ctx.strokeStyle = 'rgba(56,189,248,0.18)';
+              ctx.beginPath();
+              ctx.moveTo(p2d[i].x, p2d[i].y);
+              ctx.lineTo(p2d[j].x, p2d[j].y);
+              ctx.stroke();
+            }
+          }
+        }
+        p2d.forEach((p, idx) => {
+          const pulse = idx % 8 === 0 ? 1 + 0.45 * Math.sin(tick + idx) : 1;
+          ctx.fillStyle = idx % 8 === 0 ? '#fbbf24' : '#34d399';
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, 2.4 * pulse, 0, Math.PI * 2);
+          ctx.fill();
+        });
+        tags.forEach(t => {
+          const p = proj(t.p);
+          if (p.z < -0.5) return;
+          ctx.font = '700 11px sans-serif';
+          const w = ctx.measureText(t.l).width + 14;
+          ctx.fillStyle = 'rgba(4,22,26,0.92)';
+          ctx.strokeStyle = '#38bdf8';
+          ctx.beginPath();
+          ctx.roundRect(p.x - w / 2, p.y - 10, w, 20, 10);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#f4fbfc';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(t.l, p.x, p.y + 0.5);
+        });
+        requestAnimationFrame(loop);
+      }
+      loop();
+    })();
+
+    // Chart.js Bar / Radar toggle
+    const labels = ['Excel', 'SQL', 'Power BI', 'Tableau', 'Python', 'EDA'];
+    const scores = [88, 82, 85, 78, 80, 86];
+    let cType = 'bar';
+    let chart;
+
+    function drawChart() {
+      if (chart) chart.destroy();
+      const isLight = document.body.classList.contains('light-theme');
+      const txt = isLight ? '#0f172a' : '#f4fbfc';
+      const grid = isLight ? 'rgba(15,23,42,0.1)' : 'rgba(255,255,255,0.1)';
+      chart = new Chart(document.getElementById('skillChart'), {
+        type: cType,
+        data: {
+          labels,
+          datasets: [{
+            label: 'Proficiency %',
+            data: scores,
+            backgroundColor: cType === 'radar' ? 'rgba(52,211,153,0.25)' : ['#fbbf24','#34d399','#38bdf8','#fb7185','#a78bfa','#34d399'],
+            borderColor: cType === 'radar' ? '#34d399' : txt,
+            borderWidth: cType === 'radar' ? 2 : 0,
+            borderRadius: cType === 'radar' ? 0 : 7
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: cType === 'radar'
+            ? { r: { min: 0, max: 100, ticks: { color: txt, backdropColor: 'transparent' }, grid: { color: grid }, pointLabels: { color: txt } } }
+            : { x: { ticks: { color: txt }, grid: { display: false } }, y: { min: 0, max: 100, ticks: { color: txt }, grid: { color: grid } } }
+        }
+      });
+    }
+
+    document.getElementById('themeBtn').onclick = () => {
+      document.body.classList.toggle('light-theme');
+      drawChart();
+    };
+
+    const barBtn = document.getElementById('barBtn');
+    const radarBtn = document.getElementById('radarBtn');
+    barBtn.onclick = () => { cType = 'bar'; barBtn.classList.add('active'); radarBtn.classList.remove('active'); drawChart(); };
+    radarBtn.onclick = () => { cType = 'radar'; radarBtn.classList.add('active'); barBtn.classList.remove('active'); drawChart(); };
+
+    drawChart();
+  </script>
+</body>
+</html>
