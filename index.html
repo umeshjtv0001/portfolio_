@@ -381,7 +381,7 @@
       color: var(--mint);
     }
 
-    /* PROJECT BOTTOM ACTION BAR: VIEW DETAILS + GITHUB */
+    /* PROJECT BOTTOM ACTION BAR: VIEW DETAILS + GITHUB SIDE BY SIDE */
     .project-meta-row{
       display:flex;
       align-items:center;
@@ -390,7 +390,7 @@
       margin-top:14px;
       flex-wrap:wrap;
     }
-    .project-status{display:inline-block;color:var(--mint);background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);padding:4px 10px;border-radius:20px;font-size:.75rem;font-weight:700;max-width:100%;word-break:break-word}
+    .project-status{display:inline-block;color:var(--mint);background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);padding:4px 10px;border-radius:20px;font-size:.74rem;font-weight:700;max-width:100%;word-break:break-word}
     .project-status.featured{color:#140c24;background:linear-gradient(135deg,var(--gold),#f59e0b);border-color:transparent}
 
     .project-git-row {
@@ -410,15 +410,16 @@
       justify-content: center;
       gap: 6px;
       width: 100%;
-      padding: 9px 12px;
+      padding: 9px 10px;
       border-radius: 10px;
       border: none;
       background: linear-gradient(135deg, var(--gold), #f59e0b);
       color: #04161a;
-      font-size: .83rem;
+      font-size: .82rem;
       font-weight: 800;
       cursor: pointer;
       transition: all .22s ease;
+      white-space: nowrap;
     }
     .detail-card-btn:hover {
       transform: translateY(-2px);
@@ -428,21 +429,22 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 7px;
+      gap: 6px;
       width: 100%;
-      padding: 9px 12px;
+      padding: 9px 10px;
       border-radius: 10px;
       background: rgba(255,255,255,.06);
       border: 1px solid var(--line);
       color: var(--mint);
-      font-size: .83rem;
+      font-size: .82rem;
       font-weight: 750;
       transition: all .25s ease;
       text-decoration: none;
+      white-space: nowrap;
     }
     .git-card-btn svg {
-      width: 16px;
-      height: 16px;
+      width: 15px;
+      height: 15px;
       fill: currentColor;
       transition: transform .25s ease;
       flex-shrink: 0;
@@ -735,7 +737,6 @@
         <p>Spinning interactive skill wheel + complete Data Analytics, BI, Python &amp; Web stack</p>
       </div>
 
-      <!-- Gol-Gol Ghumne Wala Skill Wheel -->
       <div class="skill-orbit-stage reveal">
         <div class="orbit-wheel-wrap">
           <div class="orbit-ring-spin"></div>
@@ -890,13 +891,13 @@
     </div>
   </section>
 
-  <!-- ALL 12 PROJECTS + 5 GITHUB REPOS + VIEW DETAILS -->
+  <!-- ALL 12 PROJECTS + REPO LINKS + VIEW DETAILS SIDE BY SIDE -->
   <section id="projects">
     <div class="container">
       <div class="section-head">
         <div class="eyebrow">05 / PORTFOLIO SHOWCASE</div>
         <h2>12 Analytics &amp; <span class="gold">Software Projects</span> 💼</h2>
-        <p>Includes your 5 GitHub repositories, <strong>View Details</strong> modal, and category filters</p>
+        <p>Har project card ke neeche <strong>View Details</strong> aur <strong>GitHub Repo</strong> dono buttons saath-saath hain</p>
       </div>
 
       <div class="filter-bar" id="projectFilterBar">
@@ -973,7 +974,7 @@
           </div>
           <div class="project-git-row">
             <button class="detail-card-btn" data-modal="m03" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -997,7 +998,7 @@
           </div>
           <div class="project-git-row">
             <button class="detail-card-btn" data-modal="m04" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1064,12 +1065,12 @@
             <p>Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.</p>
             <div class="tags"><span class="tag">Power BI</span><span class="tag sky">Operations</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Ops BI</span>
+              <span class="project-status featured">⭐ Executive-Sales-Profit-Intelligence-Dashboard</span>
             </div>
           </div>
           <div class="project-git-row">
             <button class="detail-card-btn" data-modal="m07" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1088,12 +1089,12 @@
             <p>Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.</p>
             <div class="tags"><span class="tag gold">Excel</span><span class="tag">Funnel KPIs</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Reporting</span>
+              <span class="project-status featured">⭐ Customer-Segmentation-RFM-Analytics</span>
             </div>
           </div>
           <div class="project-git-row">
             <button class="detail-card-btn" data-modal="m08" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1112,12 +1113,12 @@
             <p>Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.</p>
             <div class="tags"><span class="tag sky">SQL</span><span class="tag">Joins &amp; CTEs</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Database</span>
+              <span class="project-status featured">⭐ Hospital-Billing-Patient-Records-Database</span>
             </div>
           </div>
           <div class="project-git-row">
             <button class="detail-card-btn" data-modal="m09" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1136,12 +1137,12 @@
             <p>Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.</p>
             <div class="tags"><span class="tag">HTML/CSS</span><span class="tag gold">JavaScript</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Web</span>
+              <span class="project-status featured">⭐ E-Commerce-EDA-Outlier-Detection</span>
             </div>
           </div>
           <div class="project-git-row">
             <button class="detail-card-btn" data-modal="m10" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1184,12 +1185,12 @@
             <p>Custom portfolio featuring spinning skill wheel, Chart.js proficiency views, project filters, and modals.</p>
             <div class="tags"><span class="tag">Chart.js</span><span class="tag gold">Responsive</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Live Site</span>
+              <span class="project-status featured">⭐ Executive-Sales-Profit-Intelligence-Dashboard</span>
             </div>
           </div>
           <div class="project-git-row">
             <button class="detail-card-btn" data-modal="m12" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1409,14 +1410,14 @@
     });
   });
 
-  // View Details Modal Data
+  // View Details Modal Data for All 12 Projects
   const projectDetails = {
     m01: {
       badge: 'PROJECT 01 • POWER BI & DAX',
       title: 'Sales & Revenue KPI Dashboard',
       desc: 'Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.',
       points: [
-        'Linked Repository: Executive-Sales-Profit-Intelligence-Dashboard',
+        'Repo: Executive-Sales-Profit-Intelligence-Dashboard',
         'Tracks net profit, revenue growth, and regional target variance',
         'Designed for quick executive KPI review'
       ],
@@ -1427,7 +1428,7 @@
       title: 'Customer Retention & Cohort View',
       desc: 'Visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.',
       points: [
-        'Linked Repository: Customer-Segmentation-RFM-Analytics',
+        'Repo: Customer-Segmentation-RFM-Analytics',
         'Segments customers using Recency, Frequency & Monetary metrics',
         'Highlights retention patterns and seasonal demand shifts'
       ],
@@ -1438,27 +1439,29 @@
       title: 'Retail Data Cleaning & SQL Pipeline',
       desc: 'Cleaned messy CSV records with Pandas & NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.',
       points: [
+        'Repo: E-Commerce-EDA-Outlier-Detection',
         'Standardizes raw retail records and handles missing/inconsistent values',
         'Uses SQL aggregations to identify top-performing SKUs and stock gaps'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection'
     },
     m04: {
       badge: 'PROJECT 04 • EXCEL',
       title: 'Dynamic Expense & Budget Tracker',
       desc: 'Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.',
       points: [
+        'Repo: Executive-Sales-Profit-Intelligence-Dashboard',
         'Pivot Tables for category-wise budget vs. actual tracking',
         'Visual highlights for overspending and variance monitoring'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard'
     },
     m05: {
       badge: 'PROJECT 05 • SQL & RECORDS',
       title: 'Desktop Inventory & Record Manager',
       desc: 'Structured record and billing database workflow to store, search, filter, and manage operational entries cleanly.',
       points: [
-        'Linked Repository: Hospital-Billing-Patient-Records-Database',
+        'Repo: Hospital-Billing-Patient-Records-Database',
         'Organizes patient records, billing items, and query lookups',
         'Supports clean record retrieval and status tracking'
       ],
@@ -1469,7 +1472,7 @@
       title: 'Exploratory Data Analysis Notebook',
       desc: 'Statistical distributions, outlier detection, and e-commerce trend exploration using Python data libraries.',
       points: [
-        'Linked Repository: E-Commerce-EDA-Outlier-Detection',
+        'Repo: E-Commerce-EDA-Outlier-Detection',
         'Detects anomalies and extreme outliers in transaction data',
         'Summarizes category and price distributions clearly'
       ],
@@ -1480,47 +1483,51 @@
       title: 'Service & Operations Turnaround Tracker',
       desc: 'Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.',
       points: [
+        'Repo: Executive-Sales-Profit-Intelligence-Dashboard',
         'Tracks turnaround speed across operational stages',
         'Helps spot delays and improve completion efficiency'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard'
     },
     m08: {
       badge: 'PROJECT 08 • EXCEL',
       title: 'Sales Funnel & Conversion Report',
       desc: 'Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.',
       points: [
+        'Repo: Customer-Segmentation-RFM-Analytics',
         'Measures stage-by-stage lead conversion and drop-offs',
         'Presents clear pipeline KPIs for sales review'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics'
     },
     m09: {
       badge: 'PROJECT 09 • SQL',
       title: 'Relational Query & Reporting Pack',
       desc: 'Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.',
       points: [
+        'Repo: Hospital-Billing-Patient-Records-Database',
         'Combines related tables via SQL joins and aggregations',
         'Produces clean query outputs ready for reporting'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database'
     },
     m10: {
       badge: 'PROJECT 10 • WEB UI',
       title: 'Interactive KPI Summary Web View',
       desc: 'Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.',
       points: [
+        'Repo: E-Commerce-EDA-Outlier-Detection',
         'Mobile-friendly KPI card grid and clean layout hierarchy',
         'Interactive UI controls built with vanilla HTML, CSS & JS'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection'
     },
     m11: {
       badge: 'PROJECT 11 • TRENDS & VISUALS',
       title: 'Regional Performance Comparison',
       desc: 'Comparative trend and regional analysis across timelines, waves, and territories.',
       points: [
-        'Linked Repository: Global-Healthcare-Pandemic-Trends-Visualizer',
+        'Repo: Global-Healthcare-Pandemic-Trends-Visualizer',
         'Compares multi-region trajectories and time-series waves',
         'Highlights regional differences clearly over time'
       ],
@@ -1531,10 +1538,11 @@
       title: 'Personal Data Analyst Portfolio',
       desc: 'Custom portfolio featuring spinning skill wheel, Chart.js proficiency views, project filters, and modals.',
       points: [
+        'Repo: Executive-Sales-Profit-Intelligence-Dashboard',
         'Includes spinning skill wheel, Chart.js bar/radar toggle & theme switcher',
         'Showcases all 12 projects and linked GitHub repositories'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard'
     }
   };
 
