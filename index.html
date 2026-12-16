@@ -1,1682 +1,1460 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Umesh | Data Analyst Portfolio - Excel, SQL, Power BI, Tableau, Python, Rewari, Haryana, India." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Umesh | Data Analyst Portfolio - Excel, SQL, Power BI, Tableau, Python, Rewari, Haryana, India.">
   <title>Umesh | Data Analyst Portfolio 📊</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <style>
     :root {
-      --bg: #04161a;
-      --bg-soft: #082228;
-      --panel: rgba(10, 38, 44, 0.85);
-      --panel2: rgba(14, 48, 56, 0.96);
-      --text: #f4fbfc;
-      --muted: #a6ccd2;
-      --mint: #34d399;
-      --gold: #fbbf24;
-      --rose: #fb7185;
-      --sky: #38bdf8;
-      --line: rgba(255, 255, 255, 0.14);
-      --glow: 0 22px 60px rgba(0, 0, 0, 0.45);
+      --bg:#04161a;
+      --bg-soft:#082228;
+      --panel:rgba(10, 38, 44, 0.78);
+      --panel2:rgba(14, 48, 56, 0.9);
+      --text:#f4fbfc;
+      --muted:#a6ccd2;
+      --mint:#34d399;
+      --gold:#fbbf24;
+      --rose:#fb7185;
+      --sky:#38bdf8;
+      --line:rgba(255,255,255,0.14);
+      --glow:0 22px 60px rgba(0,0,0,0.48);
     }
-
     body.light-theme {
-      --bg: #f4f8f9;
-      --bg-soft: #e6f0f2;
-      --panel: #ffffff;
-      --panel2: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --mint: #059669;
-      --gold: #d97706;
-      --rose: #e11d48;
-      --sky: #0284c7;
-      --line: rgba(15, 23, 42, 0.12);
-      --glow: 0 14px 36px rgba(15, 23, 42, 0.08);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
-      background-color: var(--bg);
+      --bg:#f4f8f9;
+      --bg-soft:#e8f1f3;
+      --panel:rgba(255, 255, 255, 0.92);
+      --panel2:#ffffff;
+      --text:#0f172a;
+      --muted:#475569;
+      --mint:#059669;
+      --gold:#d97706;
+      --rose:#e11d48;
+      --sky:#0284c7;
+      --line:rgba(15,23,42,0.11);
+      --glow:0 16px 42px rgba(15,23,42,0.09);
       background-image:
-        radial-gradient(circle at 12% 10%, rgba(52, 211, 153, 0.16), transparent 36%),
-        radial-gradient(circle at 88% 16%, rgba(56, 189, 248, 0.14), transparent 36%),
-        radial-gradient(circle at 50% 62%, rgba(251, 191, 36, 0.09), transparent 42%);
-      color: var(--text);
-      line-height: 1.65;
-      overflow-x: hidden;
+        radial-gradient(circle at 12% 10%, rgba(16,185,129,0.12), transparent 38%),
+        radial-gradient(circle at 88% 16%, rgba(56,189,248,0.14), transparent 38%),
+        radial-gradient(circle at 50% 60%, rgba(245,158,11,0.08), transparent 45%),
+        radial-gradient(rgba(15,23,42,0.07) 1px, transparent 1px);
     }
-
-    body.light-theme {
+    body.light-theme header{background:rgba(244,248,249,0.9)}
+    body.light-theme .soft{background:rgba(226,238,241,0.65)}
+    body.light-theme .field input,body.light-theme .field select,body.light-theme .field textarea{background:#f8fafc}
+    body.light-theme .float-badge{background:#ffffff;color:#0f172a}
+    *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+    body{
+      font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;
+      background-color:var(--bg);
       background-image:
-        radial-gradient(circle at 12% 10%, rgba(5, 150, 105, 0.09), transparent 38%),
-        radial-gradient(circle at 88% 16%, rgba(2, 132, 199, 0.09), transparent 38%);
+        radial-gradient(circle at 12% 10%, rgba(16,185,129,0.20), transparent 36%),
+        radial-gradient(circle at 88% 16%, rgba(56,189,248,0.18), transparent 36%),
+        radial-gradient(circle at 50% 60%, rgba(251,191,36,0.11), transparent 42%),
+        radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size:100% 100%, 100% 100%, 100% 100%, 28px 28px;
+      color:var(--text);
+      line-height:1.7;
+      overflow-x:hidden;
     }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1220px, 92%);
-      margin: auto;
-    }
-
-    .gold { color: var(--gold); }
-    .accent { color: var(--mint); }
-
-    .grad-text {
-      background: linear-gradient(95deg, var(--gold), var(--mint), var(--sky));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
-      width: 0;
-      background: linear-gradient(90deg, var(--mint), var(--gold), var(--rose));
-      z-index: 120;
-    }
-
+    ::selection{background:var(--gold);color:#140c24}
+    .progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--mint),var(--gold),var(--rose));z-index:100}
+    .grad-text{background:linear-gradient(100deg,var(--gold),var(--mint),var(--rose));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .accent{color:var(--mint)}
+    .gold{color:var(--gold)}
+    .rose{color:var(--rose)}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1220px,92%);margin:auto}
     /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(4, 22, 26, 0.9);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--line);
+    header{position:sticky;top:0;z-index:30;background:rgba(4,22,26,0.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{font-size:1.45rem;font-weight:850;letter-spacing:.3px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+    .logo span{color:var(--gold)}
+    .nav-links{display:flex;list-style:none;gap:20px;flex-wrap:wrap;justify-content:flex-end}
+    .nav-links a{font-size:.9rem;color:var(--muted);transition:.2s;font-weight:600}
+    .nav-links a:hover{color:var(--gold)}
+    .menu-btn{display:none;background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:9px;cursor:pointer;font-size:.92rem}
+    /* Hero */
+    .hero{padding:90px 0 78px;min-height:620px;display:flex;align-items:center;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .85fr;gap:48px;align-items:center}
+    .eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:2.2px;text-transform:uppercase}
+    .hero h1{font-size:clamp(2.9rem,6.4vw,4.9rem);line-height:1.06;margin:14px 0;letter-spacing:-1.8px;font-weight:900}
+    .hero h2{font-size:clamp(1.15rem,2.5vw,1.6rem);margin-bottom:16px;font-weight:750;color:var(--mint)}
+    .hero p{color:var(--muted);max-width:650px;margin-bottom:22px;font-size:1.03rem}
+    .availability{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid rgba(45,212,191,.35);border-radius:30px;background:rgba(45,212,191,.1);color:var(--text);font-size:.84rem;margin:2px 0 22px;font-weight:600}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:11px;background:linear-gradient(135deg,var(--gold),#f59e0b);color:#140c24;font-weight:800;border:none;transition:.22s;cursor:pointer;font-size:.94rem;box-shadow:0 8px 25px rgba(252,211,77,.24)}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(252,211,77,.38)}
+    .btn.secondary{background:rgba(255,255,255,.05);color:var(--text);border:1px solid var(--line);box-shadow:none}
+    .btn.secondary:hover{border-color:var(--mint);color:var(--mint)}
+    /* Visual Frame */
+    .hero-visual{display:flex;flex-direction:column;align-items:center;gap:12px}
+    .photo-stage{position:relative;padding:18px 24px;display:flex;flex-direction:column;align-items:center}
+    .passport-frame{
+      width:246px;height:328px;border-radius:22px;padding:5px;
+      background:linear-gradient(145deg,var(--gold),var(--mint),var(--rose));
+      box-shadow:0 24px 70px rgba(0,0,0,.65), 0 0 45px rgba(252,211,77,.18);
+      position:relative;
     }
-
-    body.light-theme header {
-      background: rgba(244, 248, 249, 0.92);
+    .passport-inner{
+      width:100%;height:100%;border-radius:18px;overflow:hidden;
+      background:#1a1333;position:relative;border:2px solid rgba(13,8,28,.85)
     }
-
-    nav {
-      min-height: 70px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .logo {
-      font-size: 1.38rem;
-      font-weight: 850;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .nav-links {
-      display: flex;
-      list-style: none;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .nav-links a {
-      font-size: 0.88rem;
-      color: var(--muted);
-      font-weight: 600;
-      transition: 0.2s;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .chip {
-      padding: 7px 13px;
-      border-radius: 10px;
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text);
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-
-    body.light-theme .chip {
-      background: rgba(15, 23, 42, 0.04);
-    }
-
-    .chip:hover {
-      border-color: var(--mint);
-      color: var(--mint);
-    }
-
-    .chip.pdf {
-      background: linear-gradient(135deg, var(--gold), #f59e0b);
-      color: #140c24;
-      border: none;
-      font-weight: 800;
-    }
-
-    .menu-btn {
-      display: none;
-      padding: 7px 11px;
-      border-radius: 9px;
-      border: 1px solid var(--line);
-      background: var(--panel2);
-      color: var(--text);
-      font-size: 0.85rem;
-      cursor: pointer;
-    }
-
+    .float-badge{position:absolute;z-index:5;padding:8px 13px;border-radius:12px;background:rgba(20,13,41,.95);border:1px solid var(--line);font-size:.78rem;font-weight:700;color:var(--text);box-shadow:0 12px 30px rgba(0,0,0,.48);display:flex;align-items:center;gap:6px;white-space:nowrap}
+    .float-badge.top-left{top:0;left:-14px;border-color:rgba(45,212,191,.5)}
+    .float-badge.bottom-right{bottom:86px;right:-26px;border-color:rgba(252,211,77,.5)}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+    .stat{padding:16px 12px;background:var(--panel);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;text-align:center;transition:.22s}
+    .stat:hover{border-color:rgba(252,211,77,.5);transform:translateY(-3px)}
+    .stat strong{display:block;font-size:1.5rem;color:var(--gold);line-height:1.3}
+    .stat span{font-size:.78rem;color:var(--muted)}
     /* Sections */
-    section {
-      padding: 72px 0;
-    }
-
-    .soft {
-      background: rgba(8, 34, 40, 0.56);
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    body.light-theme .soft {
-      background: var(--bg-soft);
-    }
-
-    .section-head {
-      text-align: center;
-      margin-bottom: 36px;
-    }
-
-    .eyebrow {
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-
-    .section-head h2 {
-      font-size: clamp(1.75rem, 3.2vw, 2.3rem);
-      margin-top: 5px;
-      font-weight: 850;
-    }
-
-    .section-head p {
-      color: var(--muted);
-      max-width: 680px;
-      margin: 8px auto 0;
-      font-size: 0.95rem;
-    }
-
-    /* Hero + Live Skill Sphere */
-    .hero {
-      padding: 76px 0 66px;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.18fr 0.98fr;
-      gap: 36px;
-      align-items: center;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.5rem, 5.2vw, 4.1rem);
-      line-height: 1.08;
-      margin: 12px 0;
-      font-weight: 900;
-      letter-spacing: -1.2px;
-    }
-
-    .hero h2 {
-      color: var(--mint);
-      font-size: clamp(1.08rem, 2.2vw, 1.4rem);
-      margin-bottom: 14px;
-      font-weight: 750;
-    }
-
-    .hero p {
-      color: var(--muted);
-      margin-bottom: 18px;
-      max-width: 620px;
-    }
-
-    .availability {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(52, 211, 153, 0.12);
-      border: 1px solid rgba(52, 211, 153, 0.34);
-      font-size: 0.82rem;
-      font-weight: 650;
-      margin-bottom: 20px;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 11px 18px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--gold), #f59e0b);
-      color: #140c24;
-      font-weight: 800;
-      border: none;
-      cursor: pointer;
-      font-size: 0.9rem;
-      transition: 0.2s;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
-
-    .btn.sec {
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text);
-      border: 1px solid var(--line);
-    }
-
-    .btn.sec:hover {
-      border-color: var(--mint);
-      color: var(--mint);
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-    }
-
-    .stat {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 14px 10px;
-      text-align: center;
-    }
-
-    .stat strong {
-      display: block;
-      font-size: 1.38rem;
-      color: var(--gold);
-    }
-
-    .stat span {
-      font-size: 0.76rem;
-      color: var(--muted);
-    }
-
-    .globe-box {
-      position: relative;
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      background: radial-gradient(circle at 50% 50%, rgba(52, 211, 153, 0.14), rgba(3, 16, 20, 0.97) 74%);
-      padding: 12px;
-      text-align: center;
-      overflow: hidden;
-      box-shadow: var(--glow);
-    }
-
-    .orbit-ring {
-      position: absolute;
-      inset: 18px;
-      border-radius: 50%;
-      border: 1px dashed rgba(56, 189, 248, 0.24);
-      pointer-events: none;
-      animation: spinCW 28s linear infinite;
-    }
-
-    .orbit-ring.r2 {
-      inset: 46px;
-      border: 1px dotted rgba(251, 191, 36, 0.24);
-      animation: spinCCW 19s linear infinite;
-    }
-
-    @keyframes spinCW {
-      to { transform: rotate(360deg); }
-    }
-    @keyframes spinCCW {
-      to { transform: rotate(-360deg); }
-    }
-
-    #globeCanvas {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      max-width: 400px;
-      height: 350px;
-      display: block;
-      margin: auto;
-      cursor: grab;
-    }
-
-    #globeCanvas:active {
-      cursor: grabbing;
-    }
-
-    .globe-note {
-      position: relative;
-      z-index: 2;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 4px;
-    }
-
-    /* About & Strengths */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 0.95fr;
-      gap: 22px;
-    }
-
-    .panel-card {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 26px;
-      box-shadow: var(--glow);
-    }
-
-    .panel-card p {
-      color: var(--muted);
-      margin-bottom: 12px;
-      font-size: 0.95rem;
-    }
-
-    .pill-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 14px;
-    }
-
-    .pill {
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      background: rgba(52, 211, 153, 0.12);
-      border: 1px solid rgba(52, 211, 153, 0.28);
-      color: var(--mint);
-    }
-
-    .pill.gold {
-      background: rgba(251, 191, 36, 0.12);
-      border-color: rgba(251, 191, 36, 0.3);
-      color: var(--gold);
-    }
-
-    .snap-list {
-      display: grid;
-      gap: 11px;
-      margin-top: 12px;
-    }
-
-    .snap-item {
-      padding: 11px 13px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--line);
-    }
-
-    body.light-theme .snap-item {
-      background: #f8fafc;
-    }
-
-    .snap-item small {
-      display: block;
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      color: var(--gold);
-      font-weight: 800;
-    }
-
-    .snap-item span {
-      font-size: 0.88rem;
-      font-weight: 650;
-    }
-
-    .grid4 {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-
-    .feat {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 20px;
-      transition: 0.2s;
-    }
-
-    .feat:hover {
-      transform: translateY(-4px);
-      border-color: rgba(52, 211, 153, 0.45);
-    }
-
-    .feat b {
-      display: block;
-      margin: 8px 0 4px;
-      color: var(--gold);
-    }
-
-    .feat p {
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    /* Skills Matrix */
-    .tech-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-
-    .tech-col {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 18px;
-    }
-
-    .tech-col h3 {
-      font-size: 1rem;
-      margin-bottom: 12px;
-      color: var(--gold);
-    }
-
-    .tech-items {
-      display: grid;
-      gap: 8px;
-    }
-
-    .tech-pill {
-      padding: 9px 12px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--line);
-      font-size: 0.86rem;
-      font-weight: 600;
-    }
-
-    body.light-theme .tech-pill {
-      background: #f8fafc;
-    }
-
+    section{padding:78px 0}
+    .section-head{text-align:center;margin-bottom:40px}
+    .section-head h2{font-size:clamp(1.9rem,3.4vw,2.35rem);margin:6px 0;font-weight:850;letter-spacing:-.5px}
+    .section-head p{color:var(--muted);max-width:670px;margin:auto}
+    .soft{background:rgba(8,34,40,0.62);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    /* About */
+    .about-grid{display:grid;grid-template-columns:1.45fr .95fr;gap:24px;align-items:stretch}
+    .about-main{padding:34px;background:var(--panel);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:20px;box-shadow:var(--glow);position:relative;overflow:hidden}
+    .about-main:before{content:"";position:absolute;top:-70px;right:-70px;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle,rgba(251,113,133,.16),transparent 70%)}
+    .about-lead{font-size:1.15rem;color:var(--text);font-weight:700;margin-bottom:16px}
+    .about-main p{color:var(--muted);margin-bottom:14px;font-size:.98rem}
+    .about-highlights{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+    .pill{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:24px;font-size:.82rem;font-weight:700;background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.3);color:var(--mint)}
+    .pill.rose{background:rgba(251,113,133,.12);border-color:rgba(251,113,133,.32);color:var(--rose)}
+    .pill.gold{background:rgba(252,211,77,.12);border-color:rgba(252,211,77,.32);color:var(--gold)}
+    .about-side{padding:28px;background:var(--panel2);border:1px solid var(--line);border-radius:20px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+    .about-side h3{font-size:1.15rem;display:flex;align-items:center;gap:8px;margin-bottom:6px;color:var(--gold)}
+    .snapshot-list{display:grid;gap:12px}
+    .snapshot-item{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-radius:13px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+    .snapshot-icon{font-size:1.35rem;line-height:1.2}
+    .snapshot-item small{display:block;font-size:.73rem;text-transform:uppercase;letter-spacing:1px;color:var(--gold);font-weight:800}
+    .snapshot-item span{font-size:.91rem;color:var(--text);font-weight:600}
+    .about-quote{padding:14px 16px;border-left:3px solid var(--mint);background:rgba(45,212,191,.08);border-radius:0 12px 12px 0;font-size:.88rem;color:var(--muted);font-style:italic}
+    /* Grids & Cards */
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:var(--panel);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .25s,border-color .25s,box-shadow .25s;box-shadow:0 10px 28px rgba(0,0,0,.2)}
+    .card:hover{transform:translateY(-6px);border-color:rgba(252,211,77,.55);box-shadow:var(--glow)}
+    .card-icon{font-size:1.85rem;margin-bottom:8px}
+    .card h3{margin:5px 0 10px;display:flex;align-items:center;gap:8px}
+    .card p{color:var(--muted);font-size:.93rem}
+    .feature{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel);transition:.2s}
+    .feature:hover{border-color:rgba(45,212,191,.48);transform:translateY(-4px)}
+    .feature b{display:block;margin:8px 0 4px;font-size:1.02rem;color:var(--gold)}
+    .feature p{color:var(--muted);font-size:.88rem}
     /* Charts */
-    .chart-card {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 22px;
-    }
-
-    .chart-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
+    .charts-split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+    .chart-card{background:var(--panel);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:19px;padding:24px;box-shadow:0 12px 32px rgba(0,0,0,.24)}
+    .chart-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+    .chart-header h3{font-size:1.14rem;display:flex;align-items:center;gap:8px}
+    .chart-header p{font-size:.85rem;color:var(--muted);margin-top:2px}
+    .toggle-group{display:inline-flex;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;padding:3px;gap:4px}
+    .toggle-btn{background:transparent;border:none;color:var(--muted);padding:6px 12px;border-radius:7px;font-size:.8rem;font-weight:700;cursor:pointer;transition:.2s}
+    .toggle-btn.active{background:linear-gradient(135deg,var(--gold),#f59e0b);color:#140c24}
+    .chart-box{position:relative;height:290px;width:100%}
+    .chart-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+    .mini-kpi{padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
+    .mini-kpi span{display:block;font-size:.75rem;color:var(--muted)}
+    .mini-kpi strong{font-size:1.25rem;color:var(--mint)}
+    /* Tech Grid */
+    .tech-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+    .tech-col{background:var(--panel);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px;transition:.25s;box-shadow:0 12px 32px rgba(0,0,0,.22)}
+    .tech-col:hover{border-color:rgba(45,212,191,.45);transform:translateY(-4px)}
+    .tech-col-head{display:flex;align-items:center;gap:12px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.07)}
+    body.light-theme .tech-col-head{border-bottom-color:rgba(15,23,42,.08)}
+    .tech-badge{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-size:1.15rem;flex-shrink:0}
+    .tech-badge.c1{background:rgba(56,189,248,.16);color:var(--sky);border:1px solid rgba(56,189,248,.3)}
+    .tech-badge.c2{background:rgba(52,211,153,.16);color:var(--mint);border:1px solid rgba(52,211,153,.3)}
+    .tech-badge.c3{background:rgba(251,191,36,.16);color:var(--gold);border:1px solid rgba(251,191,36,.3)}
+    .tech-badge.c4{background:rgba(251,113,133,.16);color:var(--rose);border:1px solid rgba(251,113,133,.3)}
+    .tech-col-head h3{font-size:1.05rem;font-weight:800;margin:0}
+    .tech-list{display:flex;flex-direction:column;gap:10px}
+    .tech-item{display:flex;align-items:center;gap:11px;padding:11px 13px;border-radius:11px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);font-size:.9rem;font-weight:600;color:var(--text);transition:.2s}
+    .tech-item:hover{background:rgba(255,255,255,.08);border-color:rgba(252,211,77,.38);transform:translateX(3px)}
+    body.light-theme .tech-item{background:#f1f5f9;border-color:rgba(15,23,42,.08)}
+    body.light-theme .tech-item:hover{background:#e2e8f0}
+    .tech-ico{font-size:1.05rem;width:22px;text-align:center;flex-shrink:0}
+    /* Tags */
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .tag{font-size:.81rem;padding:6px 12px;border-radius:20px;color:var(--mint);background:rgba(45,212,191,.11);border:1px solid rgba(45,212,191,.24);font-weight:600}
+    .tag.gold{color:var(--gold);background:rgba(252,211,77,.11);border-color:rgba(252,211,77,.26)}
+    .tag.rose{color:var(--rose);background:rgba(251,113,133,.12);border-color:rgba(251,113,133,.28)}
+    .tag.sky{color:var(--sky);background:rgba(56,189,248,.11);border-color:rgba(56,189,248,.26)}
+    /* Education & Journey */
+    .education-list{max-width:880px;margin:auto;display:grid;gap:16px}
+    .education-card{padding:22px 26px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:15px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+    .education-card .year,.kicker{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:1.1px}
+    .education-card p{color:var(--muted)}
+    .edu-badge{padding:5px 12px;border-radius:20px;background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.3);color:var(--mint)}
+    .journey{max-width:880px;margin:auto;position:relative}
+    .journey:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--mint),var(--gold),var(--rose),transparent)}
+    .journey-item{position:relative;padding:0 0 26px 40px}
+    .journey-item:before{content:"";position:absolute;left:3px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(252,211,77,.16)}
+    .journey-item p{color:var(--muted)}
+    .achievement-card{display:flex;gap:17px;align-items:flex-start}
+    .achievement-icon{font-size:2.2rem;line-height:1.2}
+    
+    /* Projects & Filtering */
+    .filter-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:28px}
+    .filter-btn{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--muted);padding:8px 16px;border-radius:24px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s}
+    .filter-btn:hover{border-color:var(--gold);color:var(--text)}
+    .filter-btn.active{background:linear-gradient(135deg,var(--gold),#f59e0b);color:#140c24;border-color:transparent;font-weight:800}
+    .project-card{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+    .project-card.hidden{display:none}
+    .project-card:after{content:"";position:absolute;width:110px;height:110px;right:-55px;top:-55px;border-radius:50%;background:rgba(252,211,77,.06);pointer-events:none}
+    .project-number{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:1px}
+    .project-card p{min-height:54px;font-size:.91rem}
+    
+    /* PROJECT SCREENSHOT STYLES */
+    .project-thumb {
+      position: relative;
+      width: 100%;
+      height: 165px;
+      border-radius: 12px;
+      overflow: hidden;
       margin-bottom: 14px;
-    }
-
-    .toggle-btn {
-      padding: 7px 13px;
-      border-radius: 9px;
       border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--muted);
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
+      background: #082228;
+      display: block;
     }
-
-    .toggle-btn.active {
-      background: var(--gold);
-      color: #140c24;
-      border-color: transparent;
+    .project-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .35s ease;
     }
-
-    .chart-box {
-      height: 310px;
+    .project-card:hover .project-thumb img {
+      transform: scale(1.06);
     }
-
-    /* Education */
-    .edu-list {
-      max-width: 900px;
-      margin: auto;
-      display: grid;
-      gap: 14px;
-    }
-
-    .edu-card {
-      background: var(--panel);
+    .thumb-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(4, 22, 26, 0.85);
+      backdrop-filter: blur(8px);
       border: 1px solid var(--line);
-      border-left: 4px solid var(--gold);
-      border-radius: 14px;
-      padding: 18px 22px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .edu-card .yr {
-      font-size: 0.74rem;
-      color: var(--gold);
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    .edu-card h3 {
-      font-size: 1.04rem;
-      margin: 2px 0 4px;
-    }
-
-    .edu-card p {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .edu-tag {
-      padding: 4px 11px;
-      border-radius: 999px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      background: rgba(52, 211, 153, 0.12);
       color: var(--mint);
-      border: 1px solid rgba(52, 211, 153, 0.28);
-    }
-
-    /* Projects */
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 24px;
-    }
-
-    .f-btn {
-      padding: 7px 15px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--muted);
-      font-weight: 700;
-      font-size: 0.82rem;
-      cursor: pointer;
-    }
-
-    .f-btn.active {
-      background: var(--gold);
-      color: #140c24;
-      border-color: transparent;
-    }
-
-    .grid3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.22s, border-color 0.22s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(251, 191, 36, 0.52);
-    }
-
-    .card.hidden {
-      display: none;
-    }
-
-    .p-num {
-      font-size: 0.72rem;
-      color: var(--gold);
-      font-weight: 800;
-      letter-spacing: 0.6px;
-      margin-bottom: 4px;
-    }
-
-    .card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 6px;
-    }
-
-    .card p {
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin: 12px 0 6px;
-    }
-
-    .tag {
-      font-size: 0.71rem;
-      padding: 3px 8px;
-      border-radius: 14px;
-      background: rgba(52, 211, 153, 0.12);
-      color: var(--mint);
-      border: 1px solid rgba(52, 211, 153, 0.25);
-      font-weight: 600;
-    }
-
-    .status-badge {
-      display: inline-block;
-      margin-top: 8px;
-      font-size: 0.72rem;
+      font-size: .72rem;
       font-weight: 700;
       padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--sky);
-      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 20px;
+      z-index: 2;
     }
-
-    .status-badge.repo {
-      background: rgba(251, 191, 36, 0.14);
-      color: var(--gold);
-      border-color: rgba(251, 191, 36, 0.34);
-    }
-
-    .btn-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-top: 12px;
-    }
-
-    .d-btn {
-      padding: 9px 10px;
-      border-radius: 9px;
-      border: none;
-      background: var(--gold);
-      color: #140c24;
-      font-weight: 800;
-      font-size: 0.82rem;
-      cursor: pointer;
-    }
-
-    .g-btn {
-      padding: 9px 10px;
-      border-radius: 9px;
-      border: 1px solid rgba(52, 211, 153, 0.4);
-      background: rgba(52, 211, 153, 0.1);
+    body.light-theme .thumb-badge {
+      background: rgba(255, 255, 255, 0.88);
       color: var(--mint);
-      font-weight: 700;
-      font-size: 0.82rem;
-      text-align: center;
     }
 
-    .g-btn:hover {
-      background: var(--mint);
+    /* PROJECT BOTTOM ACTION BAR & GITHUB BUTTON */
+    .project-meta-row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:8px;
+      margin-top:14px;
+      flex-wrap:wrap;
+    }
+    .project-status{display:inline-block;color:var(--mint);background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);padding:4px 10px;border-radius:20px;font-size:.76rem;font-weight:700}
+    .project-status.featured{color:#140c24;background:linear-gradient(135deg,var(--gold),#f59e0b);border-color:transparent}
+
+    .project-git-row {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255,255,255,.09);
+    }
+    body.light-theme .project-git-row {
+      border-top-color: rgba(15,23,42,.09);
+    }
+    .git-card-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid var(--line);
+      color: var(--gold);
+      font-size: .84rem;
+      font-weight: 750;
+      transition: all .25s ease;
+      text-decoration: none;
+    }
+    .git-card-btn svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+      transition: transform .25s ease;
+    }
+    .git-card-btn:hover {
+      background: linear-gradient(135deg, var(--gold), #f59e0b);
       color: #04161a;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(251,191,36,.32);
+    }
+    .git-card-btn:hover svg {
+      transform: rotate(6deg) scale(1.1);
+    }
+    body.light-theme .git-card-btn {
+      background: #f1f5f9;
+      color: #b45309;
+      border-color: rgba(15,23,42,.12);
+    }
+    body.light-theme .git-card-btn:hover {
+      background: #d97706;
+      color: #ffffff;
     }
 
     /* Contact */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 22px;
+    .contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:stretch}
+    .contact-options{display:grid;gap:14px}
+    .contact-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;background:var(--panel);border:1px solid var(--line);border-radius:16px;transition:.2s}
+    .contact-item:hover{border-color:rgba(252,211,77,.52);transform:translateX(4px)}
+    .contact-left{display:flex;align-items:center;gap:14px}
+    .contact-emoji{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.35rem;background:rgba(252,211,77,.12);border:1px solid rgba(252,211,77,.28);flex-shrink:0}
+    .contact-item small{display:block;font-size:.74rem;color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.8px}
+    .contact-item span{font-size:.94rem;color:var(--text);font-weight:600;word-break:break-word}
+    .mini-btn{padding:7px 12px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);font-size:.8rem;font-weight:700;cursor:pointer;transition:.2s;white-space:nowrap}
+    .mini-btn:hover{border-color:var(--gold);color:var(--gold)}
+    .contact-form-card{padding:28px;background:var(--panel2);border:1px solid var(--line);border-radius:19px}
+    .contact-form-card h3{margin-bottom:6px;font-size:1.25rem;color:var(--gold)}
+    .contact-form-card > p{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .field{margin-bottom:14px}
+    .field label{display:block;font-size:.82rem;color:var(--muted);margin-bottom:6px;font-weight:600}
+    .field input,.field select,.field textarea{width:100%;padding:11px 13px;border-radius:10px;background:rgba(13,8,28,.82);border:1px solid var(--line);color:var(--text);font-family:inherit;font-size:.92rem;outline:none;transition:.2s}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
+    .field textarea{resize:vertical;min-height:96px}
+    .form-status{margin-top:12px;padding:10px 14px;border-radius:10px;font-size:.86rem;display:none}
+    .form-status.ok{display:block;background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.35);color:var(--mint)}
+    .form-status.err{display:block;background:rgba(251,113,133,.12);border:1px solid rgba(251,113,133,.35);color:var(--rose)}
+    .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--panel2);color:var(--gold);border:1px solid rgba(252,211,77,.45);padding:10px 18px;border-radius:12px;font-size:.88rem;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+    .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+    footer{padding:28px 0;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
+    .back-top{position:fixed;right:22px;bottom:22px;width:43px;height:43px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--gold);font-size:1.2rem;cursor:pointer;display:none;z-index:15}
+    .back-top.show{display:block}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:980px){
+      .about-grid,.charts-split,.contact-grid{grid-template-columns:1fr}
+      .grid4,.tech-grid{grid-template-columns:repeat(2,1fr)}
     }
-
-    .c-list {
-      display: grid;
-      gap: 12px;
+    @media(max-width:820px){
+      .hero-grid{grid-template-columns:1fr;text-align:center}
+      .hero p{margin-left:auto;margin-right:auto}
+      .actions,.availability{justify-content:center}
+      .grid3{grid-template-columns:1fr 1fr}
+      .stats{grid-template-columns:repeat(2,1fr);max-width:520px;margin:30px auto 0}
     }
-
-    .c-item {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 14px 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
+    @media(max-width:620px){
+      nav{flex-wrap:wrap;padding:12px 0}
+      .menu-btn{display:block}
+      .nav-links{display:none;width:100%;flex-direction:column;gap:9px;padding:8px 0 12px}
+      .nav-links.open{display:flex}
+      .grid3,.grid4,.tech-grid,.form-row,.chart-kpis{grid-template-columns:1fr}
+      section{padding:56px 0}
+      .about-main,.about-side,.contact-form-card,.chart-card{padding:20px}
+      .hero{padding:70px 0}
+      .float-badge{display:none}
     }
-
-    .c-item small {
-      display: block;
-      font-size: 0.7rem;
-      color: var(--gold);
-      font-weight: 800;
-      text-transform: uppercase;
-    }
-
-    .c-item span {
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-
-    .copy-b {
-      padding: 6px 11px;
-      border-radius: 8px;
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text);
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .field {
-      margin-bottom: 12px;
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-bottom: 5px;
-      font-weight: 600;
-    }
-
-    .field input, .field textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 9px;
-      border: 1px solid var(--line);
-      background: var(--bg);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.9rem;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .status-msg {
-      margin-top: 10px;
-      padding: 9px 12px;
-      border-radius: 9px;
-      font-size: 0.84rem;
-      display: none;
-    }
-
-    .status-msg.ok {
-      display: block;
-      background: rgba(52, 211, 153, 0.14);
-      border: 1px solid rgba(52, 211, 153, 0.35);
-      color: var(--mint);
-    }
-
-    .status-msg.err {
-      display: block;
-      background: rgba(251, 113, 133, 0.14);
-      border: 1px solid rgba(251, 113, 133, 0.35);
-      color: var(--rose);
-    }
-
-    /* Modal & Toast */
-    .modal-bg {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.74);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 90;
-    }
-
-    .modal-bg.open {
-      display: flex;
-    }
-
-    .modal-box {
-      width: min(620px, 100%);
-      background: var(--panel2);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 22px;
-      max-height: 85vh;
-      overflow-y: auto;
-    }
-
-    .modal-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: start;
-      gap: 12px;
-    }
-
-    .close-x {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid var(--line);
-      color: var(--text);
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    .modal-box ul {
-      margin: 8px 0 16px 18px;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 22px;
-      left: 50%;
-      transform: translateX(-50%) translateY(16px);
-      background: var(--panel2);
-      color: var(--gold);
-      border: 1px solid var(--line);
-      padding: 9px 16px;
-      border-radius: 10px;
-      font-size: 0.84rem;
-      font-weight: 700;
-      opacity: 0;
-      pointer-events: none;
-      transition: 0.22s;
-      z-index: 100;
-    }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    footer {
-      text-align: center;
-      padding: 24px 0;
-      color: var(--muted);
-      border-top: 1px solid var(--line);
-      font-size: 0.88rem;
-    }
-
-    @media (max-width: 1024px) {
-      .grid4, .tech-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 900px) {
-      .hero-grid, .about-grid, .grid3, .contact-grid { grid-template-columns: 1fr; }
-      .stats { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 640px) {
-      .menu-btn { display: inline-block; }
-      .nav-links { display: none; width: 100%; flex-direction: column; gap: 8px; padding-bottom: 10px; }
-      .nav-links.open { display: flex; }
-      .grid4, .tech-grid, .form-row, .btn-row { grid-template-columns: 1fr; }
-    }
-
-    @media print {
-      header, .progress, .filters, .d-btn, .g-btn, .chip, .menu-btn, .modal-bg, .toast,
-      .globe-note, .orbit-ring, #contactForm { display: none !important; }
-      body { background: #ffffff !important; color: #000000 !important; }
-      .card, .panel-card, .edu-card, .tech-col, .stat, .chart-card, .globe-box, .c-item {
-        background: #ffffff !important;
-        color: #000000 !important;
-        border: 1px solid #cbd5e1 !important;
-        box-shadow: none !important;
-      }
-      .card.hidden { display: flex !important; }
-    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-  <div class="progress" id="progress"></div>
-
-  <header>
-    <div class="container">
-      <nav>
-        <a class="logo" href="#home">📊 Umesh<span class="gold">.</span></a>
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#charts">Charts</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="nav-actions">
-          <button class="chip pdf" id="pdfTopBtn" type="button">🖨️ Print to PDF</button>
-          <button class="chip" id="themeBtn" type="button">☀️ Light</button>
-          <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false">☰</button>
+<div class="progress" id="progressBar"></div>
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">📊 Umesh<span>.</span></a>
+      <button class="mini-btn" id="themeToggle" type="button" style="margin-left:auto">☀️ Light</button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu ☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#analytics">Charts</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">📊 DATA ANALYST PORTFOLIO • REWARI, HARYANA</div>
+        <h1>Hi, I'm <span class="grad-text">Umesh</span> 👋</h1>
+        <h2>Data Analyst | Excel • SQL • Power BI • Tableau • Python</h2>
+        <p>I turn raw, unstructured datasets into clean dashboards, actionable KPIs, and reliable software tools. Based in <strong>Rewari, Haryana, India</strong> 📍 — combining analytical precision with the focus of a <strong>Taekwondo State Gold Medalist</strong> 🥇.</p>
+        <div class="availability">🟢 Open to Data Analyst Internships, Junior Analyst Roles & Projects</div>
+        <div class="actions">
+          <a class="btn" href="#analytics">Explore Charts & Insights 📈</a>
+          <a class="btn secondary" href="#skills">My Data Stack 🧰</a>
+          <a class="btn secondary" href="#contact">Contact Me 📬</a>
         </div>
-      </nav>
+        <div class="stats">
+          <div class="stat"><strong>📊 12</strong><span>Analytics & Code Projects</span></div>
+          <div class="stat"><strong>🥇 01</strong><span>State Gold Medal</span></div>
+          <div class="stat"><strong>🛠️ 22+</strong><span>Data & BI Skills</span></div>
+          <div class="stat"><strong>🎓 2026</strong><span>Data Analytics Track</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-stage">
+          <div class="float-badge top-left">📈 Power BI • SQL • Python</div>
+          <div class="passport-frame" style="width:285px;height:285px;border-radius:34px">
+            <div class="passport-inner" style="border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;background:linear-gradient(155deg,#0c2c33,#04161a)">
+              <div style="font-size:5.2rem;line-height:1.1;margin-bottom:10px">📊</div>
+              <div style="font-size:1.15rem;font-weight:800;color:var(--gold);letter-spacing:.4px">Umesh • Data Analyst</div>
+              <div style="font-size:.82rem;color:var(--muted);margin-top:6px">Excel • SQL • Power BI • Python</div>
+              <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center">
+                <span class="tag" style="font-size:.72rem;padding:4px 9px">EDA</span>
+                <span class="tag gold" style="font-size:.72rem;padding:4px 9px">Dashboards</span>
+                <span class="tag rose" style="font-size:.72rem;padding:4px 9px">KPIs</span>
+              </div>
+            </div>
+          </div>
+          <div class="float-badge bottom-right" style="bottom:14px;right:-18px">🥇 Taekwondo Gold Medalist</div>
+        </div>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">📊 DATA ANALYST PORTFOLIO • REWARI, HARYANA</div>
-          <h1>Hi, I'm <span class="grad-text">Umesh</span> 👋</h1>
-          <h2>Excel • SQL • Power BI • Tableau • Python</h2>
-          <p>Turning raw datasets into clear dashboards, SQL insights, and reliable tools. Based in <strong>Rewari, Haryana, India</strong> 📍 — combining analytical focus with <strong>Taekwondo State Gold Medal</strong> discipline 🥇.</p>
-          <div class="availability">🟢 Open to Data Analyst Internships, Junior Roles &amp; Projects</div>
-          <div class="actions">
-            <a class="btn" href="#projects">Explore 12 Projects 💼</a>
-            <a class="btn sec" href="#skills">My Data Stack 🧰</a>
-            <button class="btn sec" id="pdfHeroBtn" type="button">📄 Print Portfolio / Resume PDF</button>
+  <!-- ABOUT ME -->
+  <section class="soft" id="about">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">01 / ABOUT ME</div>
+        <h2>About <span class="gold">Me</span> 🧑‍💻</h2>
+        <p>Where analytical thinking, technical curiosity, and martial arts discipline come together</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-main">
+          <p class="about-lead">I'm Umesh from Rewari, Haryana — an aspiring Data Analyst turning messy data into clear stories, KPI dashboards, and reliable software solutions. 📊</p>
+          <p>After completing my <strong>Class 12th in the Non-Medical stream</strong>, I built a strong quantitative and logical foundation. Currently, I am advancing my skills in <strong>Data Analytics at Zillionsoftech (2026)</strong>, focusing on data cleaning, exploratory data analysis (EDA), SQL querying, BI dashboards, and statistical reporting.</p>
+          <p>I also completed a <strong>four-level education program in the Automotive Industry</strong> 🚗 — giving me hands-on exposure to structured workflows, operational discipline, and real-world problem solving.</p>
+          <p>Beyond analytics, I am a dedicated <strong>Taekwondo athlete and State Gold Medalist</strong> 🥋🥇. Martial arts taught me how to stay calm under pressure, practice consistently, and keep improving every single day.</p>
+          <div class="about-highlights">
+            <span class="pill">📊 Data Cleaning & EDA</span>
+            <span class="pill rose">🗄️ SQL & Databases</span>
+            <span class="pill">📈 Power BI & Tableau</span>
+            <span class="pill gold">🥇 State Gold Medalist</span>
+            <span class="pill rose">🚗 4-Level Automotive Ed.</span>
           </div>
-          <div class="stats">
-            <div class="stat"><strong>12</strong><span>Projects</span></div>
-            <div class="stat"><strong>05</strong><span>GitHub Repos</span></div>
-            <div class="stat"><strong>22+</strong><span>Data Skills</span></div>
-            <div class="stat"><strong>2026</strong><span>Analytics Track</span></div>
+        </article>
+        <aside class="about-side">
+          <div>
+            <h3>⚡ Analyst Profile Snapshot</h3>
+            <div class="snapshot-list">
+              <div class="snapshot-item">
+                <div class="snapshot-icon">🎯</div>
+                <div><small>Primary Role</small><span>Data Analyst & BI Dashboard Builder</span></div>
+              </div>
+              <div class="snapshot-item">
+                <div class="snapshot-icon">🧰</div>
+                <div><small>Core Toolkit</small><span>Excel, SQL, Power BI, Tableau, Python</span></div>
+              </div>
+              <div class="snapshot-item">
+                <div class="snapshot-icon">🎓</div>
+                <div><small>Current Program</small><span>Data Analytics — Zillionsoftech (2026)</span></div>
+              </div>
+              <div class="snapshot-item">
+                <div class="snapshot-icon">📍</div>
+                <div><small>Location & Availability</small><span>Rewari, Haryana, India • Open to Work</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="about-quote">"Clean data is like a sharp technique in Taekwondo — precision and consistency make all the difference."</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRENGTHS -->
+  <section id="strengths">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">02 / ANALYST MINDSET</div>
+        <h2>What I <span class="accent">Bring</span> ✨</h2>
+        <p>Core habits I apply to data analysis, dashboarding, and teamwork</p>
+      </div>
+      <div class="grid4">
+        <article class="feature"><div class="card-icon">🎯</div><b>Goal Focus</b><p>Breaking complex business questions into clear, measurable KPI steps.</p></article>
+        <article class="feature"><div class="card-icon">🧠</div><b>Structured Logic</b><p>Applying Non-Medical & SQL logic to clean, validate, and model data.</p></article>
+        <article class="feature"><div class="card-icon">🥋</div><b>Gold-Medal Discipline</b><p>Consistency, patience, and focus built through competitive Taekwondo.</p></article>
+        <article class="feature"><div class="card-icon">📈</div><b>Continuous Growth</b><p>Iterating on dashboards, SQL queries, and Python notebooks every week.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILL ANALYTICS -->
+  <section class="soft" id="analytics">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">03A / SKILL ANALYTICS</div>
+        <h2>Technical Skill <span class="gold">Proficiency</span> 📊</h2>
+        <p>Interactive visual breakdown of my Data Analyst core stack and adjacent tools</p>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <h3>🛠️ Data Analyst Stack & Proficiency</h3>
+            <p>Switch between Bar and Radar view to inspect my analytics, BI, and coding tools</p>
+          </div>
+          <div class="toggle-group" role="group" aria-label="Skill chart view toggle">
+            <button class="toggle-btn active" id="btnSkillBar" type="button">📊 Bar</button>
+            <button class="toggle-btn" id="btnSkillRadar" type="button">🕸️ Radar</button>
           </div>
         </div>
-
-        <div class="globe-box">
-          <div class="orbit-ring"></div>
-          <div class="orbit-ring r2"></div>
-          <canvas id="globeCanvas" width="400" height="350" aria-label="Live Skill Tool Sphere"></canvas>
-          <div class="globe-note">Live Skill Tool Sphere — Drag to rotate (Python • SQL • Power BI • Excel • Pandas)</div>
+        <div class="chart-box" style="height:330px">
+          <canvas id="skillsChart"></canvas>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- ABOUT -->
-    <section class="soft" id="about">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">01 / ABOUT ME</div>
-          <h2>About <span class="gold">Me</span> 🧑‍💻</h2>
-          <p>Data analytics training, structured problem solving, and athletic consistency</p>
-        </div>
-        <div class="about-grid">
-          <article class="panel-card">
-            <p><strong>I'm Umesh from Rewari, Haryana</strong> — an aspiring Data Analyst focused on data cleaning, EDA, SQL querying, BI dashboards, and business reporting.</p>
-            <p>After completing <strong>Class 12th in Non-Medical (PCM)</strong>, I built a strong logical and quantitative foundation. Currently, I am pursuing <strong>Data Analytics at Zillionsoftech (2026)</strong>.</p>
-            <p>I also completed a <strong>four-level education program in the Automotive Industry</strong> 🚗 and earned a <strong>Taekwondo State Gold Medal</strong> 🥇, shaping my discipline and focus.</p>
-            <div class="pill-row">
-              <span class="pill">📊 Data Cleaning &amp; EDA</span>
-              <span class="pill">🗄️ SQL &amp; Databases</span>
-              <span class="pill gold">📈 Power BI &amp; Tableau</span>
-              <span class="pill gold">🥇 Taekwondo State Gold</span>
-            </div>
-          </article>
-
-          <aside class="panel-card">
-            <h3 class="gold">⚡ Analyst Snapshot</h3>
-            <div class="snap-list">
-              <div class="snap-item"><small>Focus</small><span>Data Analysis, SQL, KPI Dashboards</span></div>
-              <div class="snap-item"><small>Current Program</small><span>Data Analytics — Zillionsoftech (2026)</span></div>
-              <div class="snap-item"><small>Background</small><span>12th Non-Medical + 4-Level Automotive</span></div>
-              <div class="snap-item"><small>Location</small><span>Rewari, Haryana, India</span></div>
-            </div>
-          </aside>
-        </div>
+  <!-- DOMAIN BREAKDOWN -->
+  <section id="domain-analytics">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">03B / PORTFOLIO ANALYTICS</div>
+        <h2>Project Domain <span class="accent">Breakdown</span> 🧩</h2>
+        <p>How my 12 portfolio builds split across Data Analytics, SQL Databases, and Python Apps</p>
       </div>
-    </section>
-
-    <!-- STRENGTHS -->
-    <section id="strengths">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">02 / MINDSET</div>
-          <h2>What I <span class="accent">Bring</span> ✨</h2>
-        </div>
-        <div class="grid4">
-          <div class="feat">🎯<b>Goal Focus</b><p>Turning business questions into clear KPIs and metrics.</p></div>
-          <div class="feat">🧠<b>Structured Logic</b><p>Validating data cleanly with SQL, Excel, and Python.</p></div>
-          <div class="feat">🥋<b>Gold-Medal Discipline</b><p>Consistency and calm focus under deadlines.</p></div>
-          <div class="feat">📈<b>Iterative Improvement</b><p>Refining dashboards and queries continuously.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="soft" id="skills">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">03 / TECHNICAL STACK</div>
-          <h2>Technical <span class="gold">Skills</span> 🛠️</h2>
-        </div>
-        <div class="tech-grid">
-          <div class="tech-col">
-            <h3>🐍 Programming</h3>
-            <div class="tech-items">
-              <div class="tech-pill">Python</div>
-              <div class="tech-pill">Pandas &amp; NumPy</div>
-              <div class="tech-pill">Matplotlib &amp; Seaborn</div>
-              <div class="tech-pill">Tkinter &amp; SQLite</div>
-            </div>
-          </div>
-          <div class="tech-col">
-            <h3>📊 Data Analytics</h3>
-            <div class="tech-items">
-              <div class="tech-pill">Microsoft Excel &amp; Pivots</div>
-              <div class="tech-pill">SQL Joins &amp; Aggregations</div>
-              <div class="tech-pill">Data Cleaning &amp; EDA</div>
-              <div class="tech-pill">KPI &amp; Trend Reporting</div>
-            </div>
-          </div>
-          <div class="tech-col">
-            <h3>📉 BI &amp; Visuals</h3>
-            <div class="tech-items">
-              <div class="tech-pill">Power BI</div>
-              <div class="tech-pill">Tableau</div>
-              <div class="tech-pill">DAX Measures</div>
-              <div class="tech-pill">Interactive Dashboards</div>
-            </div>
-          </div>
-          <div class="tech-col">
-            <h3>🌐 Web &amp; Workflow</h3>
-            <div class="tech-items">
-              <div class="tech-pill">HTML5, CSS3 &amp; JavaScript</div>
-              <div class="tech-pill">Git &amp; GitHub</div>
-              <div class="tech-pill">Jupyter &amp; VS Code</div>
-              <div class="tech-pill">Automotive Ops Discipline</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CHARTS -->
-    <section id="charts">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">04 / SKILL ANALYTICS</div>
-          <h2>Proficiency <span class="gold">Chart</span> 📊</h2>
-        </div>
+      <div class="charts-split">
         <div class="chart-card">
-          <div class="chart-top">
-            <strong>Core Analytics &amp; BI Proficiency (%)</strong>
+          <div class="chart-header">
             <div>
-              <button class="toggle-btn active" id="barBtn" type="button">📊 Bar</button>
-              <button class="toggle-btn" id="radarBtn" type="button">🕸️ Radar</button>
+              <h3>🍩 Domain Distribution (12 Projects)</h3>
+              <p>Balanced focus across analytics, database schemas, and Python tooling</p>
             </div>
           </div>
           <div class="chart-box">
-            <canvas id="skillChart"></canvas>
+            <canvas id="domainChart"></canvas>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section class="soft" id="education">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">05 / BACKGROUND</div>
-          <h2>Education &amp; <span class="gold">Achievements</span> 🎓</h2>
-        </div>
-        <div class="edu-list">
-          <div class="edu-card">
-            <div>
-              <div class="yr">2026 • CURRENT</div>
-              <h3>Data Analytics Program — Zillionsoftech</h3>
-              <p>Excel, SQL, Power BI, Tableau, Python EDA, and dashboard reporting.</p>
-            </div>
-            <span class="edu-tag">Analytics</span>
+        <div class="chart-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px">
+          <div>
+            <h3>📌 Key Focus Areas</h3>
+            <p style="color:var(--muted);font-size:.9rem;margin-top:4px">Every build sharpens a practical skill — from querying relational schemas to statistical modeling and executive BI dashboards.</p>
           </div>
-          <div class="edu-card">
-            <div>
-              <div class="yr">SENIOR SECONDARY</div>
-              <h3>Class 12th — Non-Medical (PCM)</h3>
-              <p>Strong math and analytical reasoning foundation.</p>
+          <div class="snapshot-list">
+            <div class="snapshot-item">
+              <div class="snapshot-icon">📊</div>
+              <div><small>Data Analytics &amp; BI (6 Projects • 50%)</small><span>Sales, Study Tracker, RFM Pipeline, Pricing, Loan Risk, Supply Chain</span></div>
             </div>
-            <span class="edu-tag">Non-Medical</span>
-          </div>
-          <div class="edu-card">
-            <div>
-              <div class="yr">INDUSTRY PROGRAM</div>
-              <h3>Four-Level Education in the Automotive Industry</h3>
-              <p>Structured workflow, diagnostics, and operational discipline.</p>
+            <div class="snapshot-item">
+              <div class="snapshot-icon">🗄️</div>
+              <div><small>SQL &amp; Relational Databases (4 Projects • 33%)</small><span>Gym, Student, Library, Hospital Healthcare Systems</span></div>
             </div>
-            <span class="edu-tag">4 Levels</span>
-          </div>
-          <div class="edu-card">
-            <div>
-              <div class="yr">SPORTS ACHIEVEMENT</div>
-              <h3>Taekwondo State Gold Medalist</h3>
-              <p>State Gold medalist — focus, stamina, and daily consistency.</p>
+            <div class="snapshot-item">
+              <div class="snapshot-icon">🐍</div>
+              <div><small>Python Core &amp; GUI (2 Projects • 17%)</small><span>ATM Simulation &amp; Employee Directory Desktop Systems</span></div>
             </div>
-            <span class="edu-tag">🥇 Gold Medal</span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ORIGINAL 12 PROJECTS + 5 GITHUB REPOS -->
-    <section id="projects">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">06 / PORTFOLIO SHOWCASE</div>
-          <h2>12 Analytics &amp; <span class="gold">Software Projects</span> 💼</h2>
-          <p>Original 12 projects restored with your 5 GitHub repositories and <strong>View Details</strong> modal</p>
-        </div>
-
-        <div class="filters" id="filterBar">
-          <button class="f-btn active" data-f="all" type="button">All (12)</button>
-          <button class="f-btn" data-f="bi" type="button">Power BI &amp; Tableau</button>
-          <button class="f-btn" data-f="python" type="button">Python &amp; SQL</button>
-          <button class="f-btn" data-f="excel" type="button">Excel &amp; Reporting</button>
-          <button class="f-btn" data-f="web" type="button">Web &amp; Tools</button>
-        </div>
-
-        <div class="grid3" id="projGrid">
-          <!-- 01 -->
-          <article class="card" data-cat="bi">
-            <div>
-              <div class="p-num">PROJECT 01</div>
-              <h3>Sales &amp; Revenue KPI Dashboard</h3>
-              <p>Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.</p>
-              <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">KPIs</span></div>
-              <span class="status-badge repo">🔗 Executive-Sales-Profit-Intelligence-Dashboard</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p01" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 02 -->
-          <article class="card" data-cat="bi">
-            <div>
-              <div class="p-num">PROJECT 02</div>
-              <h3>Customer Retention &amp; Cohort View</h3>
-              <p>Tableau visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.</p>
-              <div class="tags"><span class="tag">Tableau</span><span class="tag">EDA</span></div>
-              <span class="status-badge repo">🔗 Customer-Segmentation-RFM-Analytics</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p02" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 03 -->
-          <article class="card" data-cat="python">
-            <div>
-              <div class="p-num">PROJECT 03</div>
-              <h3>Retail Data Cleaning &amp; SQL Pipeline</h3>
-              <p>Cleaned messy CSV records with Pandas &amp; NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.</p>
-              <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Pandas</span></div>
-              <span class="status-badge">BI Analytics</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p03" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 04 -->
-          <article class="card" data-cat="excel">
-            <div>
-              <div class="p-num">PROJECT 04</div>
-              <h3>Dynamic Expense &amp; Budget Tracker</h3>
-              <p>Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.</p>
-              <div class="tags"><span class="tag">Excel</span><span class="tag">Pivot Tables</span></div>
-              <span class="status-badge">Spreadsheet</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p04" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 05 -->
-          <article class="card" data-cat="python">
-            <div>
-              <div class="p-num">PROJECT 05</div>
-              <h3>Desktop Inventory &amp; Record Manager</h3>
-              <p>GUI application built with Python Tkinter and SQLite to add, search, filter, and export operational records.</p>
-              <div class="tags"><span class="tag">Tkinter</span><span class="tag">SQLite</span></div>
-              <span class="status-badge repo">🔗 Hospital-Billing-Patient-Records-Database</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p05" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 06 -->
-          <article class="card" data-cat="python">
-            <div>
-              <div class="p-num">PROJECT 06</div>
-              <h3>Exploratory Data Analysis Notebook</h3>
-              <p>Statistical distributions, outlier checks, and correlation heatmaps using Matplotlib and Seaborn.</p>
-              <div class="tags"><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">NumPy</span></div>
-              <span class="status-badge repo">🔗 E-Commerce-EDA-Outlier-Detection</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p06" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 07 -->
-          <article class="card" data-cat="bi">
-            <div>
-              <div class="p-num">PROJECT 07</div>
-              <h3>Service &amp; Operations Turnaround Tracker</h3>
-              <p>Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.</p>
-              <div class="tags"><span class="tag">Power BI</span><span class="tag">Operations</span></div>
-              <span class="status-badge">Ops BI</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p07" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 08 -->
-          <article class="card" data-cat="excel">
-            <div>
-              <div class="p-num">PROJECT 08</div>
-              <h3>Sales Funnel &amp; Conversion Report</h3>
-              <p>Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.</p>
-              <div class="tags"><span class="tag">Excel</span><span class="tag">Funnel KPIs</span></div>
-              <span class="status-badge">Reporting</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p08" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 09 -->
-          <article class="card" data-cat="python">
-            <div>
-              <div class="p-num">PROJECT 09</div>
-              <h3>Relational Query &amp; Reporting Pack</h3>
-              <p>Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.</p>
-              <div class="tags"><span class="tag">SQL</span><span class="tag">Joins &amp; CTEs</span></div>
-              <span class="status-badge">Database</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p09" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 10 -->
-          <article class="card" data-cat="web">
-            <div>
-              <div class="p-num">PROJECT 10</div>
-              <h3>Interactive KPI Summary Web View</h3>
-              <p>Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.</p>
-              <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span></div>
-              <span class="status-badge">Web</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p10" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 11 -->
-          <article class="card" data-cat="bi">
-            <div>
-              <div class="p-num">PROJECT 11</div>
-              <h3>Regional Performance Comparison</h3>
-              <p>Side-by-side comparison of regional growth, category mix, and variance against baseline goals.</p>
-              <div class="tags"><span class="tag">Tableau</span><span class="tag">Variance</span></div>
-              <span class="status-badge repo">🔗 Global-Healthcare-Pandemic-Trends-Visualizer</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p11" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-
-          <!-- 12 -->
-          <article class="card" data-cat="web">
-            <div>
-              <div class="p-num">PROJECT 12</div>
-              <h3>Personal Data Analyst Portfolio</h3>
-              <p>Custom portfolio featuring interactive Chart.js proficiency views, light/dark themes, and project filtering.</p>
-              <div class="tags"><span class="tag">Chart.js</span><span class="tag">Responsive</span></div>
-              <span class="status-badge">Live Site</span>
-            </div>
-            <div class="btn-row">
-              <button class="d-btn" data-m="p12" type="button">View Details →</button>
-              <a class="g-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="soft" id="contact">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">07 / CONNECT</div>
-          <h2>Get in <span class="gold">Touch</span> 📬</h2>
-        </div>
-        <div class="contact-grid">
-          <div class="c-list">
-            <div class="c-item">
-              <div><small>Location</small><span>Rewari, Haryana, India</span></div>
-              <button class="copy-b" data-copy="Rewari, Haryana, India" type="button">Copy</button>
-            </div>
-            <div class="c-item">
-              <div><small>Email</small><span>umesh.analyst@example.com</span></div>
-              <button class="copy-b" data-copy="umesh.analyst@example.com" type="button">Copy</button>
-            </div>
-            <div class="c-item">
-              <div><small>GitHub</small><span>github.com/umeshjtv0001</span></div>
-              <button class="copy-b" data-copy="https://github.com/umeshjtv0001" type="button">Copy</button>
-            </div>
-          </div>
-
-          <form class="panel-card" id="contactForm" novalidate>
-            <h3 class="gold" style="margin-bottom:10px">Quick Inquiry</h3>
-            <div class="form-row">
-              <div class="field">
-                <label for="cName">Your Name</label>
-                <input id="cName" type="text" placeholder="Your name" required />
-              </div>
-              <div class="field">
-                <label for="cEmail">Your Email</label>
-                <input id="cEmail" type="email" placeholder="you@company.com" required />
-              </div>
-            </div>
-            <div class="field">
-              <label for="cMsg">Message</label>
-              <textarea id="cMsg" rows="3" placeholder="Internship, role, or analytics project details..." required></textarea>
-            </div>
-            <button class="btn" type="submit" style="width:100%">Send Inquiry 🚀</button>
-            <div class="status-msg" id="formStatus"></div>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- DETAILS MODAL -->
-  <div class="modal-bg" id="modalBg">
-    <div class="modal-box">
-      <div class="modal-top">
-        <div>
-          <div class="p-num" id="mSub"></div>
-          <h3 id="mTitle" style="font-size:1.25rem"></h3>
-        </div>
-        <button class="close-x" id="mClose" type="button">✕</button>
-      </div>
-      <p id="mDesc" style="color:var(--muted);margin:10px 0"></p>
-      <ul id="mList"></ul>
-      <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn" id="mGit" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">Open on GitHub ↗</a>
-        <button class="btn sec" id="mClose2" type="button">Close</button>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="toast" id="toast"></div>
-  <footer>Umesh • Data Analyst Portfolio • Rewari, Haryana, India</footer>
+  <!-- SALES CASE STUDY PREVIEW -->
+  <section class="soft" id="sales-analytics">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">03C / DASHBOARD PREVIEW</div>
+        <h2>Sales Analysis <span class="rose">Case Study</span> 📈</h2>
+        <p>Interactive KPI preview demonstrating how I turn raw sales numbers into clear business insights</p>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <h3>📈 Sample Sales Performance (Project 01 Demo)</h3>
+            <p>Toggle between Monthly Revenue Trend and Category Performance</p>
+          </div>
+          <div class="toggle-group" role="group" aria-label="Sales chart dataset toggle">
+            <button class="toggle-btn active" id="btnSalesTrend" type="button">📅 Monthly Revenue</button>
+            <button class="toggle-btn" id="btnSalesCategory" type="button">🏷️ Category Performance</button>
+          </div>
+        </div>
+        <div class="chart-kpis">
+          <div class="mini-kpi"><span>Sample Total Revenue</span><strong id="kpiRev">₹4,82,000</strong></div>
+          <div class="mini-kpi"><span>Top Performing Segment</span><strong id="kpiTop">Dec (+24%)</strong></div>
+          <div class="mini-kpi"><span>Data Tools Used</span><strong>Excel + Power BI + Python</strong></div>
+        </div>
+        <div class="chart-box">
+          <canvas id="salesChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <script>
-    const printPortfolio = () => window.print();
-    document.getElementById('pdfTopBtn').onclick = printPortfolio;
-    document.getElementById('pdfHeroBtn').onclick = printPortfolio;
+  <!-- TECHNICAL SKILLS (4-COLUMNS) -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">TOOLKIT &amp; STACK</div>
+        <h2>Technical <span class="gold">Skills</span> 🛠️</h2>
+        <p>Core Data Analytics, Programming, BI &amp; Development tools organized by category</p>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-col">
+          <div class="tech-col-head">
+            <div class="tech-badge c1">🐍</div>
+            <h3>Programming</h3>
+          </div>
+          <div class="tech-list">
+            <div class="tech-item"><span class="tech-ico">🐍</span><span>Python</span></div>
+            <div class="tech-item"><span class="tech-ico">🐼</span><span>Pandas</span></div>
+            <div class="tech-item"><span class="tech-ico">🔢</span><span>NumPy</span></div>
+            <div class="tech-item"><span class="tech-ico">📉</span><span>Matplotlib &amp; Seaborn</span></div>
+            <div class="tech-item"><span class="tech-ico">🖥️</span><span>Tkinter</span></div>
+            <div class="tech-item"><span class="tech-ico">🗄️</span><span>SQLite</span></div>
+          </div>
+        </article>
+        <article class="tech-col">
+          <div class="tech-col-head">
+            <div class="tech-badge c2">📊</div>
+            <h3>Data Analytics</h3>
+          </div>
+          <div class="tech-list">
+            <div class="tech-item"><span class="tech-ico">📗</span><span>MS Excel</span></div>
+            <div class="tech-item"><span class="tech-ico">🐬</span><span>SQL (MySQL / PostgreSQL)</span></div>
+            <div class="tech-item"><span class="tech-ico">📊</span><span>Power BI</span></div>
+            <div class="tech-item"><span class="tech-ico">🎨</span><span>Tableau</span></div>
+            <div class="tech-item"><span class="tech-ico">🧮</span><span>DAX &amp; Power Query</span></div>
+            <div class="tech-item"><span class="tech-ico">🧹</span><span>Data Cleaning &amp; EDA</span></div>
+          </div>
+        </article>
+        <article class="tech-col">
+          <div class="tech-col-head">
+            <div class="tech-badge c3">🛠️</div>
+            <h3>Development Tools</h3>
+          </div>
+          <div class="tech-list">
+            <div class="tech-item"><span class="tech-ico">💻</span><span>VS Code</span></div>
+            <div class="tech-item"><span class="tech-ico">📓</span><span>Jupyter Notebook</span></div>
+            <div class="tech-item"><span class="tech-ico">☁️</span><span>Google Colab</span></div>
+            <div class="tech-item"><span class="tech-ico">🟢</span><span>Anaconda</span></div>
+            <div class="tech-item"><span class="tech-ico">🐙</span><span>Git &amp; GitHub</span></div>
+            <div class="tech-item"><span class="tech-ico">📈</span><span>Looker Studio</span></div>
+          </div>
+        </article>
+        <article class="tech-col">
+          <div class="tech-col-head">
+            <div class="tech-badge c4">⚡</div>
+            <h3>Analytics &amp; Automation</h3>
+          </div>
+          <div class="tech-list">
+            <div class="tech-item"><span class="tech-ico">📐</span><span>Statistics &amp; A/B Testing</span></div>
+            <div class="tech-item"><span class="tech-ico">🎯</span><span>KPI Modeling</span></div>
+            <div class="tech-item"><span class="tech-ico">⚙️</span><span>ETL &amp; Data Processing</span></div>
+            <div class="tech-item"><span class="tech-ico">🕸️</span><span>Web Scraping &amp; RegEx</span></div>
+            <div class="tech-item"><span class="tech-ico">🌐</span><span>HTML, CSS &amp; JavaScript</span></div>
+            <div class="tech-item"><span class="tech-ico">🗣️</span><span>Data Storytelling</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    const menuBtn = document.getElementById('menuBtn');
-    const navLinks = document.getElementById('navLinks');
-    menuBtn.onclick = () => {
-      const open = navLinks.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', String(open));
-    };
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">05 / EDUCATION</div>
+        <h2>Education & <span class="accent">Training</span> 🎓</h2>
+        <p>Academic background and specialized industry certifications</p>
+      </div>
+      <div class="education-list">
+        <article class="education-card">
+          <div>
+            <div class="year">2026 • IN PROGRESS</div>
+            <h3>📊 Data Analytics</h3>
+            <p>Zillionsoftech — Focused on Excel, SQL, Power BI, Tableau, Python, and Data Visualization</p>
+          </div>
+          <span class="edu-badge">Analytics Track</span>
+        </article>
+        <article class="education-card">
+          <div>
+            <div class="year">COMPLETED</div>
+            <h3>📐 Senior Secondary – Non-Medical (Class 12th)</h3>
+            <p>Built a strong foundation in mathematics, logic, and analytical reasoning</p>
+          </div>
+          <span class="edu-badge">Non-Medical</span>
+        </article>
+        <article class="education-card">
+          <div>
+            <div class="year">COMPLETED</div>
+            <h3>🚗 Automotive Industry – Four-Level Education</h3>
+            <p>Completed four-level structured technical education in the automotive industry</p>
+          </div>
+          <span class="edu-badge">4 Levels Done</span>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    const progress = document.getElementById('progress');
-    window.addEventListener('scroll', () => {
-      const h = document.documentElement.scrollHeight - window.innerHeight;
-      progress.style.width = h > 0 ? `${(window.scrollY / h) * 100}%` : '0%';
-    }, { passive: true });
+  <!-- LEARNING JOURNEY -->
+  <section class="soft" id="journey">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">06 / MY PATH</div>
+        <h2>Learning <span class="gold">Journey</span> 🚀</h2>
+        <p>Milestones shaping my transition into Data Analytics</p>
+      </div>
+      <div class="journey">
+        <div class="journey-item"><h3>📐 Class 12 – Non-Medical</h3><p>Completed senior secondary education with a strong focus on quantitative problem solving.</p></div>
+        <div class="journey-item"><h3>🚗 Automotive Industry Learning</h3><p>Completed a four-level education program, mastering structured processes and technical precision.</p></div>
+        <div class="journey-item"><h3>📊 Data Analytics – Zillionsoftech (2026)</h3><p>Developing practical skills in Excel, SQL, Power BI, Tableau, Python, and data storytelling.</p></div>
+        <div class="journey-item"><h3>💻 Analytics & Software Projects</h3><p>Building database-backed systems and sales analysis dashboards to solve real problems.</p></div>
+      </div>
+    </div>
+  </section>
 
-    const toast = document.getElementById('toast');
-    let tTimer;
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add('show');
-      clearTimeout(tTimer);
-      tTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">07 / BEYOND TECHNOLOGY</div>
+        <h2>Achievements & <span class="accent">Interests</span> 🏆</h2>
+        <p>Discipline, dedication, and personal growth outside the screen</p>
+      </div>
+      <div class="grid3">
+        <article class="card achievement-card"><div class="achievement-icon">🥇</div><div><div class="kicker">SPORTS ACHIEVEMENT</div><h3>Taekwondo State Gold Medalist</h3><p>Awarded State Gold Medal in Taekwondo through years of focused training and competition.</p></div></article>
+        <article class="card achievement-card"><div class="achievement-icon">🥋</div><div><div class="kicker">MARTIAL ARTS</div><h3>Taekwondo Discipline</h3><p>Practising focus, resilience, respect, and daily consistency on and off the mat.</p></div></article>
+        <article class="card achievement-card"><div class="achievement-icon">🚗</div><div><div class="kicker">INDUSTRY LEARNING</div><h3>Automotive Industry</h3><p>Completed four-level specialized education related to the automotive sector.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS (ALL 12 PROJECTS WITH SCREENSHOTS & GITHUB BUTTONS) -->
+  <section class="soft" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">08 / PORTFOLIO WORK</div>
+        <h2>My <span class="gold">Projects</span> 💼</h2>
+        <p>Filter by category to explore all 12 of my Data Analytics, SQL Database, and Python builds with preview screenshots &amp; code links</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all" type="button">✨ All (12)</button>
+        <button class="filter-btn" data-filter="data" type="button">📊 Data & Analytics</button>
+        <button class="filter-btn" data-filter="db" type="button">🗄️ Database / SQL</button>
+        <button class="filter-btn" data-filter="python" type="button">🐍 Python Apps</button>
+      </div>
+      <div class="grid3" id="projectGrid">
+        
+        <!-- PROJECT 01: Sales Analysis -->
+        <article class="card project-card" data-cat="data">
+          <div>
+            <a href="https://github.com/umeshjtv0001/Sales-Data-Analysis-Dashboard" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">Analytics UI</span>
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Sales Data Analysis Dashboard Preview" loading="lazy">
+            </a>
+            <div class="project-number">📊 PROJECT 01 • FEATURED ANALYTICS</div>
+            <h3>Sales Data Analysis Dashboard</h3>
+            <p>Exploratory data analysis on sales records, tracking monthly revenue trends, top categories, and KPI summaries.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Excel</span><span class="tag">Python</span><span class="tag gold">KPI Charts</span></div>
+            <div class="project-meta-row">
+              <span class="project-status featured">⭐ Featured Project</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001/Sales-Data-Analysis-Dashboard" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 02: Gym Management -->
+        <article class="card project-card" data-cat="db">
+          <div>
+            <a href="https://github.com/umeshjtv0001/gym_managment_system" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">Tkinter + MySQL</span>
+              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Gym Management System Preview" loading="lazy">
+            </a>
+            <div class="project-number">🏋️ PROJECT 02</div>
+            <h3>Gym Management System</h3>
+            <p>Database-driven system for tracking member subscriptions, payment history, plans, and attendance trends.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag rose">MySQL</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Database Build</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001/gym_managment_system" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 03: Study Time Tracker -->
+        <article class="card project-card" data-cat="data">
+          <div>
+            <a href="https://github.com/umeshjtv0001/Study-Time-Tracker-Analytics" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">Analytics + SQLite</span>
+              <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="Study Time Tracker Preview" loading="lazy">
+            </a>
+            <div class="project-number">⏱️ PROJECT 03</div>
+            <h3>Study Time Tracker & Analytics</h3>
+            <p>Tracks daily study sessions across subjects with SQLite logging and productivity summary reports.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag gold">Reports</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Analytics + App</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001/Study-Time-Tracker-Analytics" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 04: Student Management -->
+        <article class="card project-card" data-cat="db">
+          <div>
+            <a href="https://github.com/umeshjtv0001/Student-Management-System" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">SQL System</span>
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Student Management System Preview" loading="lazy">
+            </a>
+            <div class="project-number">🎓 PROJECT 04</div>
+            <h3>Student Management System</h3>
+            <p>Structured record-management system for student profiles, attendance, and academic performance records.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Python</span><span class="tag rose">SQL</span><span class="tag">Database</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Database Build</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001/Student-Management-System" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 05: Library Management -->
+        <article class="card project-card" data-cat="db">
+          <div>
+            <a href="https://github.com/umeshjtv0001/Library-Management-System_" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">MySQL Catalog</span>
+              <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Library Management System Preview" loading="lazy">
+            </a>
+            <div class="project-number">📚 PROJECT 05</div>
+            <h3>Library Management System</h3>
+            <p>Organizes book inventory, member borrowing logs, and issue/return records using MySQL queries.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Python</span><span class="tag rose">MySQL</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Database Build</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001/Library-Management-System_" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 06: ATM Machine System -->
+        <article class="card project-card" data-cat="python">
+          <div>
+            <a href="https://github.com/umeshjtv0001/ATM-Machine_System" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">Python Core</span>
+              <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="ATM Machine System Preview" loading="lazy">
+            </a>
+            <div class="project-number">💳 PROJECT 06</div>
+            <h3>ATM Machine System</h3>
+            <p>Simulates core banking workflows including PIN checks, balance inquiry, deposits, and transaction logs.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Python</span><span class="tag sky">Logic</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Python Core</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001/ATM-Machine_System" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 07: Employee Management System -->
+        <article class="card project-card" data-cat="python">
+          <div>
+            <a href="https://github.com/umeshjtv0001/Employee-Management-System" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">Desktop GUI</span>
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="Employee Management System Preview" loading="lazy">
+            </a>
+            <div class="project-number">👔 PROJECT 07</div>
+            <h3>Employee Management System</h3>
+            <p>Desktop application for managing employee directories, department data, and structured staff records.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Python</span><span class="tag sky">Tkinter</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Python GUI</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001/Employee-Management-System" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 08: Customer Cohort & RFM -->
+        <article class="card project-card" data-cat="data">
+          <div>
+            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">NumPy + Advanced SQL</span>
+              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" alt="Customer Cohort & RFM Analytics Pipeline Preview" loading="lazy">
+            </a>
+            <div class="project-number">🔥 PROJECT 08 • ADVANCED ANALYTICS</div>
+            <h3>Customer Cohort &amp; RFM Segmentation Pipeline</h3>
+            <p>Analyzes transaction logs using SQL CTEs &amp; window functions, computing retention cohorts and RFM scores via NumPy &amp; Pandas arrays.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">NumPy</span><span class="tag rose">PostgreSQL</span><span class="tag gold">Pandas</span><span class="tag sky">EDA</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Data Pipeline &amp; Stats</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 09: E-Commerce Scraping & Pricing Analytics -->
+        <article class="card project-card" data-cat="data">
+          <div>
+            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">NumPy &amp; Web Scraping</span>
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="E-Commerce Pricing Analytics Preview" loading="lazy">
+            </a>
+            <div class="project-number">🛒 PROJECT 09 • MARKET INTELLIGENCE</div>
+            <h3>E-Commerce Web Scraping &amp; Pricing Analytics</h3>
+            <p>Automated scraper capturing competitor pricing datasets, calculating statistical variance and price-elasticity curve using NumPy vectors.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">NumPy</span><span class="tag">Python</span><span class="tag gold">Scraping</span><span class="tag sky">Matplotlib</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Data Analytics + Web</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 10: Financial Risk & Loan Default -->
+        <article class="card project-card" data-cat="data">
+          <div>
+            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">Risk &amp; Statistics</span>
+              <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80" alt="Financial Loan Default Risk Analytics Preview" loading="lazy">
+            </a>
+            <div class="project-number">📉 PROJECT 10 • QUANT ANALYTICS</div>
+            <h3>Financial Risk &amp; Loan Default Analysis</h3>
+            <p>Conducted exploratory credit risk analysis on lending records, uncovering default drivers with correlation matrix heatmaps and z-score outlier removal.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag rose">Seaborn</span><span class="tag gold">Stats</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Statistical EDA</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 11: Hospital Healthcare Database -->
+        <article class="card project-card" data-cat="db">
+          <div>
+            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">Advanced SQL Architecture</span>
+              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Hospital Management Database System Preview" loading="lazy">
+            </a>
+            <div class="project-number">🏥 PROJECT 11 • ENTERPRISE DB</div>
+            <h3>Hospital Healthcare &amp; Patient Flow Database</h3>
+            <p>Designed normalized multi-table schemas handling admissions, doctor scheduling, ward bed occupancy, and automated SQL billing audit triggers.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">PostgreSQL</span><span class="tag rose">Stored Procs</span><span class="tag">Triggers</span><span class="tag gold">Views</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Relational Database</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 12: Supply Chain & Logistics Dashboard -->
+        <article class="card project-card" data-cat="data">
+          <div>
+            <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="project-thumb">
+              <span class="thumb-badge">Power BI &amp; DAX</span>
+              <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Supply Chain Logistics Dashboard Preview" loading="lazy">
+            </a>
+            <div class="project-number">🚚 PROJECT 12 • BI &amp; LOGISTICS</div>
+            <h3>Supply Chain &amp; Delivery Performance Dashboard</h3>
+            <p>Interactive Power BI dashboard monitoring On-Time-In-Full (OTIF) shipping rate, freight lead-time delays, and regional fulfillment bottlenecks.</p>
+          </div>
+          <div>
+            <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag gold">SQL</span><span class="tag sky">KPI Reports</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Executive BI Dashboard</span>
+            </div>
+            <div class="project-git-row">
+              <a href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer" class="git-card-btn">
+                <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>View Code on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">09 / GET IN TOUCH</div>
+        <h2>Contact <span class="accent">Me</span> 📬</h2>
+        <p>Looking for a Data Analyst intern, junior analyst, or project collaborator? Let's connect!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-options">
+          <div class="contact-item">
+            <div class="contact-left">
+              <div class="contact-emoji">📧</div>
+              <div>
+                <small>Email Address</small>
+                <span id="emailText">umesh.analyst@example.com</span>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="mini-btn" id="copyEmailBtn" type="button">Copy 📋</button>
+              <a class="mini-btn" href="mailto:umesh.analyst@example.com">Mail ↗</a>
+            </div>
+          </div>
+          <a class="contact-item" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+            <div class="contact-left">
+              <div class="contact-emoji">💼</div>
+              <div>
+                <small>LinkedIn Profile</small>
+                <span>Connect on LinkedIn</span>
+              </div>
+            </div>
+            <span class="mini-btn">Open ↗</span>
+          </a>
+          <a class="contact-item" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener noreferrer">
+            <div class="contact-left">
+              <div class="contact-emoji">💻</div>
+              <div>
+                <small>GitHub Repositories</small>
+                <span>github.com/umeshjtv0001</span>
+              </div>
+            </div>
+            <span class="mini-btn">Open ↗</span>
+          </a>
+          <div class="contact-item">
+            <div class="contact-left">
+              <div class="contact-emoji">💬</div>
+              <div>
+                <small>Phone / WhatsApp</small>
+                <span id="phoneText">+91 98XXX XXXXX</span>
+              </div>
+            </div>
+            <button class="mini-btn" id="copyPhoneBtn" type="button">Copy 📋</button>
+          </div>
+          <div class="contact-item">
+            <div class="contact-left">
+              <div class="contact-emoji">📍</div>
+              <div>
+                <small>Location</small>
+                <span>Rewari, Haryana, India (Remote / On-site)</span>
+              </div>
+            </div>
+            <span class="pill" style="padding:4px 10px;font-size:.76rem">Available</span>
+          </div>
+        </div>
+        <form class="contact-form-card" id="contactForm" novalidate>
+          <h3>Send a Quick Message ✉️</h3>
+          <p>Feel free to reach out directly or submit your enquiry below.</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" type="text" placeholder="e.g. Rahul Sharma" required>
+            </div>
+            <div class="field">
+              <label for="senderEmail">Your Email</label>
+              <input id="senderEmail" type="email" placeholder="e.g. rahul@company.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="inquiryType">Topic / Opportunity</label>
+            <select id="inquiryType">
+              <option value="Data Analyst Role / Internship">📊 Data Analyst Role / Internship</option>
+              <option value="Dashboard or Excel Project">📈 Dashboard or Excel Project</option>
+              <option value="Python / SQL Collaboration">🐍 Python / SQL Collaboration</option>
+              <option value="General Networking">👋 General Networking</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="senderMsg">Message</label>
+            <textarea id="senderMsg" placeholder="Share details about the role, dataset, or project..." required></textarea>
+          </div>
+          <button class="btn" type="submit" style="width:100%">Send Message 🚀</button>
+          <div class="form-status" id="formStatus" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© <span id="year"></span> Umesh • Data Analyst Portfolio 📊 Rewari, Haryana, India • Built with data & Taekwondo discipline 🥋</div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // Theme Switcher (Aurora Dark / Executive Light)
+  const themeToggle = document.getElementById('themeToggle');
+  themeToggle.addEventListener('click', () => {
+    const isLight = document.body.classList.toggle('light-theme');
+    themeToggle.textContent = isLight ? '🌙 Dark' : '☀️ Light';
+    showToast(isLight ? '☀️ Executive Light Theme' : '🌙 Emerald Aurora Theme');
+  });
+
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Scroll progress & back-to-top
+  const progressBar = document.getElementById('progressBar');
+  const backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+    progressBar.style.width = progress + '%';
+    backTop.classList.toggle('show', window.scrollY > 450);
+  });
+  backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // Scroll reveal
+  const revealItems = document.querySelectorAll('.card, .feature, .tech-col, .education-card, .journey-item, .about-main, .about-side, .chart-card, .contact-item, .contact-form-card');
+  revealItems.forEach(item => item.classList.add('reveal'));
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealItems.forEach(item => observer.observe(item));
+  } else {
+    revealItems.forEach(item => item.classList.add('visible'));
+  }
+
+  // Toast helper
+  const toastEl = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+  }
+
+  // Copy helpers
+  function copyText(text, label) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast(label + ' copied: ' + text)).catch(() => fallbackCopy(text, label));
+    } else {
+      fallbackCopy(text, label);
     }
+  }
+  function fallbackCopy(text, label) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(label + ' copied: ' + text); }
+    catch (e) { showToast('Copy failed — please copy manually'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyEmailBtn').addEventListener('click', () => {
+    copyText(document.getElementById('emailText').textContent.trim(), '📧 Email');
+  });
+  document.getElementById('copyPhoneBtn').addEventListener('click', () => {
+    copyText(document.getElementById('phoneText').textContent.trim(), '📞 Phone');
+  });
 
-    document.querySelectorAll('[data-copy]').forEach(b => {
-      b.onclick = async () => {
-        try { await navigator.clipboard.writeText(b.dataset.copy); } catch {}
-        showToast(`Copied: ${b.dataset.copy}`);
-      };
+  // Project filtering
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('#projectGrid .project-card');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      projectCards.forEach(card => {
+        const show = filter === 'all' || card.dataset.cat === filter;
+        card.classList.toggle('hidden', !show);
+      });
     });
+  });
 
-    document.querySelectorAll('#filterBar .f-btn').forEach(btn => {
-      btn.onclick = () => {
-        document.querySelectorAll('#filterBar .f-btn').forEach(x => x.classList.remove('active'));
-        btn.classList.add('active');
-        const f = btn.dataset.f;
-        document.querySelectorAll('#projGrid .card').forEach(c => {
-          c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f);
-        });
-      };
-    });
+  // Contact form handler
+  const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+  contactForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = document.getElementById('senderName').value.trim();
+    const email = document.getElementById('senderEmail').value.trim();
+    const topic = document.getElementById('inquiryType').value;
+    const msg = document.getElementById('senderMsg').value.trim();
+    if (!name || !email || !email.includes('@') || !msg) {
+      formStatus.className = 'form-status err';
+      formStatus.textContent = '⚠️ Please enter your name, a valid email address, and a short message.';
+      return;
+    }
+    formStatus.className = 'form-status ok';
+    formStatus.textContent = `✅ Thanks, ${name}! Your "${topic}" message has been received.`;
+    showToast('✉️ Message sent successfully!');
+    contactForm.reset();
+  });
 
-    const modalData = {
-      p01: { sub: 'PROJECT 01 • POWER BI & DAX', title: 'Sales & Revenue KPI Dashboard', desc: 'Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.', list: ['Repo: Executive-Sales-Profit-Intelligence-Dashboard', 'DAX measures for profit, revenue & variance', 'Regional & category KPI drill-downs'], git: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard' },
-      p02: { sub: 'PROJECT 02 • TABLEAU & RFM', title: 'Customer Retention & Cohort View', desc: 'Visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.', list: ['Repo: Customer-Segmentation-RFM-Analytics', 'Recency, Frequency & Monetary customer segmentation', 'Retention & repeat-buyer insights'], git: 'https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics' },
-      p03: { sub: 'PROJECT 03 • PYTHON & SQL', title: 'Retail Data Cleaning & SQL Pipeline', desc: 'Cleaned messy CSV records with Pandas & NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.', list: ['Data cleaning & standardization pipeline', 'SQL aggregations for top SKUs & stock gaps'], git: 'https://github.com/umeshjtv0001' },
-      p04: { sub: 'PROJECT 04 • EXCEL', title: 'Dynamic Expense & Budget Tracker', desc: 'Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.', list: ['Pivot Tables & automated expense summaries', 'Budget variance & category charts'], git: 'https://github.com/umeshjtv0001' },
-      p05: { sub: 'PROJECT 05 • RECORDS & SQL', title: 'Desktop Inventory & Record Manager', desc: 'Record management workflow covering entries, search, filtering, billing, and structured database storage.', list: ['Repo: Hospital-Billing-Patient-Records-Database', 'Structured patient & billing record queries', 'Clean search, filter & tracking workflow'], git: 'https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database' },
-      p06: { sub: 'PROJECT 06 • EDA & OUTLIERS', title: 'Exploratory Data Analysis Notebook', desc: 'Statistical distributions, outlier checks, and correlation exploration on transaction & e-commerce data.', list: ['Repo: E-Commerce-EDA-Outlier-Detection', 'Outlier detection & anomaly checks', 'Distribution & trend visual summaries'], git: 'https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection' },
-      p07: { sub: 'PROJECT 07 • POWER BI', title: 'Service & Operations Turnaround Tracker', desc: 'Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.', list: ['Turnaround time & completion tracking', 'Workflow bottleneck visibility'], git: 'https://github.com/umeshjtv0001' },
-      p08: { sub: 'PROJECT 08 • EXCEL', title: 'Sales Funnel & Conversion Report', desc: 'Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.', list: ['Stage-to-stage conversion metrics', 'Drop-off & summary KPI cards'], git: 'https://github.com/umeshjtv0001' },
-      p09: { sub: 'PROJECT 09 • SQL', title: 'Relational Query & Reporting Pack', desc: 'Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.', list: ['Multi-table joins & CTEs', 'Clean reporting outputs'], git: 'https://github.com/umeshjtv0001' },
-      p10: { sub: 'PROJECT 10 • WEB', title: 'Interactive KPI Summary Web View', desc: 'Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.', list: ['Responsive KPI grid layout', 'Interactive UI states'], git: 'https://github.com/umeshjtv0001' },
-      p11: { sub: 'PROJECT 11 • TRENDS & VISUALS', title: 'Regional Performance Comparison', desc: 'Comparative trend & regional analysis across time periods and territories.', list: ['Repo: Global-Healthcare-Pandemic-Trends-Visualizer', 'Multi-region time-series trend visualization', 'Comparative wave & regional insights'], git: 'https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer' },
-      p12: { sub: 'PROJECT 12 • PORTFOLIO', title: 'Personal Data Analyst Portfolio', desc: 'Custom portfolio featuring live skill sphere, Chart.js proficiency views, project filtering, and PDF print.', list: ['Interactive skill chart & 3D sphere', 'Dark/Light theme & Print to PDF'], git: 'https://github.com/umeshjtv0001' }
-    };
+  // Chart.js Setup
+  if (typeof Chart !== 'undefined') {
+    Chart.defaults.color = '#c2badb';
+    Chart.defaults.font.family = 'Inter, "Segoe UI", system-ui, sans-serif';
+    const skillLabels = [
+      'MS Excel & Power Query',
+      'SQL (MySQL / PostgreSQL)',
+      'Python (Pandas / NumPy)',
+      'Data Cleaning & EDA',
+      'Power BI / Looker Studio',
+      'Tableau & Storytelling',
+      'Matplotlib / Seaborn',
+      'Statistics & A/B Testing',
+      'Git & Web Reporting'
+    ];
+    const skillScores = [92, 86, 84, 88, 84, 80, 81, 79, 78];
+    let skillsChart = null;
 
-    const modalBg = document.getElementById('modalBg');
-    document.querySelectorAll('[data-m]').forEach(btn => {
-      btn.onclick = () => {
-        const d = modalData[btn.dataset.m];
-        document.getElementById('mSub').textContent = d.sub;
-        document.getElementById('mTitle').textContent = d.title;
-        document.getElementById('mDesc').textContent = d.desc;
-        document.getElementById('mList').innerHTML = d.list.map(i => `<li>${i}</li>`).join('');
-        document.getElementById('mGit').href = d.git;
-        modalBg.classList.add('open');
-      };
-    });
-
-    const closeM = () => modalBg.classList.remove('open');
-    document.getElementById('mClose').onclick = closeM;
-    document.getElementById('mClose2').onclick = closeM;
-    modalBg.onclick = e => { if (e.target === modalBg) closeM(); };
-
-    document.getElementById('contactForm').onsubmit = e => {
-      e.preventDefault();
-      const name = document.getElementById('cName').value.trim();
-      const email = document.getElementById('cEmail').value.trim();
-      const msg = document.getElementById('cMsg').value.trim();
-      const st = document.getElementById('formStatus');
-      if (!name || !email || !msg) {
-        st.className = 'status-msg err';
-        st.textContent = 'Please fill in all fields.';
-        return;
-      }
-      st.className = 'status-msg ok';
-      st.textContent = `Thanks, ${name}! Your message has been noted locally.`;
-      e.target.reset();
-    };
-
-    // Live Skill Tool Sphere
-    (function() {
-      const c = document.getElementById('globeCanvas');
-      const ctx = c.getContext('2d');
-      const labels = ['Python', 'SQL', 'Power BI', 'Excel', 'Pandas', 'EDA', 'NumPy', 'Tableau'];
-      const pts = [];
-      const n = 72, ga = Math.PI * (3 - Math.sqrt(5));
-      for (let i = 0; i < n; i++) {
-        const y = 1 - (i / (n - 1)) * 2;
-        const r = Math.sqrt(Math.max(0, 1 - y * y));
-        const t = ga * i;
-        pts.push({ x: Math.cos(t) * r, y, z: Math.sin(t) * r });
-      }
-      const tags = labels.map((l, idx) => ({ l, p: pts[Math.floor((idx / labels.length) * n)] }));
-      let ry = 0.35, rx = 0.22, drag = false, lx = 0, ly = 0;
-
-      c.onpointerdown = e => { drag = true; lx = e.clientX; ly = e.clientY; };
-      window.onpointerup = () => { drag = false; };
-      window.onpointermove = e => {
-        if (!drag) return;
-        ry += (e.clientX - lx) * 0.008;
-        rx += (e.clientY - ly) * 0.008;
-        lx = e.clientX;
-        ly = e.clientY;
-      };
-
-      function proj(v) {
-        const x1 = v.x * Math.cos(ry) - v.z * Math.sin(ry);
-        const z1 = v.z * Math.cos(ry) + v.x * Math.sin(ry);
-        const y2 = v.y * Math.cos(rx) - z1 * Math.sin(rx);
-        const z2 = z1 * Math.cos(rx) + v.y * Math.sin(rx);
-        const s = 2.6 / (2.6 - z2);
-        const rad = Math.min(c.width, c.height) * 0.34;
-        return { x: c.width / 2 + x1 * rad * s, y: c.height / 2 + y2 * rad * s, z: z2 };
-      }
-
-      function loop() {
-        if (!drag) ry += 0.005;
-        ctx.clearRect(0, 0, c.width, c.height);
-        const p2d = pts.map(proj);
-        for (let i = 0; i < p2d.length; i++) {
-          for (let j = i + 1; j < p2d.length; j++) {
-            if (Math.hypot(p2d[i].x - p2d[j].x, p2d[i].y - p2d[j].y) < 56) {
-              ctx.strokeStyle = 'rgba(56,189,248,0.18)';
-              ctx.beginPath();
-              ctx.moveTo(p2d[i].x, p2d[i].y);
-              ctx.lineTo(p2d[j].x, p2d[j].y);
-              ctx.stroke();
+    function renderSkillsChart(type) {
+      const ctx = document.getElementById('skillsChart').getContext('2d');
+      if (skillsChart) skillsChart.destroy();
+      const isRadar = type === 'radar';
+      skillsChart = new Chart(ctx, {
+        type: isRadar ? 'radar' : 'bar',
+        data: {
+          labels: skillLabels,
+          datasets: [{
+            label: 'Proficiency (%)',
+            data: skillScores,
+            backgroundColor: isRadar ? 'rgba(252, 211, 77, 0.22)' : [
+              'rgba(45, 212, 191, 0.88)',
+              'rgba(252, 211, 77, 0.88)',
+              'rgba(251, 113, 133, 0.85)',
+              'rgba(45, 212, 191, 0.8)',
+              'rgba(56, 189, 248, 0.85)',
+              'rgba(252, 211, 77, 0.8)',
+              'rgba(251, 113, 133, 0.78)',
+              'rgba(56, 189, 248, 0.78)',
+              'rgba(192, 132, 252, 0.82)'
+            ],
+            borderColor: '#fcd34d',
+            borderWidth: isRadar ? 2 : 0,
+            borderRadius: isRadar ? 0 : 8,
+            pointBackgroundColor: '#2dd4bf'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          indexAxis: isRadar ? 'x' : 'y',
+          plugins: { legend: { display: false } },
+          scales: isRadar ? {
+            r: {
+              min: 0, max: 100,
+              ticks: { stepSize: 25, backdropColor: 'transparent', color: '#c2badb' },
+              grid: { color: 'rgba(255,255,255,0.12)' },
+              angleLines: { color: 'rgba(255,255,255,0.12)' },
+              pointLabels: { color: '#faf8ff', font: { size: 11 } }
             }
+          } : {
+            x: { min: 0, max: 100, grid: { color: 'rgba(255,255,255,0.08)' } },
+            y: { grid: { display: false }, ticks: { color: '#faf8ff' } }
           }
         }
-        ctx.fillStyle = '#34d399';
-        p2d.forEach(p => {
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, 2.4, 0, Math.PI * 2);
-          ctx.fill();
-        });
-        tags.forEach(t => {
-          const p = proj(t.p);
-          if (p.z < -0.5) return;
-          ctx.font = '700 11px sans-serif';
-          const w = ctx.measureText(t.l).width + 14;
-          ctx.fillStyle = 'rgba(4,22,26,0.92)';
-          ctx.strokeStyle = '#38bdf8';
-          ctx.beginPath();
-          ctx.roundRect(p.x - w / 2, p.y - 10, w, 20, 10);
-          ctx.fill();
-          ctx.stroke();
-          ctx.fillStyle = '#f4fbfc';
-          ctx.textAlign = 'center';
-          ctx.textBaseline = 'middle';
-          ctx.fillText(t.l, p.x, p.y + 0.5);
-        });
-        requestAnimationFrame(loop);
+      });
+    }
+
+    renderSkillsChart('bar');
+
+    const btnSkillBar = document.getElementById('btnSkillBar');
+    const btnSkillRadar = document.getElementById('btnSkillRadar');
+    btnSkillBar.addEventListener('click', () => {
+      btnSkillBar.classList.add('active');
+      btnSkillRadar.classList.remove('active');
+      renderSkillsChart('bar');
+    });
+    btnSkillRadar.addEventListener('click', () => {
+      btnSkillRadar.classList.add('active');
+      btnSkillBar.classList.remove('active');
+      renderSkillsChart('radar');
+    });
+
+    // Doughnut Chart: Project Domains (Updated for 12 Projects)
+    new Chart(document.getElementById('domainChart').getContext('2d'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Data & Dashboards (6)', 'SQL & Databases (4)', 'Python Desktop Apps (2)'],
+        datasets: [{
+          data: [6, 4, 2],
+          backgroundColor: ['#2dd4bf', '#fcd34d', '#fb7185'],
+          borderColor: '#150f2b',
+          borderWidth: 3
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '62%',
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { padding: 14, usePointStyle: true, color: '#faf8ff' }
+          }
+        }
       }
-      loop();
-    })();
+    });
 
-    // Chart.js Bar / Radar toggle
-    const labels = ['Excel', 'SQL', 'Power BI', 'Tableau', 'Python', 'EDA'];
-    const scores = [88, 82, 85, 78, 80, 86];
-    let cType = 'bar';
-    let chart;
-
-    function drawChart() {
-      if (chart) chart.destroy();
-      const isLight = document.body.classList.contains('light-theme');
-      const txt = isLight ? '#0f172a' : '#f4fbfc';
-      const grid = isLight ? 'rgba(15,23,42,0.1)' : 'rgba(255,255,255,0.1)';
-      chart = new Chart(document.getElementById('skillChart'), {
-        type: cType,
+    // Interactive Sales Preview Chart
+    let salesChart = null;
+    function renderSalesChart(mode) {
+      const ctx = document.getElementById('salesChart').getContext('2d');
+      if (salesChart) salesChart.destroy();
+      const isTrend = mode === 'trend';
+      document.getElementById('kpiRev').textContent = isTrend ? '₹4,82,000' : '₹1,75,000 Top';
+      document.getElementById('kpiTop').textContent = isTrend ? 'Dec (+24%)' : 'Electronics (36%)';
+      salesChart = new Chart(ctx, {
+        type: isTrend ? 'line' : 'bar',
         data: {
-          labels,
+          labels: isTrend
+            ? ['Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+            : ['Electronics', 'Fitness', 'Accessories', 'Books', 'Home'],
           datasets: [{
-            label: 'Proficiency %',
-            data: scores,
-            backgroundColor: cType === 'radar' ? 'rgba(52,211,153,0.25)' : ['#fbbf24','#34d399','#38bdf8','#fb7185','#a78bfa','#34d399'],
-            borderColor: cType === 'radar' ? '#34d399' : txt,
-            borderWidth: cType === 'radar' ? 2 : 0,
-            borderRadius: cType === 'radar' ? 0 : 7
+            label: isTrend ? 'Monthly Revenue (₹)' : 'Category Sales (₹)',
+            data: isTrend
+              ? [62000, 71000, 68000, 84000, 92000, 105000]
+              : [175000, 118000, 86000, 58000, 45000],
+            borderColor: '#fcd34d',
+            backgroundColor: isTrend ? 'rgba(45, 212, 191, 0.18)' : [
+              'rgba(45, 212, 191, 0.88)',
+              'rgba(252, 211, 77, 0.88)',
+              'rgba(251, 113, 133, 0.85)',
+              'rgba(56, 189, 248, 0.85)',
+              'rgba(192, 132, 252, 0.82)'
+            ],
+            fill: isTrend,
+            tension: 0.35,
+            borderRadius: isTrend ? 0 : 8,
+            pointRadius: 5,
+            pointBackgroundColor: '#2dd4bf'
           }]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
           plugins: { legend: { display: false } },
-          scales: cType === 'radar'
-            ? { r: { min: 0, max: 100, ticks: { color: txt, backdropColor: 'transparent' }, grid: { color: grid }, pointLabels: { color: txt } } }
-            : { x: { ticks: { color: txt }, grid: { display: false } }, y: { min: 0, max: 100, ticks: { color: txt }, grid: { color: grid } } }
+          scales: {
+            y: {
+              grid: { color: 'rgba(255,255,255,0.08)' },
+              ticks: { callback: v => '₹' + (v / 1000) + 'k' }
+            },
+            x: { grid: { display: false } }
+          }
         }
       });
     }
 
-    document.getElementById('themeBtn').onclick = () => {
-      document.body.classList.toggle('light-theme');
-      drawChart();
-    };
-
-    const barBtn = document.getElementById('barBtn');
-    const radarBtn = document.getElementById('radarBtn');
-    barBtn.onclick = () => { cType = 'bar'; barBtn.classList.add('active'); radarBtn.classList.remove('active'); drawChart(); };
-    radarBtn.onclick = () => { cType = 'radar'; radarBtn.classList.add('active'); barBtn.classList.remove('active'); drawChart(); };
-
-    drawChart();
-  </script>
+    renderSalesChart('trend');
+    const btnSalesTrend = document.getElementById('btnSalesTrend');
+    const btnSalesCategory = document.getElementById('btnSalesCategory');
+    btnSalesTrend.addEventListener('click', () => {
+      btnSalesTrend.classList.add('active');
+      btnSalesCategory.classList.remove('active');
+      renderSalesChart('trend');
+    });
+    btnSalesCategory.addEventListener('click', () => {
+      btnSalesCategory.classList.add('active');
+      btnSalesTrend.classList.remove('active');
+      renderSalesChart('category');
+    });
+  }
+</script>
 </body>
 </html>
+```
