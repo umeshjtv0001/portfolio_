@@ -350,7 +350,7 @@
     .project-number{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:1px}
     .project-card p{min-height:54px;font-size:.91rem}
 
-    /* PROJECT SCREENSHOT STYLES */
+    /* PROJECT THUMBNAIL STYLES */
     .project-thumb {
       position: relative;
       width: 100%;
@@ -390,7 +390,7 @@
       margin-top:14px;
       flex-wrap:wrap;
     }
-    .project-status{display:inline-block;color:var(--mint);background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);padding:4px 10px;border-radius:20px;font-size:.75rem;font-weight:700;max-width:100%;word-break:break-word}
+    .project-status{display:inline-block;color:var(--mint);background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);padding:4px 10px;border-radius:20px;font-size:.74rem;font-weight:700;max-width:100%;word-break:break-word}
     .project-status.featured{color:#140c24;background:linear-gradient(135deg,var(--gold),#f59e0b);border-color:transparent}
 
     .project-git-row {
@@ -603,7 +603,7 @@
           <a class="btn secondary" href="#contact">Contact Me 📬</a>
         </div>
         <div class="stats">
-          <div class="stat"><strong>📊 12</strong><span>Analytics &amp; Code Projects</span></div>
+          <div class="stat"><strong>📊 13</strong><span>Analytics &amp; Code Projects</span></div>
           <div class="stat"><strong>🥇 01</strong><span>State Gold Medal</span></div>
           <div class="stat"><strong>🛠️ 22+</strong><span>Data &amp; BI Skills</span></div>
           <div class="stat"><strong>🎓 2026</strong><span>Data Analytics Track</span></div>
@@ -891,42 +891,41 @@
     </div>
   </section>
 
-  <!-- PROJECTS (UNCHANGED 7 + YOUR REPOS + VIEW DETAILS & GITHUB SIDE BY SIDE) -->
+  <!-- ALL 13 EXACT REPOSITORIES FROM SCREENSHOTS -->
   <section id="projects">
     <div class="container">
       <div class="section-head">
         <div class="eyebrow">05 / PORTFOLIO SHOWCASE</div>
-        <h2>12 Analytics &amp; <span class="gold">Software Projects</span> 💼</h2>
-        <p>Har project card mein GitHub ke side mein <strong>View Details</strong> button diya gaya hai</p>
+        <h2>13 Analytics &amp; <span class="gold">Software Projects</span> 💼</h2>
+        <p>Aapke dono screenshots ke sabhi <strong>13 repositories</strong> — har card mein <strong>View Details</strong> aur <strong>GitHub ↗</strong> saath-saath</p>
       </div>
 
       <div class="filter-bar" id="projectFilterBar">
-        <button class="filter-btn active" data-filter="all" type="button">All (12)</button>
-        <button class="filter-btn" data-filter="bi" type="button">Power BI &amp; Tableau</button>
-        <button class="filter-btn" data-filter="python" type="button">Python &amp; SQL</button>
-        <button class="filter-btn" data-filter="excel" type="button">Excel &amp; Reporting</button>
-        <button class="filter-btn" data-filter="web" type="button">Web &amp; Tools</button>
+        <button class="filter-btn active" data-filter="all" type="button">All (13)</button>
+        <button class="filter-btn" data-filter="bi" type="button">Dashboards &amp; Visuals</button>
+        <button class="filter-btn" data-filter="python" type="button">Python &amp; EDA</button>
+        <button class="filter-btn" data-filter="system" type="button">Management &amp; Systems</button>
       </div>
 
       <div class="grid3" id="projectsGrid">
         <!-- 01 -->
-        <article class="card project-card reveal" data-category="bi">
+        <article class="card project-card reveal" data-category="system">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">POWER BI</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e4350);font-size:2.4rem">📊</div>
+              <span class="thumb-badge">SYSTEM</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e4350);font-size:2.4rem">🏧</div>
             </div>
             <div class="project-number">PROJECT 01</div>
-            <h3>Sales &amp; Revenue KPI Dashboard</h3>
-            <p>Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.</p>
-            <div class="tags"><span class="tag">Power BI</span><span class="tag gold">DAX</span><span class="tag">KPIs</span></div>
+            <h3>ATM-Machine_System</h3>
+            <p>ATM banking simulation and transaction logic workflow covering account operations, balance checks, and withdrawals.</p>
+            <div class="tags"><span class="tag gold">ATM System</span><span class="tag">Transactions</span></div>
             <div class="project-meta-row">
-              <span class="project-status featured">⭐ Executive-Sales-Profit-Intelligence-Dashboard</span>
+              <span class="project-status featured">⭐ ATM-Machine_System</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m01" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p01" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/ATM-Machine_System" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -934,23 +933,23 @@
         </article>
 
         <!-- 02 -->
-        <article class="card project-card reveal" data-category="bi">
+        <article class="card project-card reveal" data-category="system">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">TABLEAU</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#12354a);font-size:2.4rem">🎯</div>
+              <span class="thumb-badge">SYSTEM</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#12354a);font-size:2.4rem">👥</div>
             </div>
             <div class="project-number">PROJECT 02</div>
-            <h3>Customer Retention &amp; Cohort View</h3>
-            <p>Visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.</p>
-            <div class="tags"><span class="tag sky">Tableau</span><span class="tag">RFM &amp; Cohorts</span></div>
+            <h3>Employee-Management-System</h3>
+            <p>Structured employee record and workforce management system for organizing staff details and operations.</p>
+            <div class="tags"><span class="tag sky">Employee System</span><span class="tag">Records</span></div>
             <div class="project-meta-row">
-              <span class="project-status featured">⭐ Customer-Segmentation-RFM-Analytics</span>
+              <span class="project-status">Employee-Management-System</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m02" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p02" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Employee-Management-System" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -958,23 +957,23 @@
         </article>
 
         <!-- 03 -->
-        <article class="card project-card reveal" data-category="python">
+        <article class="card project-card reveal" data-category="system">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">PYTHON + SQL</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0b3b36);font-size:2.4rem">🧹</div>
+              <span class="thumb-badge">INVENTORY</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0b3b36);font-size:2.4rem">📦</div>
             </div>
             <div class="project-number">PROJECT 03</div>
-            <h3>Retail Data Cleaning &amp; SQL Pipeline</h3>
-            <p>Cleaned messy CSV records with Pandas &amp; NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag sky">SQL</span><span class="tag gold">Pandas</span></div>
+            <h3>Inventory-Management-Stock-Tracker</h3>
+            <p>Inventory and stock tracking solution designed to monitor item levels, updates, and stock availability.</p>
+            <div class="tags"><span class="tag">Inventory</span><span class="tag gold">Stock Tracker</span></div>
             <div class="project-meta-row">
-              <span class="project-status">BI Analytics</span>
+              <span class="project-status">Inventory-Management-Stock-Tracker</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m03" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p03" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Inventory-Management-Stock-Tracker" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -982,23 +981,23 @@
         </article>
 
         <!-- 04 -->
-        <article class="card project-card reveal" data-category="excel">
+        <article class="card project-card reveal" data-category="bi">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">EXCEL</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2b2612);font-size:2.4rem">📒</div>
+              <span class="thumb-badge">ANALYTICS</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2b2612);font-size:2.4rem">🎯</div>
             </div>
             <div class="project-number">PROJECT 04</div>
-            <h3>Dynamic Expense &amp; Budget Tracker</h3>
-            <p>Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.</p>
-            <div class="tags"><span class="tag gold">Excel</span><span class="tag">Pivot Tables</span></div>
+            <h3>Customer-Segmentation-RFM-Analytics</h3>
+            <p>Customer segmentation analysis using RFM (Recency, Frequency, Monetary) metrics to identify high-value groups.</p>
+            <div class="tags"><span class="tag gold">RFM Analytics</span><span class="tag">Segmentation</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Spreadsheet</span>
+              <span class="project-status featured">⭐ Customer-Segmentation-RFM-Analytics</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m04" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p04" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1006,23 +1005,23 @@
         </article>
 
         <!-- 05 -->
-        <article class="card project-card reveal" data-category="python">
+        <article class="card project-card reveal" data-category="bi">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">SQL &amp; RECORDS</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#103846);font-size:2.4rem">🏥</div>
+              <span class="thumb-badge">DASHBOARD</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#103846);font-size:2.4rem">📊</div>
             </div>
             <div class="project-number">PROJECT 05</div>
-            <h3>Desktop Inventory &amp; Record Manager</h3>
-            <p>Structured record and billing database workflow to store, search, filter, and manage operational entries cleanly.</p>
-            <div class="tags"><span class="tag">SQLite / SQL</span><span class="tag sky">Records &amp; Billing</span></div>
+            <h3>Executive-Sales-Profit-Intelligence-Dashboard</h3>
+            <p>Executive sales and profit intelligence dashboard presenting revenue KPIs, profitability, and performance insights.</p>
+            <div class="tags"><span class="tag">Sales KPIs</span><span class="tag sky">Profit Intelligence</span></div>
             <div class="project-meta-row">
-              <span class="project-status featured">⭐ Hospital-Billing-Patient-Records-Database</span>
+              <span class="project-status featured">⭐ Executive-Sales-Profit-Intelligence-Dashboard</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m05" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p05" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1033,19 +1032,19 @@
         <article class="card project-card reveal" data-category="python">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">PYTHON EDA</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2f1826);font-size:2.4rem">🔍</div>
+              <span class="thumb-badge">EDA</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2f1826);font-size:2.4rem">🛒</div>
             </div>
             <div class="project-number">PROJECT 06</div>
-            <h3>Exploratory Data Analysis Notebook</h3>
-            <p>Statistical distributions, outlier detection, and e-commerce trend exploration using Python data libraries.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag rose">Outlier Detection</span><span class="tag gold">EDA</span></div>
+            <h3>E-Commerce-EDA-Outlier-Detection</h3>
+            <p>Exploratory data analysis on e-commerce datasets with outlier detection, distributions, and pattern checks.</p>
+            <div class="tags"><span class="tag">E-Commerce</span><span class="tag rose">Outliers</span><span class="tag gold">EDA</span></div>
             <div class="project-meta-row">
               <span class="project-status featured">⭐ E-Commerce-EDA-Outlier-Detection</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m06" type="button">View Details</button>
+            <button class="detail-card-btn" data-modal="p06" type="button">View Details</button>
             <a class="git-card-btn" href="https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
@@ -1057,20 +1056,20 @@
         <article class="card project-card reveal" data-category="bi">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">POWER BI</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e3d4a);font-size:2.4rem">⚙️</div>
+              <span class="thumb-badge">VISUALIZER</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e3d4a);font-size:2.4rem">🌍</div>
             </div>
             <div class="project-number">PROJECT 07</div>
-            <h3>Service &amp; Operations Turnaround Tracker</h3>
-            <p>Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.</p>
-            <div class="tags"><span class="tag">Power BI</span><span class="tag sky">Operations</span></div>
+            <h3>Global-Healthcare-Pandemic-Trends-Visualizer</h3>
+            <p>Trend visualization analyzing global healthcare and pandemic patterns across regions and timelines.</p>
+            <div class="tags"><span class="tag sky">Trends</span><span class="tag rose">Visualizer</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Ops BI</span>
+              <span class="project-status">Global-Healthcare-Pandemic-Trends-Visualizer</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m07" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p07" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1078,23 +1077,23 @@
         </article>
 
         <!-- 08 -->
-        <article class="card project-card reveal" data-category="excel">
+        <article class="card project-card reveal" data-category="system">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">EXCEL</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#292412);font-size:2.4rem">📣</div>
+              <span class="thumb-badge">DATABASE</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#292412);font-size:2.4rem">🏥</div>
             </div>
             <div class="project-number">PROJECT 08</div>
-            <h3>Sales Funnel &amp; Conversion Report</h3>
-            <p>Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.</p>
-            <div class="tags"><span class="tag gold">Excel</span><span class="tag">Funnel KPIs</span></div>
+            <h3>Hospital-Billing-Patient-Records-Database</h3>
+            <p>Database structure and billing workflow for organizing patient records and hospital billing entries.</p>
+            <div class="tags"><span class="tag gold">Database</span><span class="tag">Billing &amp; Records</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Reporting</span>
+              <span class="project-status">Hospital-Billing-Patient-Records-Database</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m08" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p08" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1105,20 +1104,20 @@
         <article class="card project-card reveal" data-category="python">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">SQL</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e3a42);font-size:2.4rem">🗄️</div>
+              <span class="thumb-badge">PYTHON</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#0e3a42);font-size:2.4rem">🏋️</div>
             </div>
             <div class="project-number">PROJECT 09</div>
-            <h3>Relational Query &amp; Reporting Pack</h3>
-            <p>Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.</p>
-            <div class="tags"><span class="tag sky">SQL</span><span class="tag">Joins &amp; CTEs</span></div>
+            <h3>gym_managment_system</h3>
+            <p>Python-based gym management system for handling member records, plans, and fitness operations.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag gold">Gym System</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Database</span>
+              <span class="project-status featured">⭐ gym_managment_system</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m09" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p09" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/gym_managment_system" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1126,23 +1125,23 @@
         </article>
 
         <!-- 10 -->
-        <article class="card project-card reveal" data-category="web">
+        <article class="card project-card reveal" data-category="bi">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">WEB UI</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#143844);font-size:2.4rem">🌐</div>
+              <span class="thumb-badge">DASHBOARD</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#143844);font-size:2.4rem">📈</div>
             </div>
             <div class="project-number">PROJECT 10</div>
-            <h3>Interactive KPI Summary Web View</h3>
-            <p>Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.</p>
-            <div class="tags"><span class="tag">HTML/CSS</span><span class="tag gold">JavaScript</span></div>
+            <h3>Sales-Data-Analysis-Dashboard</h3>
+            <p>Sales data analysis dashboard exploring revenue performance, product trends, and key sales metrics.</p>
+            <div class="tags"><span class="tag sky">Sales Analysis</span><span class="tag">Dashboard</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Web</span>
+              <span class="project-status">Sales-Data-Analysis-Dashboard</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m10" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p10" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Sales-Data-Analysis-Dashboard" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1150,23 +1149,23 @@
         </article>
 
         <!-- 11 -->
-        <article class="card project-card reveal" data-category="bi">
+        <article class="card project-card reveal" data-category="python">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">TRENDS &amp; VISUALS</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2c1624);font-size:2.4rem">🗺️</div>
+              <span class="thumb-badge">ANALYTICS</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#2c1624);font-size:2.4rem">⏱️</div>
             </div>
             <div class="project-number">PROJECT 11</div>
-            <h3>Regional Performance Comparison</h3>
-            <p>Comparative trend and regional analysis across timelines, waves, and territories.</p>
-            <div class="tags"><span class="tag sky">Trends</span><span class="tag rose">Time Series</span></div>
+            <h3>Study-Time-Tracker-Analytics</h3>
+            <p>Study time tracking and analytics project to measure study consistency, hours logged, and progress trends.</p>
+            <div class="tags"><span class="tag rose">Study Tracker</span><span class="tag gold">Analytics</span></div>
             <div class="project-meta-row">
-              <span class="project-status featured">⭐ Global-Healthcare-Pandemic-Trends-Visualizer</span>
+              <span class="project-status">Study-Time-Tracker-Analytics</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m11" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p11" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Study-Time-Tracker-Analytics" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1174,23 +1173,47 @@
         </article>
 
         <!-- 12 -->
-        <article class="card project-card reveal" data-category="web">
+        <article class="card project-card reveal" data-category="system">
           <div>
             <div class="project-thumb">
-              <span class="thumb-badge">PORTFOLIO</span>
-              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#10373c);font-size:2.4rem">💼</div>
+              <span class="thumb-badge">SYSTEM</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#10373c);font-size:2.4rem">🎓</div>
             </div>
             <div class="project-number">PROJECT 12</div>
-            <h3>Personal Data Analyst Portfolio</h3>
-            <p>Custom portfolio featuring spinning skill wheel, Chart.js proficiency views, project filters, and modals.</p>
-            <div class="tags"><span class="tag">Chart.js</span><span class="tag gold">Responsive</span></div>
+            <h3>Student-Management-System</h3>
+            <p>Student record management system for storing, searching, and organizing student information systematically.</p>
+            <div class="tags"><span class="tag">Student System</span><span class="tag sky">Records</span></div>
             <div class="project-meta-row">
-              <span class="project-status">Live Site</span>
+              <span class="project-status">Student-Management-System</span>
             </div>
           </div>
           <div class="project-git-row">
-            <button class="detail-card-btn" data-modal="m12" type="button">View Details</button>
-            <a class="git-card-btn" href="https://github.com/umeshjtv0001" target="_blank" rel="noopener">
+            <button class="detail-card-btn" data-modal="p12" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Student-Management-System" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub ↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 13 -->
+        <article class="card project-card reveal" data-category="system">
+          <div>
+            <div class="project-thumb">
+              <span class="thumb-badge">SYSTEM</span>
+              <div style="height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#092a32,#193b32);font-size:2.4rem">📚</div>
+            </div>
+            <div class="project-number">PROJECT 13</div>
+            <h3>Library-Management-System_</h3>
+            <p>Library management system for tracking books, issue/return records, and catalog entries cleanly.</p>
+            <div class="tags"><span class="tag gold">Library System</span><span class="tag">Catalog</span></div>
+            <div class="project-meta-row">
+              <span class="project-status">Library-Management-System_</span>
+            </div>
+          </div>
+          <div class="project-git-row">
+            <button class="detail-card-btn" data-modal="p13" type="button">View Details</button>
+            <a class="git-card-btn" href="https://github.com/umeshjtv0001/Library-Management-System_" target="_blank" rel="noopener">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               <span>GitHub ↗</span>
             </a>
@@ -1410,129 +1433,137 @@
     });
   });
 
-  // View Details Modal Data
+  // View Details Modal Data for All 13 Exact Repos
   const projectDetails = {
-    m01: {
-      badge: 'PROJECT 01 • POWER BI',
-      title: 'Sales & Revenue KPI Dashboard',
-      desc: 'Interactive Power BI dashboard tracking revenue, profit margins, regional trends, and monthly targets using DAX measures.',
+    p01: {
+      badge: 'PROJECT 01 • PUBLIC REPO',
+      title: 'ATM-Machine_System',
+      desc: 'ATM banking simulation and transaction logic workflow covering account operations, balance checks, and withdrawals.',
       points: [
-        'Repo: Executive-Sales-Profit-Intelligence-Dashboard',
-        'Tracks net profit, revenue growth, and regional target variance',
-        'Designed for quick executive KPI review'
+        'Repository: umeshjtv0001/ATM-Machine_System',
+        'Models core ATM transaction logic and account state updates'
       ],
-      repo: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard'
+      repo: 'https://github.com/umeshjtv0001/ATM-Machine_System'
     },
-    m02: {
-      badge: 'PROJECT 02 • TABLEAU',
-      title: 'Customer Retention & Cohort View',
-      desc: 'Visual exploration of customer segments, repeat purchase behavior, and seasonal demand spikes.',
+    p02: {
+      badge: 'PROJECT 02 • PUBLIC REPO',
+      title: 'Employee-Management-System',
+      desc: 'Structured employee record and workforce management system for organizing staff details and operations.',
       points: [
-        'Repo: Customer-Segmentation-RFM-Analytics',
-        'Segments customers using RFM & Cohort behavior',
-        'Highlights retention patterns and seasonal demand shifts'
+        'Repository: umeshjtv0001/Employee-Management-System',
+        'Organizes employee records and management workflows cleanly'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Employee-Management-System'
+    },
+    p03: {
+      badge: 'PROJECT 03 • PUBLIC REPO',
+      title: 'Inventory-Management-Stock-Tracker',
+      desc: 'Inventory and stock tracking solution designed to monitor item levels, updates, and stock availability.',
+      points: [
+        'Repository: umeshjtv0001/Inventory-Management-Stock-Tracker',
+        'Tracks stock quantities, inventory movement, and item status'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Inventory-Management-Stock-Tracker'
+    },
+    p04: {
+      badge: 'PROJECT 04 • PUBLIC REPO',
+      title: 'Customer-Segmentation-RFM-Analytics',
+      desc: 'Customer segmentation analysis using RFM (Recency, Frequency, Monetary) metrics to identify high-value groups.',
+      points: [
+        'Repository: umeshjtv0001/Customer-Segmentation-RFM-Analytics',
+        'Groups customers using Recency, Frequency & Monetary analysis'
       ],
       repo: 'https://github.com/umeshjtv0001/Customer-Segmentation-RFM-Analytics'
     },
-    m03: {
-      badge: 'PROJECT 03 • PYTHON + SQL',
-      title: 'Retail Data Cleaning & SQL Pipeline',
-      desc: 'Cleaned messy CSV records with Pandas & NumPy and ran SQL queries to surface top SKUs and stock bottlenecks.',
+    p05: {
+      badge: 'PROJECT 05 • PUBLIC REPO',
+      title: 'Executive-Sales-Profit-Intelligence-Dashboard',
+      desc: 'Executive sales and profit intelligence dashboard presenting revenue KPIs, profitability, and performance insights.',
       points: [
-        'Standardizes raw retail CSV records with Pandas & NumPy',
-        'Uses SQL queries to surface top SKUs and stock bottlenecks'
+        'Repository: umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard',
+        'Summarizes sales revenue, profit metrics, and executive KPIs'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/Executive-Sales-Profit-Intelligence-Dashboard'
     },
-    m04: {
-      badge: 'PROJECT 04 • EXCEL',
-      title: 'Dynamic Expense & Budget Tracker',
-      desc: 'Automated Excel workbook built with Pivot Tables, conditional formatting, and dynamic summary charts.',
+    p06: {
+      badge: 'PROJECT 06 • PUBLIC REPO',
+      title: 'E-Commerce-EDA-Outlier-Detection',
+      desc: 'Exploratory data analysis on e-commerce datasets with outlier detection, distributions, and pattern checks.',
       points: [
-        'Built with Pivot Tables and conditional formatting',
-        'Includes dynamic summary charts for expense & budget tracking'
-      ],
-      repo: 'https://github.com/umeshjtv0001'
-    },
-    m05: {
-      badge: 'PROJECT 05 • SQL & RECORDS',
-      title: 'Desktop Inventory & Record Manager',
-      desc: 'Structured record and billing database workflow to store, search, filter, and manage operational entries cleanly.',
-      points: [
-        'Repo: Hospital-Billing-Patient-Records-Database',
-        'Stores, searches, filters, and manages operational entries cleanly'
-      ],
-      repo: 'https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database'
-    },
-    m06: {
-      badge: 'PROJECT 06 • PYTHON EDA',
-      title: 'Exploratory Data Analysis Notebook',
-      desc: 'Statistical distributions, outlier detection, and e-commerce trend exploration using Python data libraries.',
-      points: [
-        'Repo: E-Commerce-EDA-Outlier-Detection',
-        'Covers statistical distributions, outlier detection & e-commerce trends'
+        'Repository: umeshjtv0001/E-Commerce-EDA-Outlier-Detection',
+        'Performs EDA and outlier detection on e-commerce data'
       ],
       repo: 'https://github.com/umeshjtv0001/E-Commerce-EDA-Outlier-Detection'
     },
-    m07: {
-      badge: 'PROJECT 07 • POWER BI',
-      title: 'Service & Operations Turnaround Tracker',
-      desc: 'Operational analytics view monitoring service turnaround times, workflow bottlenecks, and completion rates.',
+    p07: {
+      badge: 'PROJECT 07 • PUBLIC REPO',
+      title: 'Global-Healthcare-Pandemic-Trends-Visualizer',
+      desc: 'Trend visualization analyzing global healthcare and pandemic patterns across regions and timelines.',
       points: [
-        'Monitors service turnaround times and workflow bottlenecks',
-        'Tracks operational completion rates clearly'
-      ],
-      repo: 'https://github.com/umeshjtv0001'
-    },
-    m08: {
-      badge: 'PROJECT 08 • EXCEL',
-      title: 'Sales Funnel & Conversion Report',
-      desc: 'Structured lead-to-close conversion analysis with stage drop-off percentages and executive summary cards.',
-      points: [
-        'Tracks lead-to-close conversion and stage drop-off percentages',
-        'Includes executive summary cards for quick review'
-      ],
-      repo: 'https://github.com/umeshjtv0001'
-    },
-    m09: {
-      badge: 'PROJECT 09 • SQL',
-      title: 'Relational Query & Reporting Pack',
-      desc: 'Multi-table SQL joins, aggregations, and filtering queries designed for clean business reporting.',
-      points: [
-        'Uses multi-table SQL joins, aggregations & filtering queries',
-        'Structured for clean business reporting'
-      ],
-      repo: 'https://github.com/umeshjtv0001'
-    },
-    m10: {
-      badge: 'PROJECT 10 • WEB UI',
-      title: 'Interactive KPI Summary Web View',
-      desc: 'Responsive front-end dashboard layout built with HTML5, CSS3, and JavaScript for clean metric presentation.',
-      points: [
-        'Built with HTML5, CSS3, and JavaScript',
-        'Responsive dashboard layout for clean metric presentation'
-      ],
-      repo: 'https://github.com/umeshjtv0001'
-    },
-    m11: {
-      badge: 'PROJECT 11 • TRENDS & VISUALS',
-      title: 'Regional Performance Comparison',
-      desc: 'Comparative trend and regional analysis across timelines, waves, and territories.',
-      points: [
-        'Repo: Global-Healthcare-Pandemic-Trends-Visualizer',
-        'Compares regional trends across timelines, waves & territories'
+        'Repository: umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer',
+        'Visualizes time-series and regional healthcare trend patterns'
       ],
       repo: 'https://github.com/umeshjtv0001/Global-Healthcare-Pandemic-Trends-Visualizer'
     },
-    m12: {
-      badge: 'PROJECT 12 • PORTFOLIO',
-      title: 'Personal Data Analyst Portfolio',
-      desc: 'Custom portfolio featuring spinning skill wheel, Chart.js proficiency views, project filters, and modals.',
+    p08: {
+      badge: 'PROJECT 08 • PUBLIC REPO',
+      title: 'Hospital-Billing-Patient-Records-Database',
+      desc: 'Database structure and billing workflow for organizing patient records and hospital billing entries.',
       points: [
-        'Features spinning skill wheel, Chart.js views & project filters',
-        'Includes project detail modals and theme switcher'
+        'Repository: umeshjtv0001/Hospital-Billing-Patient-Records-Database',
+        'Structures patient records and billing data cleanly'
       ],
-      repo: 'https://github.com/umeshjtv0001'
+      repo: 'https://github.com/umeshjtv0001/Hospital-Billing-Patient-Records-Database'
+    },
+    p09: {
+      badge: 'PROJECT 09 • PUBLIC REPO',
+      title: 'gym_managment_system',
+      desc: 'Python-based gym management system for handling member records, plans, and fitness operations.',
+      points: [
+        'Repository: umeshjtv0001/gym_managment_system',
+        'Built with Python to manage gym members and operations'
+      ],
+      repo: 'https://github.com/umeshjtv0001/gym_managment_system'
+    },
+    p10: {
+      badge: 'PROJECT 10 • PUBLIC REPO',
+      title: 'Sales-Data-Analysis-Dashboard',
+      desc: 'Sales data analysis dashboard exploring revenue performance, product trends, and key sales metrics.',
+      points: [
+        'Repository: umeshjtv0001/Sales-Data-Analysis-Dashboard',
+        'Analyzes sales data and visual KPI trends'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Sales-Data-Analysis-Dashboard'
+    },
+    p11: {
+      badge: 'PROJECT 11 • PUBLIC REPO',
+      title: 'Study-Time-Tracker-Analytics',
+      desc: 'Study time tracking and analytics project to measure study consistency, hours logged, and progress trends.',
+      points: [
+        'Repository: umeshjtv0001/Study-Time-Tracker-Analytics',
+        'Tracks study duration and visualizes learning analytics'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Study-Time-Tracker-Analytics'
+    },
+    p12: {
+      badge: 'PROJECT 12 • PUBLIC REPO',
+      title: 'Student-Management-System',
+      desc: 'Student record management system for storing, searching, and organizing student information systematically.',
+      points: [
+        'Repository: umeshjtv0001/Student-Management-System',
+        'Manages student records and academic/profile entries'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Student-Management-System'
+    },
+    p13: {
+      badge: 'PROJECT 13 • PUBLIC REPO',
+      title: 'Library-Management-System_',
+      desc: 'Library management system for tracking books, issue/return records, and catalog entries cleanly.',
+      points: [
+        'Repository: umeshjtv0001/Library-Management-System_',
+        'Manages book catalog and library issue/return records'
+      ],
+      repo: 'https://github.com/umeshjtv0001/Library-Management-System_'
     }
   };
 
